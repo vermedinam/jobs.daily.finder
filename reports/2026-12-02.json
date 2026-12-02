@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-02",
+  "verified_at": "2026-12-02T14:30:02.143881-08:00",
+  "metrics": {
+    "reviewed": 60649,
+    "sources_ok": 271,
+    "unverified": 4,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 93,
+    "linkedin": "Public access limited (HTTPError); no bypass or login attempted",
+    "errors": [
+      "cursor: HTTPError",
+      "devot: HTTPError",
+      "dropbox / 8405840: ValueError",
+      "dropbox / 8405839: ValueError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden",
+      "Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 22,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 4,
+        "candidates": 2,
+        "verified": 0,
+        "issues": [
+          "https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+          "https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 13,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 3,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 30,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 8,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 2,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "greenhouse:coreweave:4733420006",
+      "company": "CoreWeave",
+      "title": "Security Technical Program Manager, Customer Trust",
+      "location": "New York, NY",
+      "salary": "Not disclosed",
+      "official_url": "https://coreweave.com/careers/job?4733420006&board=coreweave&gh_jid=4733420006",
+      "posted": "2026-12-02T17:03:52-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs/4733420006?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=\"http://www.coreweave.com/\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU\">www.coreweave.com</a>.</span></div> </div> </div> </div> </div></div><p><strong>What You'll Do</strong></p> <p>As the Technical Program Manager you will own CoreWeave's customer audit engagements from initial request through final resolution. You will serve as the primary point of contact when customers, external auditors, and regulators assess CoreWeave’s security controls and practices. You will build the processes, cross-functional partnerships, and automation needed to make these engagements scalable, repeatable, and low-friction while strengthening customer confidence in CoreWeave. You will partner closely with Engineering, Compliance, Legal, Sales, and Account teams to coordinate technical responses, evidence collection, stakeholder alignment, and issue resolution. This role is part of the Security Trust and Assurance function within the CISO organization.</p> <p>Customer Audit Program (primary ownership)</p> <ul> <li>Own the end-to-end customer audit lifecycle, including intake, scoping, scheduling, evidence collection, fieldwork coordination, findings management, and closeout.</li> <li>Develop, document, and continuously improve the customer audit playbook, including service-level expectations, roles and responsibilities, escalation paths, workflows, and reusable templates.</li> <li>Build trusted relationships with customer security and audit teams, account teams, and internal control owners to drive clear communication and successful audit outcomes.</li> <li>Coordinate subject matter experts across Engineering, Infrastructure, Data Center Operations, Security, Compliance, and corporate functions to ensure audit requests are addressed accurately and on time.</li> <li>Negotiate audit scope, testing procedures, and evidence-sharing boundaries with customers while protecting CoreWeave’s sensitive information. Partner with Legal to interpret and operationalize contractual audit rights.</li> <li>Track audit findings, remediation activities, and customer commitments through closure. Report program status, risks, recurring themes, and trends to leadership.</li> <li>Develop and maintain reusable evidence packages aligned with SOC 2, ISO 27001, customer-specific control frameworks, and other applicable assurance requirements.</li> </ul> <p>GRC Engineering &amp; Automation</p> <ul> <li>Develop scripts and lightweight tools using technologies such as Python, SQL, and APIs to automate evidence collection, control testing, audit tracking, and reporting.</li> <li>Integrate GRC, customer trust, and internal workflow systems—including questionnaire platforms, ticketing tools, cloud environments, and Kubernetes telemetry—to reduce manual effort across audits, due diligence questionnaires, and risk-management activities.</li> <li>Design and implement responsible LLM-assisted workflows to accelerate evidence mapping, questionnaire completion, control analysis, and risk reporting while maintaining appropriate review and quality controls.</li> <li>Identify opportunities to standardize, automate, and scale recurring assurance activities through data-driven processes and technical integrations.</li> </ul> <p>Customer Trust</p> <ul> <li>Maintain the security knowledge base within customer trust tooling, using frameworks such as the CAIQ to keep customer-facing responses accurate, consistent, and current.</li> <li>Develop taxonomy, labels, metadata, and automated workflows that enable highly automated completion of customer due diligence requests.</li> <li>Support security questionnaires and other customer assurance requests, ensuring responses accurately reflect CoreWeave’s architecture, controls, and product offerings.</li> <li>Help design, launch, and continuously improve a customer-facing Trust Center that serves as a centralized source for security, privacy, compliance, and assurance resources.</li> </ul> <p><strong>Who You Are</strong></p> <p>Minimum Qualifications</p> <ul> <li>Bachelor’s degree in Information Security, Computer Science, or a related field, or equivalent practical experience.</li> <li>Five or more years of experience in security assurance, IT audit, compliance, security risk management, or a related field, including hands-on experience leading or supporting customer or external audits.</li> <li>Demonstrated ability to manage complex audits from initial scoping through closeout, coordinating multiple technical and business stakeholders in cloud-native or highly regulated environments.</li> <li>Strong working knowledge of SOC 2, ISO 27001:2022, ISO 27701, the NIST Cybersecurity Framework, and NIST SP 800-53, with familiarity with PCI DSS, FedRAMP, HIPAA, GDPR, and SOX requirements.</li> <li>Practical scripting or programming experience using technologies such as Python, SQL, and REST APIs to solve GRC challenges, including evidence automation, data extraction, control testing, and reporting.</li> <li>Broad understanding of core security domains, including cloud security, Kubernetes, identity and access management, data protection, vulnerability management, and third-party risk management.</li> <li>Experience building and maintaining trusted relationships with external customers and senior internal stakeholders, including the ability to establish boundaries and negotiate audit scope with professionalism and diplomacy.</li> <li>Ability to translate complex technical controls, architectures, and risks into clear business language for executives, customers, and auditors.</li> <li>Strong technical program management skills, with the ability to manage multiple concurrent audits, dependencies, and deadlines in a fast-paced environment.</li> </ul> <p>Preferred Qualifications</p> <ul> <li>Experience building or scaling a customer audit or assurance program from an early stage.</li> <li>Experience with GRC engineering practices such as compliance as code, continuous control monitoring, automated evidence collection, or integrating security telemetry into GRC dashboards.</li> <li>Hands-on experience with risk quantification platforms, Loopio or similar customer trust and questionnaire-management tools, and LLM-assisted workflows.</li> <li>Customer-facing security assurance experience at a cloud service provider, hyperscaler, or other highly technical organization.</li> <li>Excellent written and verbal communication skills, including experience developing and delivering presentations to executives, customers, and auditors.</li> <li>A proactive, ownership-oriented approach, with a demonstrated ability to identify opportunities, solve ambiguous problems, and drive continuous improvement with limited supervision.</li> </ul> <p>The base salary range for this role is $134,000 to $179,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).&nbsp;</p><div class=\"content-conclusion\"><p><strong>What We Offer</strong></p> <p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p> <ul> <li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li> <li>Company-paid Life Insurance&nbsp;</li> <li>Voluntary supplemental life insurance&nbsp;</li> <li>Short and long-term disability insurance&nbsp;</li> <li>Flexible Spending Account</li> <li>Health Savings Account</li> <li>Tuition Reimbursement&nbsp;</li> <li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li> <li>Mental Wellness Benefits through Spring Health&nbsp;</li> <li>Family-Forming support provided by Carrot</li> <li>Paid Parental Leave&nbsp;</li> <li>Flexible, full-service childcare support with Kinside</li> <li>401(k) with a generous employer match</li> <li>Flexible PTO</li> <li>Catered lunch each day in our office and data center locations</li> <li>A casual work environment</li> <li>A work culture focused on innovative disruption</li> </ul> <p><strong>California Applicants</strong></p> <p><a href=\"https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing\" target=\"_blank\">California Consumer Privacy Act&nbsp;</a></p> <p><strong>Equal Opportunity &amp; Accommodations</strong></p> <p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p> <p><em>As part of this commitment and consistent with the </em><a href=\"https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination\" target=\"_blank\"><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=\"mailto:careers@coreweave.com\">careers@coreweave.com</a>.</em></p> <p><strong>Export Control Compliance</strong></p> <p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations",
+        "ISO 27001"
+      ],
+      "focus_evidence": {
+        "Operations": "ter experts across Engineering, Infrastructure, Data Center Operations, Security, Compliance, and corporate functions to ensure audit requests are addressed accurately an",
+        "ISO 27001": "and maintain reusable evidence packages aligned with SOC 2, ISO 27001, customer-specific control frameworks, and other applicable assurance requirements. GRC Engineering"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 70,
+      "matched_skills": [
+        "Operations",
+        "ISO 27001"
+      ]
+    },
+    {
+      "id": "greenhouse:coreweave:4733418006",
+      "company": "CoreWeave",
+      "title": "Senior Technical Program Manager, Business Continuity Compliance (ISO 22301)",
+      "location": "New York, NY",
+      "salary": "Not disclosed",
+      "official_url": "https://coreweave.com/careers/job?4733418006&board=coreweave&gh_jid=4733418006",
+      "posted": "2026-12-02T17:03:14-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs/4733418006?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=\"http://www.coreweave.com/\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU\">www.coreweave.com</a>.</span></div> </div> </div> </div> </div></div><h2><strong>What You'll Do</strong></h2> <ul> <li>Own the ISO 22301 BCMS end to end. This covers the scope statement, the business resiliency policy, management review, external surveillance and scope-expansion audits, and closing findings and opportunities for improvement.</li> <li>Serve as the single point of contact for engineering on ISO 22301 requirements. Partner with engineering managers and service owners to complete business impact analyses (BIA), business continuity plans (BCP), and failover and restore runbooks for every in-scope service.</li> <li>Lead scope expansion. Work with Reliability and engineering leadership to identify business-critical services, confirm owners, run kickoffs with each new team, and drive completion against evidence deadlines.</li> <li>Make sure annual resiliency testing (disaster recovery, failover, and restore) happens, is documented, and leaves durable evidence. Make sure tests are scoped correctly and test types aren't conflated.</li> <li>Keep the engineering system of record for resiliency data (our service reliability catalog) accurate, approved, and audit-ready. Partner with platform and reliability teams on tooling, automation, and AI-assisted workflows that help service owners scale the work.</li> <li>Manage continuity dependencies on third parties and facilities, including colocation data center resilience evidence, site risk assessments, and supplier SLAs. Work with Data Center Operations, Physical Security, Supply Chain, and Third-Party Risk to do this.</li> <li>Connect BCMS risks to enterprise risk management, so every resilience risk has an owner, a treatment plan, target dates, and formal risk acceptance where remediation isn't feasible.</li> <li>Advise engineering teams on resilience tradeoffs, such as backup placement, RTO/RPO feasibility, and regional failure scenarios. Turn the gaps you find into tracked remediation work.</li> <li>Drive company-wide business continuity awareness and policy acknowledgement with Security Education and Policy partners.</li> <li>Report program status, risks, and decisions needed to compliance leadership. Keep documentation and playbooks complete enough that the program runs predictably year after year.</li> </ul> <h2><strong>Who You Are</strong></h2> <ul> <li>5+ years of directly related experience in business continuity, disaster recovery, or resilience program management, including hands-on ownership of an ISO 22301 (or equivalent) management system through certification or surveillance audits.</li> <li>Technical fluency in cloud and distributed infrastructure: Kubernetes, control planes, databases, networking, and observability. You can discuss RTO, RPO, MTPD, failover design, and backup strategy with engineers on their terms.</li> <li>A track record of managing end-to-end, large-scale, cross-functional programs with significant organizational impact under little or no supervision. You are comfortable with work that has a defined problem but no defined solution.</li> <li>Strong execution skills. You get things done to high quality on timelines people can trust.</li> <li>You identify risks and blockers early, such as missing evidence, unowned risks, or dependencies on other teams' programs, and you drive them to resolution.</li> <li>A solid grounding in industry best practices for business continuity and management systems. You can make well-reasoned decisions and tradeoffs that fit CoreWeave's context.</li> <li>You quickly learn and keep up with the domain knowledge needed for new systems and teams, well enough to take an active part in decisions.</li> <li>You use customer feedback and commitments, such as contractual business continuity obligations, to shape priorities, and you make sure compliance work doesn't degrade the customer or engineer experience.</li> <li>You influence cross-functional decisions with a structured approach, data, and technical insight to achieve the intended outcome. You also contribute to the wider CoreWeave community, for example by mentoring others.</li> <li>You win buy-in from critical stakeholders on your recommendations, define clear communication strategies tailored to the audience, from engineers to executives, and seek out feedback to improve how you work.</li> </ul> <h3><strong>Preferred</strong></h3> <ul> <li>ISO 22301 Lead Implementer or Lead Auditor, CBCP, MBCI, or similar business continuity credentials.</li> <li>Experience running an integrated management system alongside ISO/IEC 27001 and related standards.</li> <li>Experience with developer-facing service catalogs, infrastructure-as-code or YAML-based workflows, and Jira-driven programs.</li> <li>Experience in a hyperscaler, AI or cloud infrastructure, or colocation data center environment.</li> </ul> <p><strong>Wondering if you're a good fit? We believe in investing in our people and value candidates who bring unique backgrounds, even if you don't check every box. Here are a few qualities we've found make someone successful on our team. If some of this describes you, we'd love to talk.</strong></p> <ul> <li>You're comfortable balancing compliance rigor with practical, scalable solutions.</li> <li>You take ownership, bring structure to ambiguity, and follow issues through to resolution.</li> <li>You communicate clearly with technical and non-technical stakeholders and build strong cross-functional partnerships.</li> <li>You're energized by building processes and systems that improve how teams work.</li> </ul> <p>The base salary range for this role is $157,000 to $210,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).&nbsp;</p><div class=\"content-conclusion\"><p><strong>What We Offer</strong></p> <p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p> <ul> <li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li> <li>Company-paid Life Insurance&nbsp;</li> <li>Voluntary supplemental life insurance&nbsp;</li> <li>Short and long-term disability insurance&nbsp;</li> <li>Flexible Spending Account</li> <li>Health Savings Account</li> <li>Tuition Reimbursement&nbsp;</li> <li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li> <li>Mental Wellness Benefits through Spring Health&nbsp;</li> <li>Family-Forming support provided by Carrot</li> <li>Paid Parental Leave&nbsp;</li> <li>Flexible, full-service childcare support with Kinside</li> <li>401(k) with a generous employer match</li> <li>Flexible PTO</li> <li>Catered lunch each day in our office and data center locations</li> <li>A casual work environment</li> <li>A work culture focused on innovative disruption</li> </ul> <p><strong>California Applicants</strong></p> <p><a href=\"https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing\" target=\"_blank\">California Consumer Privacy Act&nbsp;</a></p> <p><strong>Equal Opportunity &amp; Accommodations</strong></p> <p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p> <p><em>As part of this commitment and consistent with the </em><a href=\"https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination\" target=\"_blank\"><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=\"mailto:careers@coreweave.com\">careers@coreweave.com</a>.</em></p> <p><strong>Export Control Compliance</strong></p> <p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations",
+        "ISO 27001"
+      ],
+      "focus_evidence": {
+        "Operations": " risk assessments, and supplier SLAs. Work with Data Center Operations, Physical Security, Supply Chain, and Third-Party Risk to do this. Connect BCMS risks to enterprise",
+        "ISO 27001": "xperience running an integrated management system alongside ISO/IEC 27001 and related standards. Experience with developer-facing service catalogs, infrastructure-as-code or"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 70,
+      "matched_skills": [
+        "Operations",
+        "ISO 27001"
+      ]
+    },
+    {
+      "id": "ashby:openai:4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+      "company": "OpenAI",
+      "title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+      "location": "San Francisco, California, United States; Remote: United States",
+      "salary": "$216K - $240K",
+      "official_url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+      "posted": "2026-12-02",
+      "date_evidence": "JobPosting.datePosted",
+      "evidence_url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+      "description": "About the Team Corporate Security protects OpenAI’s people, workplaces, operations, technology, and physical assets. The Office Technology and Design & Construction teams design, deploy, and maintain the physical security systems that support OpenAI’s growing global office portfolio. About the Role We are seeking an experienced program manager to build and operate the program management infrastructure supporting Corporate Security Office Technology and Corporate Security Design & Construction. You will help Office Technology and Design & Construction scale project reporting, service support, and vendor management across our global office portfolio. You will own the workflows, trackers, and dashboards that give teams one reliable view of budgets, purchasing, design milestones, construction progress, maintenance needs, and vendor performance. Your efforts will help leadership prioritize work, understand risks, and make informed spending decisions while freeing technical specialists to focus on project delivery and system reliability. You will coordinate preventive maintenance, service requests, vendor dispatch, purchasing, warranty claims, and equipment logistics, tracking issues through resolution and escalating decisions to the appropriate owners. You will work closely with project managers, engineers, integrators, Procurement, Finance, Network Engineering, and regional teams to keep information accurate and accessible, clarify who owns what, and close gaps in handoffs and follow-through. This role is suited to someone who can bring structure to fast-moving, ambiguous work and stay close enough to day-to-day operations to build processes that teams can and do use. In this role, you will: Own the program-management and reporting framework for Corporate Security’s Office Technology and Design & Construction workflows across the global office portfolio. Establish standardized trackers, workflows, operating cadences, and dashboards covering budgets, purchasing, design reviews, construction milestones, commissioning, open issues, and project closeout. Build and maintain a reliable view of project, maintenance, and vendor status using approved tools. Define data standards, ownership, update expectations, and quality controls so reporting remains timely, accurate, and decision-useful. Coordinate preventive maintenance, service requests, vendor dispatch, escalation, and issue follow-through across deployed office security systems. Manage the administrative lifecycle for purchases, warranty claims, repairs, replacement equipment, shipping, inventory, and related logistics. Track vendor responsiveness, service levels, recurring failures, unresolved items, and corrective actions; identify trends and recommend improvements. Partner with Procurement and Finance to maintain visibility into purchase status, commitments, forecasts, invoices, and material budget variances. Identify stalled work, unclear ownership, competing priorities, and delivery risks, then drive resolution or escalate with clear options and tradeoffs. Develop measurable program indicators for project health, maintenance performance, service resolution, vendor performance, and data quality. Continuously improve workflows through automation, standardization, and thoughtful use of approved AI tools. Provide team leads a reliable view of overdue milestones, committed spend, and recurring vendor issues, with a named owner and next action for each material exception. Produce concise reporting that enables team leads to prioritize work, allocate resources, and make informed spending decisions. You might thrive in this role if you have: 10+ years of program management, technical operations, construction program support, facilities technology, or a related field. Experience supporting physical security technology, office technology, construction, or other building systems. Experience with access control, video management, intrusion detection, intercom, visitor-management, or monitoring platforms. Demonstrated ownership of complex, cross-functional programs spanning multiple projects, sites, vendors, or regions. Experience building reporting systems, operational workflows, dashboards, and governance mechanisms that teams consistently use. Strong judgment and the ability to independently resolve ambiguous execution issues while recognizing appropriate decision and escalation boundaries. Experience coordinating maintenance programs, service operations, purchasing, vendor performance, or equipment logistics. Strong analytical skills and experience translating fragmented operational data into clear priorities, risks, and recommendations. A record of influencing partners and driving execution without direct authority. Excellent written and verbal communication, with the ability to work effectively with technical specialists, project teams, vendors, and senior leaders. Experience building lightweight applications or user-facing reporting tools using approved platforms and access controls. High attention to detail without losing sight of broader program outcomes. Nice to Have Experience with Zip, Forma, service-management platforms, construction-management systems, or comparable tools. Experience using AI tools or agents to turn project notes into weekly status reports or flag overdue vendor commitments for follow-up. Familiarity with procurement, warranty, asset-management, and vendor service processes. Experience supporting a rapidly growing global office portfolio. This role owns the shared workflows, reporting, service-contract tracking, and follow-through for Office Technology and Design & Construction. Office Technology and its integrators retain responsibility for technical installation, commissioning, and troubleshooting. Design & Construction retains responsibility for design and construction delivery. Accountable team leads retain spending, scope, and prioritization decisions. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement . Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations. To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link . OpenAI Global Applicant Privacy Policy At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+      "linkedin_url": "",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Official workplaceType field: Hybrid",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "am Corporate Security protects OpenAI’s people, workplaces, operations, technology, and physical assets. The Office Technology and Design & Construction teams design, dep"
+      },
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000164904610",
+      "company": "AECOM",
+      "title": "Sr. Program Manager",
+      "location": "Fort Collins, CO, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000164904610-sr-program-manager",
+      "posted": "2026-12-02T22:09:56.776Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000164904610",
+      "description": "Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Lead Complex Remediation Programs. Develop High-Performing Teams. Shape the Future of Environmental Program Delivery. AECOM is seeking a senior remediation leader to oversee one of our largest environmental remediation portfolios supporting Oil & Gas clients across the western United States. This is a strategic leadership role responsible for delivering a portfolio of approximately $30M-$50M annually , while leading a team of 3-5 Program Managers and multidisciplinary project delivery teams . You will play a critical role in ensuring safe, compliant, profitable, and high-quality project execution while partnering closely with clients to solve complex environmental challenges. The successful candidate will be a proven leader with remediation experience, strong business acumen, and a demonstrated ability to build high-performing teams, strengthen client relationships, and drive operational excellence. The Opportunity As the Remediation Program Manager, you will serve as the senior delivery leader for a major Oil & Gas remediation program. You will be accountable for portfolio performance, resource planning, risk management, client satisfaction, and financial success, while coaching and developing the next generation of Program Managers. You will work closely with business line leadership, technical experts, client account teams, and operations leaders to drive execution certainty and support future growth. Key Responsibilities Portfolio Leadership and Delivery Lead the successful delivery of a $30M-$50M remediation portfolio across multiple programs and projects. Provide leadership and oversight to a team of Program Managers and project delivery professionals. Ensure projects are delivered safely, on schedule, within budget, and in accordance with contractual commitments. Drive portfolio performance against key operational, financial, safety, and client satisfaction metrics. Serve as the primary escalation point for complex delivery, commercial, and client issues. Lead portfolio-level risk identification, mitigation, and contingency planning. Champion execution certainty through proactive project reviews and performance management. Advance the adoption of digital tools, data-driven decision making, and operational efficiencies. Client Leadership Develop and maintain trusted relationships with key client stakeholders. Act as a strategic advisor to clients, helping them navigate complex environmental and remediation challenges. Ensure delivery excellence while identifying opportunities to expand services and strengthen partnerships. Collaborate with Client Account Managers to support account growth and client retention. People Leadership Directly lead and mentor Program Managers and senior project professionals. Foster a culture of accountability, safety, collaboration, and continuous improvement. Support workforce planning, succession planning, recruitment, and talent development. Develop future remediation leaders through coaching and structured career development. Business Growth Partner with Environmental Business Line leadership to grow profitable backlog and expand client relationships. Support strategic pursuit planning and major opportunity capture efforts. Contribute to annual business planning, forecasting, and portfolio management activities. Help shape the future direction of AECOM's remediation practice and technical capabilities. Minimum Qualifications Bachelor's degree in Environmental Science, Environmental Engineering, Geology, or a related discipline and 10+ years of relevant environmental consulting, remediation, or program management experience. or demonstrated equivalency of experience and/or education, including 2 years of leadership. A valid driver’s license is required, along with the ability to pass a Motor Vehicle Records (MVR) check in accordance with company polic Ability to meet applicable background screening requirements. U.S. Citizenship or Permanent Residency required. Preferred Qualifications Master's degree in Environmental Engineering, Geoscience, or related discipline. Professional registration such as P.E. or P.G. 15+ years of environmental consulting and remediation experience. Demonstrated experience leading large, complex remediation portfolios and multidisciplinary teams. Experience managing Program Managers or other senior project leaders. Strong understanding of environmental remediation programs supporting the Oil & Gas sector. Experience operating within state and federal regulatory frameworks, including Colorado, Texas, California, or similar jurisdictions. Proven success managing client relationships, financial performance, and business growth. Exceptional communication, leadership, and stakeholder engagement skills. Sponsorship for this role now and in the future will not be available. Why This Role? This position offers the opportunity to: Lead one of AECOM's large Oil and Gas remediation portfolios. Manage and mentor a team of Program Managers. Influence strategic decisions impacting clients, operations, and growth. Drive meaningful environmental outcomes across complex remediation programs. Work with industry-leading technical experts and delivery teams. Shape the future of remediation delivery within a global organization. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "erforming teams, strengthen client relationships, and drive operational excellence. The Opportunity As the Remediation Program Manager, you will serve as the senior delivery leader f"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000164901261",
+      "company": "AECOM",
+      "title": "Sr. Remediation Program Manager",
+      "location": "Boulder, CO, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000164901261-sr-remediation-program-manager",
+      "posted": "2026-12-02T22:05:29.016Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000164901261",
+      "description": "Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Lead Complex Remediation Programs. Develop High-Performing Teams. Shape the Future of Environmental Program Delivery. AECOM is seeking a senior remediation leader to oversee one of our largest environmental remediation portfolios supporting Oil & Gas clients across the western United States. This is a strategic leadership role responsible for delivering a portfolio of approximately $30M-$50M annually , while leading a team of 3-5 Program Managers and multidisciplinary project delivery teams . You will play a critical role in ensuring safe, compliant, profitable, and high-quality project execution while partnering closely with clients to solve complex environmental challenges. The successful candidate will be a proven leader with remediation experience, strong business acumen, and a demonstrated ability to build high-performing teams, strengthen client relationships, and drive operational excellence. The Opportunity As the Remediation Program Manager, you will serve as the senior delivery leader for a major Oil & Gas remediation program. You will be accountable for portfolio performance, resource planning, risk management, client satisfaction, and financial success, while coaching and developing the next generation of Program Managers. You will work closely with business line leadership, technical experts, client account teams, and operations leaders to drive execution certainty and support future growth. Key Responsibilities Portfolio Leadership and Delivery Lead the successful delivery of a $30M-$50M remediation portfolio across multiple programs and projects. Provide leadership and oversight to a team of Program Managers and project delivery professionals. Ensure projects are delivered safely, on schedule, within budget, and in accordance with contractual commitments. Drive portfolio performance against key operational, financial, safety, and client satisfaction metrics. Serve as the primary escalation point for complex delivery, commercial, and client issues. Lead portfolio-level risk identification, mitigation, and contingency planning. Champion execution certainty through proactive project reviews and performance management. Advance the adoption of digital tools, data-driven decision making, and operational efficiencies. Client Leadership Develop and maintain trusted relationships with key client stakeholders. Act as a strategic advisor to clients, helping them navigate complex environmental and remediation challenges. Ensure delivery excellence while identifying opportunities to expand services and strengthen partnerships. Collaborate with Client Account Managers to support account growth and client retention. People Leadership Directly lead and mentor Program Managers and senior project professionals. Foster a culture of accountability, safety, collaboration, and continuous improvement. Support workforce planning, succession planning, recruitment, and talent development. Develop future remediation leaders through coaching and structured career development. Business Growth Partner with Environmental Business Line leadership to grow profitable backlog and expand client relationships. Support strategic pursuit planning and major opportunity capture efforts. Contribute to annual business planning, forecasting, and portfolio management activities. Help shape the future direction of AECOM's remediation practice and technical capabilities. Minimum Qualifications Bachelor's degree in Environmental Science, Environmental Engineering, Geology, or a related discipline and 10+ years of relevant environmental consulting, remediation, or program management experience. or demonstrated equivalency of experience and/or education, including 2 years of leadership. A valid driver’s license is required, along with the ability to pass a Motor Vehicle Records (MVR) check in accordance with company polic Ability to meet applicable background screening requirements. U.S. Citizenship or Permanent Residency required. Preferred Qualifications Master's degree in Environmental Engineering, Geoscience, or related discipline. Professional registration such as P.E. or P.G. 15+ years of environmental consulting and remediation experience. Demonstrated experience leading large, complex remediation portfolios and multidisciplinary teams. Experience managing Program Managers or other senior project leaders. Strong understanding of environmental remediation programs supporting the Oil & Gas sector. Experience operating within state and federal regulatory frameworks, including Colorado, Texas, California, or similar jurisdictions. Proven success managing client relationships, financial performance, and business growth. Exceptional communication, leadership, and stakeholder engagement skills. Sponsorship for this role now and in the future will not be available. Why This Role? This position offers the opportunity to: Lead one of AECOM's large Oil and Gas remediation portfolios. Manage and mentor a team of Program Managers. Influence strategic decisions impacting clients, operations, and growth. Drive meaningful environmental outcomes across complex remediation programs. Work with industry-leading technical experts and delivery teams. Shape the future of remediation delivery within a global organization. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "erforming teams, strengthen client relationships, and drive operational excellence. The Opportunity As the Remediation Program Manager, you will serve as the senior delivery leader f"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:onenergy:4530795009",
+      "company": "ON.energy",
+      "title": "Program Manager",
+      "location": "United States ",
+      "salary": "Not disclosed",
+      "official_url": "https://job-boards.greenhouse.io/onenergy/jobs/4530795009",
+      "posted": "2026-12-02T15:21:53-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/onenergy/jobs/4530795009?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p>ON.energy<span class=\"Apple-converted-space\">&nbsp;</span>is setting the standard for large load interconnection. ON’s patented AI UPS™ is a medium-voltage UPS that serves as a firewall, protecting the data center from the grid, and the grid from the data center.&nbsp;With multiple gigawatts currently under construction, we are enabling grid-safe data centers.&nbsp;</p></div><p><strong><span data-contrast=\"auto\">Position Summary</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">The Program Manager will own the end-to-end execution of one or more product development programs, such as the AI UPS, from concept through design, qualification, and production release. Program Managers at ON.energy operate as the de facto COO of their program: they hold the integrated schedule, budget, and risk register, and are accountable for delivering the product on time, on budget, and to specification.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">This role carries no functional authority over the program team. Engineering, Supply Chain, Quality, Manufacturing, and Operations contributors report elsewhere, so success depends on influence, credibility, and the ability to rally a cross-functional team around a shared commitment. The ideal candidate is technically fluent in power electronics, Battery Energy Storage, and controls, comfortable working alongside core product engineers, finance, project engineering, service engineering, and commissioning teams, and has prior experience delivering hardware programs for mission-critical or data center applications.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <p><strong><span data-contrast=\"auto\">What You'll Do</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <p><strong><span data-contrast=\"auto\">Program Ownership and Execution</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Own your program end to end, acting as its de facto COO and the single point of accountability for delivery.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Build, baseline, and actively manage an integrated schedule covering all functional workstreams: engineering, supply chain, quality, manufacturing, and operations.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Drive on-time delivery of program milestones through the Product Development Process (PDP), from concept through design, qualification, and production release.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Hold contributors accountable to committed dates, surface deviations early, and bring recovery plans rather than open questions.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Maintain clear scope definition and formally evaluate change requests for schedule, cost, and risk impact.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"6\" data-aria-level=\"1\"><span data-contrast=\"auto\">Remove obstacles and untangle cross-functional blockers that prevent the team from executing.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Schedule, Budget, and Procurement</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Own the program budget, including forecasting, tracking actuals against plan, and reporting variance.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Manage purchase order issuance and tracking for program-related procurement in partnership with Supply Chain and Finance.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Identify long-lead materials early and sequence procurement to protect the program schedule.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Manage the critical path and resource loading in line with the team's scheduling standards.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Produce accurate cost and schedule reporting that leadership can rely on for decisions.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Risk and Issue Management</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"3\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Maintain the program risk register using the team's standard framework for identification, assessment, mitigation, and tracking.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"3\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Distinguish real program risk from noise, and escalate at the right level and time with a clear recommendation.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"3\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Work with peer Program Managers to resolve cross-program conflicts such as resource contention and competing priorities, escalating to the Senior Director when they cannot be resolved at your level.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Cross-Functional Leadership</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"4\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Secure commitment and resources from Engineering, Supply Chain, Quality, Manufacturing, Operations, Sales, and Finance without formal reporting authority.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"4\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Build credibility across functions so that your program commitments carry weight.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"4\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Coordinate design reviews, validation activities, factory acceptance testing (FAT), and site commissioning with engineering, service, and commissioning teams.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"4\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Partner with Product Management to keep program execution aligned with product requirements and the product roadmap, and feed customer, field, and commissioning feedback into design improvements.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"4\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Foster a culture where functional contributors own their program commitments.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Governance and Reporting</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"5\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Run your program within the team's governance model, preparing for and leading stage-gate reviews and recurring program reviews.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"5\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Present program status, risks, and recommendations to senior and executive leadership clearly and concisely.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"5\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Track and report program KPIs, including schedule adherence, budget variance, milestone attainment, and cycle time.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"5\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Contribute to continuous improvement of the PDP, tools, and templates used across the program management team.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Required Qualifications</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Bachelor's degree in Electrical Engineering, Power Electronics Engineering, or a similar technical field.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">8+ years of experience in program management, product management, or product engineering in hardware or industrial settings.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Demonstrated experience managing hardware product development programs from concept through production release.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Working technical knowledge of MW-scale power electronics, BESS, and related controls equipment, including BESS integration with power electronics.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Proven track record of driving execution through cross-functional teams without direct reporting authority.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"6\" data-aria-level=\"1\"><span data-contrast=\"auto\">Strong command of integrated schedule development, critical path management, and resource planning.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"7\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience owning or managing program budgets, cost forecasting, and variance reporting.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"8\" data-aria-level=\"1\"><span data-contrast=\"auto\">Working knowledge of procurement processes, including purchase order issuance and long-lead material planning.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"9\" data-aria-level=\"1\"><span data-contrast=\"auto\">Strong risk management discipline and sound judgment on when and how to escalate.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"10\" data-aria-level=\"1\"><span data-contrast=\"auto\">Excellent communication skills across technical and non-technical audiences, including senior leadership.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"11\" data-aria-level=\"1\"><span data-contrast=\"auto\">Ability to manage competing priorities and operate with urgency in a fast-paced environment.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"6\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"12\" data-aria-level=\"1\"><span data-contrast=\"auto\">Willingness to travel up to 20% for FAT inspections, supplier visits, and site commissioning.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <p><strong><span data-contrast=\"auto\">Preferred Plus</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></p> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience with UPS/mission-critical, data center, hyperscale, industrial energy, or utility-scale infrastructure applications.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Familiarity with stage-gate or phase-gate product development processes and structured PDP methodologies.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Proficiency with program management and scheduling tools (e.g., MS Project, Smartsheet, Primavera P6, Jira).</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">PMP certification or equivalent.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Exposure to product cost and margin analysis.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"6\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience in high-growth environments with rapidly scaling program portfolios.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></li> </ul> <ul> <li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"7\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"7\" data-aria-level=\"1\"><span data-contrast=\"auto\">Master's degree in Engineering or Business Administration</span></li> </ul><div class=\"content-conclusion\"><hr> <p><strong>For US-based roles - What you’ll get:</strong></p> <ul> <li>Competitive salary + annual performance-based bonus eligibility</li> <li>Medical, dental, and vision insurance</li> <li>401(k) with company match</li> <li>Paid time off and company holidays&nbsp;</li> </ul> <p><strong>For Mexico-based roles - What you’ll get:</strong></p> <ul> <li>Competitive salary + annual performance bonus eligibility</li> <li>Christmas Bonus (Aguinaldo): 30 days</li> <li>Major medical expenses and life insurance</li> <li>Paid time off and holidays (per local policy)</li> </ul> <p><strong>For all roles:</strong></p> <ul> <li>Professional development and growth opportunities</li> <li>Opportunity to grow with a mission-driven team shaping the future of clean energy</li> <li>Equal Opportunity: ON.energy is committed to equal employment opportunity and to maintaining a work environment free of harassment, discrimination, or retaliation.</li> <li>Benefits vary by role and location and are subject to change.</li> </ul> <p><strong data-start=\"453\" data-end=\"471\">Agency Notice:</strong><span class=\"Apple-converted-space\">&nbsp;</span>ON.energy does not accept unsolicited resumes from staffing agencies, search firms, or third-party recruiters. Resumes submitted without a fully executed Master Services Agreement (MSA) and a written request from an authorized member of our Talent Acquisition team will be considered the property of ON.energy. No placement fees or compensation will be paid for unsolicited candidate submissions.</p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "eam. Engineering, Supply Chain, Quality, Manufacturing, and Operations contributors report elsewhere, so success depends on influence, credibility, and the ability to ral"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    }
+  ]
+}
