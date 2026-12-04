@@ -564,6 +564,26 @@
       "url": "https://job-boards.greenhouse.io/onenergy/jobs/4530795009",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    "ashby:openai:3c273445-0166-4d79-9a09-355629b43cc5": {
+      "url": "https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    "ashby:openai:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4": {
+      "url": "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    "greenhouse:anthropic:5497737008": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    "greenhouse:okta:8439442": {
+      "url": "https://www.okta.com/company/careers/ga/physical-security-system-program-manager-8439442",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     }
   }
 }
