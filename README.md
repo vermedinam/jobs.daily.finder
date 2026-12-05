@@ -10,83 +10,36 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-03
+## Dashboard: 2026-12-05
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-03. Verified at: 2026-12-03T17:50:41.476021-08:00 (America/Los_Angeles).
+Publication day: 2026-12-05. Verified at: 2026-12-05T00:52:03.215160-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59651 | Recommended: 4 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 4
+Reviewed: 59712 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 10 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 0
+Accessible sources: 270 | LinkedIn candidates: 95
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 4.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 55% | Anthropic | Workforce Transformation Program Manager | San Francisco, CA | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5497737008>) |
-| 55% | Okta | Physical Security System Program Manager | San Francisco, CA, United States | Not specified | [Apply](<https://www.okta.com/company/careers/ga/physical-security-system-program-manager-8439442/>) |
-| 55% | OpenAI | Program Manager, Critical Harm Operations - Toronto | Canada; Remote: Canada | Remote | [Apply](<https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5>) |
-| 55% | OpenAI | Public Sector Partnerships Program Manager | Washington, District of Columbia, United States; Remote: United States | Hybrid | [Apply](<https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4>) |
+No verified listings met all filters in the accessible sources.
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 55% | Anthropic / Workforce Transformation Program Manager | San Francisco, CA | Hybrid | USD 310,000-380,000 (Annual Salary:) | 2026-12-03T08:57:35-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5497737008>) | Not available |
-| 55% | Okta / Physical Security System Program Manager | San Francisco, CA, United States | Not specified | USD 112,000-154,000 ( The annual base salary range for this position for candidates located in the San Francisco Bay area is between: ) | 2026-12-03T18:36:58-05:00 | [Apply](<https://www.okta.com/company/careers/ga/physical-security-system-program-manager-8439442/>) | Not available |
-| 55% | OpenAI / Program Manager, Critical Harm Operations - Toronto | Canada; Remote: Canada | Remote | CA$170K - CA$188K | 2026-12-03 | [Apply](<https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5>) | Not available |
-| 55% | OpenAI / Public Sector Partnerships Program Manager | Washington, District of Columbia, United States; Remote: United States | Hybrid | $266K - $295K | 2026-12-03 | [Apply](<https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
-
-### Anthropic: Workforce Transformation Program Manager
-
-- Job ID: greenhouse:anthropic:5497737008
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
-- Publication date: 2026-12-03T08:57:35-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5497737008?pay_transparency=true>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### Okta: Physical Security System Program Manager
-
-- Job ID: greenhouse:okta:8439442
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-03T18:36:58-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/okta/jobs/8439442?pay_transparency=true>)
-- Relevant themes: ISO 27001.
-- Theme evidence: the official title or description mentions ISO 27001.
-
-### OpenAI: Program Manager, Critical Harm Operations - Toronto
-
-- Job ID: ashby:openai:3c273445-0166-4d79-9a09-355629b43cc5
-- Application status: Not recorded as applied
-- Work arrangement: Remote. Official workplaceType field: Remote
-- Publication date: 2026-12-03. Zoned timestamps are evaluated in California time.
-- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### OpenAI: Public Sector Partnerships Program Manager
-
-- Job ID: ashby:openai:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. Official workplaceType field: Hybrid
-- Publication date: 2026-12-03. Zoned timestamps are evaluated in California time.
-- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -113,26 +66,23 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
 | Women and inclusive career networks | Started by Women | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
+| Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
-| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 0 |
+| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 1 |
 | Games and entertainment | ASGC Games Jobs | 1 | 0 | 0 | 1 |
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 30 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 32 | 0 | 1 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
 | Remote and international | Remotely | 1 | 8 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
 - cursor: HTTPError
-- asana / 8442315: ValueError
-- asana / 8293752: ValueError
 - devot: HTTPError
-- instacart / 8444238: ValueError
 - thoughtworks: HTTPError
 - udemy: HTTPError
 - xai: HTTPError
@@ -177,6 +127,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - lemonio: HTTPError
 - nearsure: HTTPError
 - crunchyroll: HTTPError
+- onenergy: HTTPError
 - amdocs: HTTPError
 - slalom: HTTPError
 - slalombuild: HTTPError
@@ -204,13 +155,16 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
+- Gaming Industry Job Tracker: https://jobs.christran.gg/jobs/73218-senior-producer-at-cloud-imperium-games-manchester: HTTP Error 410: Gone
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound Remote: https://wellfound.com/jobs/4884774-sales-onboarding-program-manager: HTTP Error 410: Gone
 - Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden
 
 <!-- DASHBOARD:END -->
