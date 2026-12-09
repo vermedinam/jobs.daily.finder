@@ -10,17 +10,17 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-08
+## Dashboard: 2026-12-09
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-08. Verified at: 2026-12-08T03:42:55.198037-08:00 (America/Los_Angeles).
+Publication day: 2026-12-09. Verified at: 2026-12-09T04:27:05.379988-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59562 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 8 | Outside topic focus: 0
+Reviewed: 59631 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 6 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 28
+Accessible sources: 271 | LinkedIn candidates: 59
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
@@ -48,10 +48,10 @@ New verified employer boards retained for future searches: 0.
 | Source category | Source | Accessible seed pages | Candidate pages checked | Official date-verified discoveries before deduplication | Issues |
 |---|---|---|---|---|---|
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
-| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
+| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 1 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 23 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 5 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
 | Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
@@ -70,14 +70,14 @@ New verified employer boards retained for future searches: 0.
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
-| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 1 |
+| Games and entertainment | Gaming Industry Job Tracker | 1 | 0 | 0 | 1 |
 | Games and entertainment | ASGC Games Jobs | 1 | 0 | 0 | 1 |
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 28 | 0 | 1 |
+| Remote and international | Wellfound Remote | 1 | 29 | 0 | 1 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
-| Remote and international | Remotely | 1 | 10 | 0 | 0 |
+| Remote and international | Remotely | 1 | 11 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
@@ -141,6 +141,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - checkoutcom: HTTPError
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
+- HOPE - Hispanas Organized for Political Equality: https://www.governmentjobs.com/careers/oaklandca/jobs/5436057-0/program-analyst-iii-selective-certification-cultural-funding-coordinator:
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
 - Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden
@@ -158,12 +159,12 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
-- Gaming Industry Job Tracker: https://jobs.christran.gg/jobs/75284-senior-producer-at-cloud-imperium-games-manchester: HTTP Error 410: Gone
+- Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Wellfound Remote: https://wellfound.com/jobs/4722613-engineering-program-manager: HTTP Error 410: Gone
+- Wellfound Remote: https://wellfound.com/jobs/4589652-program-manager: HTTP Error 410: Gone
 - Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden
 
 <!-- DASHBOARD:END -->
