@@ -10,36 +10,48 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-10
+## Dashboard: 2026-12-11
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-10. Verified at: 2026-12-10T07:08:56.773400-08:00 (America/Los_Angeles).
+Publication day: 2026-12-11. Verified at: 2026-12-11T08:10:38.699797-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59697 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 0
+Reviewed: 59953 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 9 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 0
+Accessible sources: 271 | LinkedIn candidates: 27
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-No verified listings met all filters in the accessible sources.
+| 70% | NBCUniversal | Sr Program Manager | New York, NEW YORK, us | Hybrid | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166687669-sr-program-manager>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
+| 70% | NBCUniversal / Sr Program Manager | New York, NEW YORK, us | Hybrid | Not disclosed | 2026-12-11T15:32:19.006Z | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166687669-sr-program-manager>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
+
+### NBCUniversal: Sr Program Manager
+
+- Job ID: smartrecruiters:NBCUniversal3:744000166687669
+- Application status: Not recorded as applied
+- Work arrangement: Hybrid. Additional Requirements: Hybrid : This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week
+- Publication date: 2026-12-11T15:32:19.006Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/NBCUniversal3/postings/744000166687669>)
+- Relevant themes: Agile, Operations.
+- Theme evidence: the official title or description mentions Agile.
+- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -51,8 +63,8 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 23 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
+| Games and entertainment | Hitmarker | 3 | 4 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 1 | 14 | 0 | 0 |
@@ -75,9 +87,9 @@ New verified employer boards retained for future searches: 0.
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 29 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 28 | 0 | 0 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
-| Remote and international | Remotely | 1 | 10 | 0 | 0 |
+| Remote and international | Remotely | 1 | 9 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
@@ -143,6 +155,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed
