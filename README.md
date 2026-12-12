@@ -10,48 +10,36 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-11
+## Dashboard: 2026-12-12
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-11. Verified at: 2026-12-11T08:10:38.699797-08:00 (America/Los_Angeles).
+Publication day: 2026-12-12. Verified at: 2026-12-12T07:26:56.345983-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59953 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 9 | Outside topic focus: 0
+Reviewed: 59904 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 24 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 27
+Accessible sources: 271 | LinkedIn candidates: 95
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | NBCUniversal | Sr Program Manager | New York, NEW YORK, us | Hybrid | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166687669-sr-program-manager>) |
+No verified listings met all filters in the accessible sources.
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | NBCUniversal / Sr Program Manager | New York, NEW YORK, us | Hybrid | Not disclosed | 2026-12-11T15:32:19.006Z | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000166687669-sr-program-manager>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
-
-### NBCUniversal: Sr Program Manager
-
-- Job ID: smartrecruiters:NBCUniversal3:744000166687669
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. Additional Requirements: Hybrid : This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week
-- Publication date: 2026-12-11T15:32:19.006Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/NBCUniversal3/postings/744000166687669>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
-- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -62,14 +50,14 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 23 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 4 | 0 | 0 |
+| Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
 | Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 1 | 14 | 0 | 0 |
 | Company careers | thatgamecompany official careers | 0 | 0 | 0 | 1 |
-| Company careers | Turtle Rock Studios official careers | 1 | 3 | 0 | 0 |
+| Company careers | Turtle Rock Studios official careers | 1 | 2 | 0 | 0 |
 | Latino and professional associations | HLPA | 0 | 0 | 0 | 1 |
 | Latino and professional associations | SHPE | 0 | 0 | 0 | 1 |
 | Latino and professional associations | Techqueria | 1 | 0 | 0 | 1 |
