@@ -10,17 +10,17 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-13
+## Dashboard: 2026-12-14
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-13. Verified at: 2026-12-13T06:14:14.547448-08:00 (America/Los_Angeles).
+Publication day: 2026-12-14. Verified at: 2026-12-14T07:22:58.400105-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59851 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 26 | Outside topic focus: 0
+Reviewed: 59734 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 27 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 72
+Accessible sources: 271 | LinkedIn candidates: 100
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
@@ -51,7 +51,7 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 3 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
 | Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
