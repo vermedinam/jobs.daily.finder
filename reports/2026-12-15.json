@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-15",
+  "verified_at": "2026-12-15T12:04:56.848470-08:00",
+  "metrics": {
+    "reviewed": 59483,
+    "sources_ok": 271,
+    "unverified": 0,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 31,
+    "linkedin": "Public access limited (HTTPError); no bypass or login attempted",
+    "errors": [
+      "cursor: HTTPError",
+      "devot: HTTPError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden",
+      "Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 21,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 4,
+        "candidates": 2,
+        "verified": 0,
+        "issues": [
+          "https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+          "https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 14,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 28,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 9,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 1,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "greenhouse:anthropic:5511626008",
+      "company": "Anthropic",
+      "title": "Customer Program Manager, Campaigns",
+      "location": "San Francisco, CA | New York City, NY",
+      "salary": "USD 260,000-325,000 (Annual Salary:)",
+      "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5511626008",
+      "posted": "2026-12-15T13:50:49-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5511626008?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic is hiring a Customer Programs Manager, Campaigns to help bring our customer campaigns to market. These campaigns feature companies that use Claude, and they run across a wide range of formats and channels. Customers who take part trust us with their brand, and you'll make sure they have a good experience from start to finish.</p> <p>You'll own every step between a customer saying yes and their work going live. That includes the customer lineup, production timelines, approvals, usage rights, and budget, as well as reporting results back to each customer and to our leadership. You'll support a range of customer campaigns as our priorities evolve. These programs are growing quickly, and you'll build the processes that let them scale across more customers, channels, and regions.</p> <p>You'll sit on the Customer Marketing team and partner closely with Integrated Campaigns. You'll also work across Creative, Paid Media, Sales, Legal, Finance, and our agencies, and directly with our customers' brand, comms, and legal teams.</p> <h2>Key responsibilities</h2> <ul> <li style=\"line-height: 2;\">Own the customer lineup for each campaign, and track where every customer stands from first ask to launch</li> <li style=\"line-height: 2;\">Work with Customer Marketing and Sales to find the right customers for each campaign and flag gaps early</li> <li style=\"line-height: 2;\">Build and manage the timeline for each featured customer so their work launches on schedule</li> <li style=\"line-height: 2;\">Partner with Customer Marketers to move creative through customer approvals and our own Brand and Legal reviews</li> <li style=\"line-height: 2;\">Manage releases and usage rights so everything we run is cleared for use</li> <li style=\"line-height: 2;\">Coordinate with our agencies and Paid Media to deliver assets on time and plan where each story runs</li> <li style=\"line-height: 2;\">Track campaign budgets and spend, and work with Finance on forecasting and reconciliation</li> <li style=\"line-height: 2;\">Report campaign results to leadership and to each featured customer</li> <li style=\"line-height: 2;\">Work with Campaign Operations to build processes that scale, and use Claude to automate tracking and reporting</li> </ul> <h2>Minimum qualifications</h2> <ul> <li style=\"line-height: 2;\">Have run marketing programs or campaigns from start to finish at a B2B technology company or agency</li> <li style=\"line-height: 2;\">Have strong account management skills, and have owned relationships with high-profile customers and their executives</li> <li style=\"line-height: 2;\">Have worked with enterprise customers' brand, comms, and legal teams to get marketing approved</li> <li style=\"line-height: 2;\">Are a strong program manager who can keep many projects and stakeholders on track at once</li> <li style=\"line-height: 2;\">Have managed a large marketing budget, including forecasting and tracking spend</li> <li style=\"line-height: 2;\">Have managed creative, production, and media agencies to deliver high-quality work on time</li> <li style=\"line-height: 2;\">Understand how creative is produced and launched across paid media channels</li> <li style=\"line-height: 2;\">Have built processes from scratch that helped a program grow</li> <li style=\"line-height: 2;\">Communicate clearly with executives and customers, and use good judgment when balancing deadlines with customer needs</li> <li style=\"line-height: 2;\">Already use Claude in your own work and look for ways to automate</li> <li style=\"line-height: 2;\">Are comfortable working at a fast pace as priorities change, and care deeply about Anthropic's mission</li> </ul> <h2>Preferred qualifications</h2> <ul> <li style=\"line-height: 2;\">Have 8+ years of B2B marketing experience across customer marketing, co-marketing, campaign operations, or marketing program management</li> <li style=\"line-height: 2;\">Have run a brand or customer campaign featuring a rotating group of named customers across paid channels</li> <li style=\"line-height: 2;\">Have worked in account management, production, or business affairs at a creative or media agency</li> <li style=\"line-height: 2;\">Have experience with talent releases, logo and trademark permissions, claims substantiation, and usage rights</li> <li style=\"line-height: 2;\">Have experience with brand lift, reach and frequency, or account coverage reporting</li> <li style=\"line-height: 2;\">Have international campaign experience, including localizing work for EMEA, Japan, or APAC</li> </ul> <p><strong>Role-specific policy:</strong> For this role, we expect staff to be able to work from our San Francisco or New York office at least once a month for cross-functional stakeholder engagement. This role will also require some travel for shoots and customer engagements.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>$260,000</span><span class=\"divider\">&mdash;</span><span>$325,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "leadership and to each featured customer Work with Campaign Operations to build processes that scale, and use Claude to automate tracking and reporting Minimum qualificat"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AbbVie:3743990017459956",
+      "company": "AbbVie",
+      "title": "Laboratory OpEx Program Manager - Global Quality Control Laboratories",
+      "location": "North Chicago, IL, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017459956-laboratory-opex-program-manager-global-quality-control-laboratories",
+      "posted": "2026-12-15T18:00:57.947Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990017459956",
+      "description": "About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com . Follow @abbvie on LinkedIn, Facebook , Instagram , X and YouTube. We are seeking an experienced and dynamic Laboratory Operational Excellence (OpEx) Program Manager to lead and optimize operations within our global Quality Control (QC) laboratories. The ideal candidate will drive continuous improvement initiatives, ensuring efficient and compliant laboratory processes that meet the highest standards of quality. Key Responsibilities: Develop and implement OpEx strategies to enhance productivity, efficiency, safety and quality in QC laboratories worldwide. Lead cross-functional teams in executing process improvement projects using Lean, Six Sigma, and other methodologies. Conduct regular assessments and audits to identify areas for improvement and ensure adherence to best practices and regulatory requirements. Collaborate with global QC laboratory leaders to standardize processes and share best practices. Manage project timelines, budgets, and resources to achieve desired outcomes. Provide training and mentorship to staff on OpEx principles and tools and safety initiatives. Monitor and report on key performance indicators (KPIs) to track progress and impact of improvement initiatives. Foster a culture of continuous improvement and innovation within the QC laboratories. Bachelor’s degree in a scientific discipline, engineering, or related field;. Minimum of 5 years of experience in a laboratory or quality control environment, with a strong focus on operational excellence. Proven experience in leading and managing large-scale process improvement projects. Strong understanding of regulatory requirements and quality standards in the pharmaceutical or biotechnology industry. Excellent leadership, communication, and interpersonal skills. Ability to work effectively in a global, cross-functional environment. Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our long-term incentive programs. ​ Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law.​ AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community. Equal Opportunity Employer/Veterans/Disabled. US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more: https://www.abbvie.com/join-us/reasonable-accommodations.html",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "uTube. We are seeking an experienced and dynamic Laboratory Operational Excellence (OpEx) Program Manager to lead and optimize operations within our global Quality Control (QC) labor"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:Eurofins:744000167234679",
+      "company": "Eurofins",
+      "title": "LEAN Program Manager - ONSITE MADISON, WI",
+      "location": "Madison, WI, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/Eurofins/744000167234679-lean-program-manager-onsite-madison-wi",
+      "posted": "2026-12-15T14:43:39.207Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/Eurofins/postings/744000167234679",
+      "description": "Interested in contributing to improving and saving lives? Eurofins Food Microbiology Madison is growing and we're looking for amazing team members to join us. In 2021 we moved into a brand new ISO 17025 accredited laboratory in Madison, WI designed to conduct food Microbology testing specializing in infant formula, sole-source nutrition products, hemp and CBD, dietary supplements, and a variety of botanicals. Our testing portfolio includes vitamins, minerals, contaminants, pesticides and shelf-life studies. We test of a variety of instrumentation and analytical technologies. We offer an innovative and collaborative team environment, and the opportunity to develop expertise on a wide variety of instruments and techniques! If you are looking for an opportunity to work for an exciting growth oriented company, we look forward to talking with you! Essential Duties and Responsibilities: Demonstrates and promotes the company vision Regular attendance and punctuality Applies GMP/GLP in all areas of responsibility, as appropriate Travel to Brea CA, Madison WI & Salt Lake City required to support other laboratory sites. (up to 25%) Foster morale and teamwork Maintains understanding of business unit processes and business unit trends. Drive related strategic initiatives that contribute to a more data and process driven culture. Identifies system or procedural improvement opportunities and participates in their implementation. Conceives, designs, and manages specific LEAN projects to an efficient and timely completion. Is able to work effectively in a matrix reporting structure. Works independently to support the leadership staff, while also: Providing reports and analysis of department metrics and management information Assuring procedures are documents Developing and/or improving standard functional process/procedures Interfaces with key clients to establish mutually important performance measures. Troubleshoot problems and provide input to staffing requirements and staff issues. Drives process improvement initiatives. Trains, mentors, and coaches others with data analysis and use of statistical tools and process excellence techniques. Enhances project management skills and techniques; is able to manage multiple priorities effectively and meet commitments in an accurate and timely manner Develops and communicates business cases to support recommendations for change and develops controls to monitor the progress associated with implementation of the recommended changes. Contributes towards a cohesive team environment. Performs other related duties as assigned. Conducts all activities in a safe and efficient manner Performs other duties as assigned #LI-EB1 To perform this job successfully, the individual must be able to perform each essential duty satisfactorily. The requirements below are representative of the knowledge, skill or ability required BA or BS degree in science, food-related technology or industrial engineering or related Will consider an equivalent combination of relevant experience and education 8+ years of related experience Knowledge of regulatory agency guidelines is preferred. Proven organization, observation, and problem solving skills. Demonstrated knowledge and proficiency with computers and software applications Enhanced experience with LIMS (preferred) Effective interpersonal skills Excellent communication skills Ability to effectively communicate with multiple levels of the organization Demonstrate attention to detail; consistent accuracy Experience in implementing improvements in procedures Ability to report and present information Highly focused on People/Process/Client philosophy and orientation Authorization to work in the United States indefinitely without restriction or sponsorship Ability to learn new tasks Ability to think critically and solve problems quickly and efficiently Ability to travel to Brea CA, Madison WI & Salt Lake City required to support other laboratory sites. (up to 25% What we offer: As an employer, we’re keen to look after our people with as much dedication as they look after our patients. That’s why we offer competitive salaries, excellent training and exceptional career prospects. We’re a growing and ambitious company, so there is huge potential here to develop with us and enjoy fantastic rewards in your career. Your data: As part of any recruitment process, the company collects and processes personal data relating to job applicants. The company is committed to being transparent about how it collects and uses that data and to meeting its data protection obligations. Eurofins is a M/F, Disabled, and Veteran Equal Employment Opportunity and Affirmative Action employer. Eurofins USA Food Testing is a Disabled and Veteran Equal Employment Opportunity employer.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ide input to staffing requirements and staff issues. Drives process improvement initiatives. Trains, mentors, and coaches others with data analysis and use of statistical tools an"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    }
+  ]
+}

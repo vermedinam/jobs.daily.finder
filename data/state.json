@@ -589,6 +589,21 @@
       "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166687669-sr-program-manager",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11"
+    },
+    "greenhouse:anthropic:5511626008": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511626008",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    "smartrecruiters:Eurofins:744000167234679": {
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167234679-lean-program-manager-onsite-madison-wi",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    "smartrecruiters:AbbVie:3743990017459956": {
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017459956-laboratory-opex-program-manager-global-quality-control-laboratories",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     }
   }
 }
