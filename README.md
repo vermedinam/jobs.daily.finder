@@ -10,69 +10,45 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-15
+## Dashboard: 2026-12-16
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-15. Verified at: 2026-12-15T12:04:56.848470-08:00 (America/Los_Angeles).
+Publication day: 2026-12-16. Verified at: 2026-12-16T04:08:51.992399-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59483 | Recommended: 3 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 1
+Reviewed: 59369 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 38 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 31
+Accessible sources: 271 | LinkedIn candidates: 84
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 3.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 55% | Anthropic | Customer Program Manager, Campaigns | San Francisco, CA &#124; New York City, NY | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5511626008>) |
-| 55% | AbbVie | Laboratory OpEx Program Manager - Global Quality Control Laboratories | North Chicago, IL, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017459956-laboratory-opex-program-manager-global-quality-control-laboratories>) |
-| 55% | Eurofins | LEAN Program Manager - ONSITE MADISON, WI | Madison, WI, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/Eurofins/744000167234679-lean-program-manager-onsite-madison-wi>) |
+| 55% | OpenAI | Technical Program Manager, Hardware NPI Lab Operations &amp; Support | United States; Remote: United States | Remote | [Apply](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 55% | Anthropic / Customer Program Manager, Campaigns | San Francisco, CA &#124; New York City, NY | Hybrid | USD 260,000-325,000 (Annual Salary:) | 2026-12-15T13:50:49-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5511626008>) | Not available |
-| 55% | AbbVie / Laboratory OpEx Program Manager - Global Quality Control Laboratories | North Chicago, IL, us | Not specified | Not disclosed | 2026-12-15T18:00:57.947Z | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017459956-laboratory-opex-program-manager-global-quality-control-laboratories>) | Not available |
-| 55% | Eurofins / LEAN Program Manager - ONSITE MADISON, WI | Madison, WI, us | Not specified | Not disclosed | 2026-12-15T14:43:39.207Z | [Apply](<https://jobs.smartrecruiters.com/Eurofins/744000167234679-lean-program-manager-onsite-madison-wi>) | Not available |
+| 55% | OpenAI / Technical Program Manager, Hardware NPI Lab Operations &amp; Support | United States; Remote: United States | Remote | $226K - $285K | 2026-12-16 | [Apply](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Anthropic: Customer Program Manager, Campaigns
+### OpenAI: Technical Program Manager, Hardware NPI Lab Operations &amp; Support
 
-- Job ID: greenhouse:anthropic:5511626008
+- Job ID: ashby:openai:1e45143e-df24-470c-b3e7-68b7da5330b0
 - Application status: Not recorded as applied
-- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
-- Publication date: 2026-12-15T13:50:49-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5511626008?pay_transparency=true>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### AbbVie: Laboratory OpEx Program Manager - Global Quality Control Laboratories
-
-- Job ID: smartrecruiters:AbbVie:3743990017459956
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-15T18:00:57.947Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990017459956>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### Eurofins: LEAN Program Manager - ONSITE MADISON, WI
-
-- Job ID: smartrecruiters:Eurofins:744000167234679
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-15T14:43:39.207Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/Eurofins/postings/744000167234679>)
+- Work arrangement: Remote. Official workplaceType field: Remote
+- Publication date: 2026-12-16. Zoned timestamps are evaluated in California time.
+- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
@@ -85,9 +61,9 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 21 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
+| Regional technology and startups | Built In San Francisco | 3 | 22 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 1 | 14 | 0 | 0 |
@@ -105,7 +81,7 @@ New verified employer boards retained for future searches: 0.
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
-| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 0 |
+| Games and entertainment | Gaming Industry Job Tracker | 1 | 0 | 0 | 1 |
 | Games and entertainment | ASGC Games Jobs | 1 | 0 | 0 | 1 |
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
@@ -177,8 +153,9 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed
@@ -193,6 +170,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
+- Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
