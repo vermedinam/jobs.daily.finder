@@ -609,6 +609,21 @@
       "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
+    },
+    "greenhouse:relativity:8989589002": {
+      "url": "https://job-boards.greenhouse.io/relativity/jobs/8989589002?gh_jid=8989589002",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "greenhouse:scopely:5511246008": {
+      "url": "https://job-boards.greenhouse.io/scopely/jobs/5511246008?gh_jid=5511246008",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "smartrecruiters:AbbVie:3743990017488490": {
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017488490-senior-program-manager-abbvie-care",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     }
   }
 }
