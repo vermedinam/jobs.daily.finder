@@ -10,82 +10,58 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-16
+## Dashboard: 2026-12-17
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-16. Verified at: 2026-12-16T22:57:12.029528-08:00 (America/Los_Angeles).
+Publication day: 2026-12-17. Verified at: 2026-12-17T22:20:18.603369-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59001 | Recommended: 4 | Applied excluded: 0 | Previously seen: 0 | Unverified: 4 | Outside topic focus: 4
+Reviewed: 58916 | Recommended: 2 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 0
 
-Accessible sources: 267 | LinkedIn candidates: 0
+Accessible sources: 268 | LinkedIn candidates: 0
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 1 verified candidates. Target: 30; returned: 4.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 2.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | Scopely | Senior Producer - Unannounced Project | ES - Barcelona, Spain | Not specified | [Apply](<https://job-boards.greenhouse.io/scopely/jobs/5511246008?gh_jid=5511246008>) |
-| 55% | AbbVie | Senior Program Manager, AbbVie Care | Montreal, QC, ca | Not specified | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017488490-senior-program-manager-abbvie-care>) |
-| 55% | OpenAI | Technical Program Manager, Hardware NPI Lab Operations &amp; Support | San Francisco, California, United States; Remote: United States | Hybrid | [Apply](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>) |
-| 55% | Relativity Space | Spaceport Integration Program Manager | Cape Canaveral, Florida, United States | Not specified | [Apply](<https://job-boards.greenhouse.io/relativity/jobs/8989589002?gh_jid=8989589002>) |
+| 70% | Anthropic | Program Manager, Security GRC | San Francisco, CA &#124; New York City, NY | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5513317008>) |
+| 55% | Twilio | Senior Program Manager - Disaster Recovery | Remote - US | Remote available | [Apply](<https://job-boards.greenhouse.io/twilio/jobs/8494787>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | Scopely / Senior Producer - Unannounced Project | ES - Barcelona, Spain | Not specified | Not disclosed | 2026-12-16T10:29:33-05:00 | [Apply](<https://job-boards.greenhouse.io/scopely/jobs/5511246008?gh_jid=5511246008>) | Not available |
-| 55% | AbbVie / Senior Program Manager, AbbVie Care | Montreal, QC, ca | Not specified | Not disclosed | 2026-12-16T17:30:56.703Z | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017488490-senior-program-manager-abbvie-care>) | Not available |
-| 55% | OpenAI / Technical Program Manager, Hardware NPI Lab Operations &amp; Support | San Francisco, California, United States; Remote: United States | Hybrid | $226K - $285K | 2026-12-16 | [Apply](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>) | Not available |
-| 55% | Relativity Space / Spaceport Integration Program Manager | Cape Canaveral, Florida, United States | Not specified | USD 106,000-158,000 (Hiring Range:) | 2026-12-16T17:44:14-05:00 | [Apply](<https://job-boards.greenhouse.io/relativity/jobs/8989589002?gh_jid=8989589002>) | Not available |
+| 70% | Anthropic / Program Manager, Security GRC | San Francisco, CA &#124; New York City, NY | Hybrid | USD 255,000-270,000 (Annual Salary:) | 2026-12-17T17:58:51-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5513317008>) | Not available |
+| 55% | Twilio / Senior Program Manager - Disaster Recovery | Remote - US | Remote available | Not disclosed | 2026-12-17T16:46:35-05:00 | [Apply](<https://job-boards.greenhouse.io/twilio/jobs/8494787>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Scopely: Senior Producer - Unannounced Project
+### Anthropic: Program Manager, Security GRC
 
-- Job ID: greenhouse:scopely:5511246008
+- Job ID: greenhouse:anthropic:5513317008
 - Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-16T10:29:33-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/scopely/jobs/5511246008?pay_transparency=true>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
+- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
+- Publication date: 2026-12-17T17:58:51-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5513317008?pay_transparency=true>)
+- Relevant themes: Operations, ISO 27001.
 - Theme evidence: the official title or description mentions Operations.
+- Theme evidence: the official title or description mentions ISO 27001.
 
-### AbbVie: Senior Program Manager, AbbVie Care
+### Twilio: Senior Program Manager - Disaster Recovery
 
-- Job ID: smartrecruiters:AbbVie:3743990017488490
+- Job ID: greenhouse:twilio:8494787
 - Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-16T17:30:56.703Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990017488490>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### OpenAI: Technical Program Manager, Hardware NPI Lab Operations &amp; Support
-
-- Job ID: ashby:openai:1e45143e-df24-470c-b3e7-68b7da5330b0
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. Official workplaceType field: Hybrid
-- Publication date: 2026-12-16. Zoned timestamps are evaluated in California time.
-- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### Relativity Space: Spaceport Integration Program Manager
-
-- Job ID: greenhouse:relativity:8989589002
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-16T17:44:14-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/relativity/jobs/8989589002?pay_transparency=true>)
+- Work arrangement: Remote available. The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.
+- Publication date: 2026-12-17T16:46:35-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/twilio/jobs/8494787?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
@@ -98,12 +74,12 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 26 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 2 | 0 | 2 |
+| Regional technology and startups | Built In San Francisco | 3 | 25 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 3 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
-| Company careers | Branch official careers | 1 | 14 | 0 | 0 |
+| Company careers | Branch official careers | 0 | 0 | 0 | 1 |
 | Company careers | thatgamecompany official careers | 0 | 0 | 0 | 1 |
 | Company careers | Turtle Rock Studios official careers | 1 | 2 | 0 | 0 |
 | Latino and professional associations | HLPA | 0 | 0 | 0 | 1 |
@@ -114,7 +90,7 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
 | Women and inclusive career networks | Started by Women | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
+| Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
@@ -123,9 +99,9 @@ New verified employer boards retained for future searches: 0.
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 28 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 30 | 0 | 0 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
-| Remote and international | Remotely | 1 | 9 | 0 | 0 |
+| Remote and international | Remotely | 1 | 8 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
@@ -175,10 +151,6 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - lemonio: HTTPError
 - nearsure: HTTPError
 - crunchyroll: HTTPError
-- feverup / 4604794101: HTTPError
-- feverup / 4872859101: HTTPError
-- feverup / 5025670101: HTTPError
-- feverup / 5025748101: HTTPError
 - amdocs: HTTPError
 - slalom: HTTPError
 - slalombuild: HTTPError
@@ -192,16 +164,18 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - thoughtmachine: HTTPError
 - checkoutcom: HTTPError
 - flywire: HTTPError
-- CHAOS Industries: HTTPError
+- CHAOS Industries / 5257716007: HTTPError
+- CHAOS Industries / 5257632007: HTTPError
+- CHAOS Industries / 5257631007: HTTPError
 - WelbeHealth: HTTPError
 - Unknown Worlds: HTTPError
 - Turtle Rock Studios: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/datadome/jobs/senior-partner-marketing-program-manager_los-angeles: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
 - thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed
 - HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable
 - SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden
@@ -210,6 +184,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted

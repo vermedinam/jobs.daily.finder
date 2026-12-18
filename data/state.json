@@ -624,6 +624,16 @@
       "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017488490-senior-program-manager-abbvie-care",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
+    },
+    "greenhouse:anthropic:5513317008": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "greenhouse:twilio:8494787": {
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   }
 }
