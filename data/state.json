@@ -634,6 +634,46 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
+    },
+    "ashby:openai:e1b8fd3a-315c-4480-9105-98228093d429": {
+      "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "greenhouse:chime:8982114002": {
+      "url": "https://job-boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "greenhouse:chime:8993858002": {
+      "url": "https://job-boards.greenhouse.io/chime/jobs/8993858002?gh_jid=8993858002",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "greenhouse:chime:8993859002": {
+      "url": "https://job-boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "greenhouse:coreweave:4737566006": {
+      "url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4737566006",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "greenhouse:figma:6298084004": {
+      "url": "https://job-boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "smartrecruiters:AECOM2:744000167931299": {
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000167931299-chemical-warfare-material-program-manager",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "smartrecruiters:AbbVie:3743990017538967": {
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017538967-program-manager-aseptic",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   }
 }

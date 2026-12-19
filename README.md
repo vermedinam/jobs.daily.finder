@@ -10,58 +10,126 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-17
+## Dashboard: 2026-12-18
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-17. Verified at: 2026-12-17T22:20:18.603369-08:00 (America/Los_Angeles).
+Publication day: 2026-12-18. Verified at: 2026-12-18T21:58:34.315171-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 58916 | Recommended: 2 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 0
+Reviewed: 59201 | Recommended: 8 | Applied excluded: 0 | Previously seen: 0 | Unverified: 11 | Outside topic focus: 5
 
-Accessible sources: 268 | LinkedIn candidates: 0
+Accessible sources: 271 | LinkedIn candidates: 84
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 2.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 8.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | Anthropic | Program Manager, Security GRC | San Francisco, CA &#124; New York City, NY | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5513317008>) |
-| 55% | Twilio | Senior Program Manager - Disaster Recovery | Remote - US | Remote available | [Apply](<https://job-boards.greenhouse.io/twilio/jobs/8494787>) |
+| 55% | Chime Financial, Inc | Sr. Program Manager, AI and Support Experience Operations | San Francisco, CA, USA | Not specified | [Apply](<https://job-boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002>) |
+| 55% | Figma | Technical Program Manager, Business Systems | San Francisco, CA • New York, NY • United States | Not specified | [Apply](<https://job-boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004>) |
+| 55% | OpenAI | Technical Systems Program Manager, Support | San Francisco, California, United States; Remote: United States | Hybrid | [Apply](<https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429>) |
+| 55% | AECOM | Chemical Warfare Material Program Manager | Huntsville, AL, us (Remote) | Remote available | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000167931299-chemical-warfare-material-program-manager>) |
+| 55% | AbbVie | Program Manager, Aseptic | Durham, NC, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017538967-program-manager-aseptic>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | Anthropic / Program Manager, Security GRC | San Francisco, CA &#124; New York City, NY | Hybrid | USD 255,000-270,000 (Annual Salary:) | 2026-12-17T17:58:51-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5513317008>) | Not available |
-| 55% | Twilio / Senior Program Manager - Disaster Recovery | Remote - US | Remote available | Not disclosed | 2026-12-17T16:46:35-05:00 | [Apply](<https://job-boards.greenhouse.io/twilio/jobs/8494787>) | Not available |
+| 55% | Chime Financial, Inc / Sr. Program Manager, AI and Support Experience Operations | San Francisco, CA, USA | Not specified | USD 130,000-180,000 (Wage Notice) | 2026-12-18T16:56:27-05:00 | [Apply](<https://job-boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002>) | Not available |
+| 55% | Figma / Technical Program Manager, Business Systems | San Francisco, CA • New York, NY • United States | Not specified | USD 140,000-296,000 (Annual Base Salary Range:) | 2026-12-18T09:11:21-05:00 | [Apply](<https://job-boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004>) | Not available |
+| 55% | OpenAI / Technical Systems Program Manager, Support | San Francisco, California, United States; Remote: United States | Hybrid | $216K - $240K | 2026-12-18 | [Apply](<https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429>) | Not available |
+| 55% | AECOM / Chemical Warfare Material Program Manager | Huntsville, AL, us (Remote) | Remote available | Not disclosed | 2026-12-18T16:37:19.237Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000167931299-chemical-warfare-material-program-manager>) | Not available |
+| 55% | AbbVie / Program Manager, Aseptic | Durham, NC, us | Not specified | Not disclosed | 2026-12-18T17:18:28.842Z | [Apply](<https://jobs.smartrecruiters.com/AbbVie/3743990017538967-program-manager-aseptic>) | Not available |
+| 55% | Chime Financial, Inc / Sr. Program Manager, AI and Support Experience Operations | New York, NY, USA | Not specified | USD 130,000-180,000 (Wage Notice) | 2026-12-18T16:56:24-05:00 | [Apply](<https://job-boards.greenhouse.io/chime/jobs/8993858002?gh_jid=8993858002>) | Not available |
+| 55% | Chime Financial, Inc / Sr. Program Manager, AI and Support Experience Operations | Chicago, IL, USA | Not specified | USD 130,000-180,000 (Wage Notice) | 2026-12-18T16:56:22-05:00 | [Apply](<https://job-boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002>) | Not available |
+| 55% | CoreWeave / Analyst &amp; Developer Relations Program Manager | New York, NY | Not specified | Not disclosed | 2026-12-18T16:22:47-05:00 | [Apply](<https://coreweave.com/careers/job?4737566006&board=coreweave&gh_jid=4737566006>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Anthropic: Program Manager, Security GRC
+### Chime Financial, Inc: Sr. Program Manager, AI and Support Experience Operations
 
-- Job ID: greenhouse:anthropic:5513317008
+- Job ID: greenhouse:chime:8982114002
 - Application status: Not recorded as applied
-- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
-- Publication date: 2026-12-17T17:58:51-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5513317008?pay_transparency=true>)
-- Relevant themes: Operations, ISO 27001.
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T16:56:27-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/chime/jobs/8982114002?pay_transparency=true>)
+- Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
-- Theme evidence: the official title or description mentions ISO 27001.
 
-### Twilio: Senior Program Manager - Disaster Recovery
+### Figma: Technical Program Manager, Business Systems
 
-- Job ID: greenhouse:twilio:8494787
+- Job ID: greenhouse:figma:6298084004
+- Application status: Not recorded as applied
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T09:11:21-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/figma/jobs/6298084004?pay_transparency=true>)
+- Relevant themes: Agile.
+- Theme evidence: the official title or description mentions Agile.
+
+### OpenAI: Technical Systems Program Manager, Support
+
+- Job ID: ashby:openai:e1b8fd3a-315c-4480-9105-98228093d429
+- Application status: Not recorded as applied
+- Work arrangement: Hybrid. Official workplaceType field: Hybrid
+- Publication date: 2026-12-18. Zoned timestamps are evaluated in California time.
+- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### AECOM: Chemical Warfare Material Program Manager
+
+- Job ID: smartrecruiters:AECOM2:744000167931299
 - Application status: Not recorded as applied
 - Work arrangement: Remote available. The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.
-- Publication date: 2026-12-17T16:46:35-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/twilio/jobs/8494787?pay_transparency=true>)
+- Publication date: 2026-12-18T16:37:19.237Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000167931299>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### AbbVie: Program Manager, Aseptic
+
+- Job ID: smartrecruiters:AbbVie:3743990017538967
+- Application status: Not recorded as applied
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T17:18:28.842Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990017538967>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### Chime Financial, Inc: Sr. Program Manager, AI and Support Experience Operations
+
+- Job ID: greenhouse:chime:8993858002
+- Application status: Not recorded as applied
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T16:56:24-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/chime/jobs/8993858002?pay_transparency=true>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### Chime Financial, Inc: Sr. Program Manager, AI and Support Experience Operations
+
+- Job ID: greenhouse:chime:8993859002
+- Application status: Not recorded as applied
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T16:56:22-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/chime/jobs/8993859002?pay_transparency=true>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### CoreWeave: Analyst &amp; Developer Relations Program Manager
+
+- Job ID: greenhouse:coreweave:4737566006
+- Application status: Not recorded as applied
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-18T16:22:47-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/coreweave/jobs/4737566006?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
@@ -74,8 +142,8 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 25 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 3 | 0 | 0 |
+| Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
 | Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
@@ -99,9 +167,9 @@ New verified employer boards retained for future searches: 0.
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 30 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 28 | 0 | 0 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
-| Remote and international | Remotely | 1 | 8 | 0 | 0 |
+| Remote and international | Remotely | 1 | 10 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
@@ -164,13 +232,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - thoughtmachine: HTTPError
 - checkoutcom: HTTPError
 - flywire: HTTPError
-- CHAOS Industries / 5257716007: HTTPError
-- CHAOS Industries / 5257632007: HTTPError
-- CHAOS Industries / 5257631007: HTTPError
-- WelbeHealth: HTTPError
-- Unknown Worlds: HTTPError
-- Turtle Rock Studios: HTTPError
-- Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
+- Prospanica: https://jobs.prospanica.org/home/index.cfm: Host is not explicitly allowlisted
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
@@ -178,7 +240,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
 - thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed
 - HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable
-- SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden
+- SHPE: https://careercenter.shpe.org/: Host is not explicitly allowlisted
 - Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable

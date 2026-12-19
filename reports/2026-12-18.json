@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-18",
+  "verified_at": "2026-12-18T21:58:34.315171-08:00",
+  "metrics": {
+    "reviewed": 59201,
+    "sources_ok": 271,
+    "unverified": 11,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 84,
+    "linkedin": "Public access limited (HTTPError); no bypass or login attempted",
+    "errors": [
+      "cursor: HTTPError",
+      "devot: HTTPError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: Host is not explicitly allowlisted",
+      "Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: Host is not explicitly allowlisted",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 24,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 4,
+        "candidates": 1,
+        "verified": 0,
+        "issues": [
+          "https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 28,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 10,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 5,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "greenhouse:chime:8982114002",
+      "company": "Chime Financial, Inc",
+      "title": "Sr. Program Manager, AI and Support Experience Operations",
+      "location": "San Francisco, CA, USA",
+      "salary": "USD 130,000-180,000 (Wage Notice)",
+      "official_url": "https://job-boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002",
+      "posted": "2026-12-18T16:56:27-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/chime/jobs/8982114002?pay_transparency=true",
+      "description": "<h2>About the role</h2> <p>Chime is building a world-class customer (member) experience. Wrapped around our industry-leading product suite, the member experience is a critical part of why we’re the most loved checking account in America. We are obsessed with delivering frictionless experiences, providing self-service and automated capabilities to help members solve their own issues, creating virtual communities for members to support each other, and providing excellent service when members do choose to contact us. Our member obsession shows up in every part of the member experience.</p> <p>As a Senior Program Manager of the Member and Agent Intelligence Operations team,&nbsp; you are a key member of the Member Strategy &amp; Experience Operations organization responsible for delivering successful insights, initiatives and recommendations to improve our member experience. As a program leader, you will use quantitative and qualitative analysis to help Chime identify areas of opportunity that provide the most value towards our KPIs. You will use various points of data to develop insights, turn those insights into recommendations, and through your cross-functional partnerships, help launch initiatives to improve the member and agent experience. Using your relationships &amp; your ability to manage change, you will help the organization rally around your initiatives and be able to tell the story of how your initiatives met your targeted goals.</p> <h2>In this role, you can expect to</h2> <ul> <li>Own the end-to-end member experience for voice across the IVR and Gen AI Voicebot channelsDrive the development of the IVR roadmap in close partnership with Product and Operations teams</li> <li>Own, analyze,&nbsp; and optimize key IVR member experience and operational metrics</li> <li>Translate business and technical requirements into roadmap deliverables</li> <li>Deep dive into performance data for the voice channels to understand the key drivers for key metrics</li> <li>Deliver weekly and monthly insights and roadmaps for the Voice support channels</li> <li>Develop a robust set of leading indicators for Voice bot performance</li> <li>Partner closely with IVR and AR tools,&nbsp; platforms, and vendors&nbsp; to improve and optimize performance</li> </ul> <h2>To thrive in this role, you have</h2> <ul> <li>7+ years of experience leading cross-functional initiatives in product management, program management, or consulting, ideally in customer experience.</li> <li>5+ years developing product roadmaps and working with product, engineering and operations teams</li> <li>2+ plus years experience operationalizing and managing Gen AI customer experience products and features</li> <li>Strong project management experience; you have a demonstrated track record of multi-tasking and coordinating efforts across multiple stakeholders&nbsp;</li> <li>Strong ability to understand and synthesize insights into meaningful and actionable steps.</li> <li>Excellent communication and presentation skills; a track record of successful engagement of both internal and external stakeholders</li> <li>Ability to synthesize disparate information quickly to develop a succinct, accurate summary of the opportunity/need.&nbsp;</li> <li>Demonstrated the ability to influence and foster deep positive relationships with external partners.</li> <li>Comfortable in a fast-paced environment where vision remains the same but information may not be 100% available and priorities can change frequently</li> <li>Ability and willingness to travel domestically and internationally, approx. 25% of the time</li> </ul> <p>#LI-Onsite #LI-AM1</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=\"title\">Wage Notice</div><div class=\"pay-range\"><span>$130,000</span><span class=\"divider\">&mdash;</span><span>$180,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>A little about us</strong></span></h2> <p><span style=\"font-family: helvetica, arial, sans-serif;\">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Because if we don't—who will?</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p> <h2>&nbsp;</h2> <h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>What we offer for our full-time, regular employees</strong></span></h2> <ul> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏝 Generous vacation policy and company-wide paid days off</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🫂 1% of your time off to support local community organizations of your choice</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👪 Access to family planning reimbursement</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li> </ul> <p>&nbsp;</p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact:&nbsp;<span style=\"text-decoration: underline; color: rgb(35, 111, 161);\"><a style=\"color: rgb(35, 111, 161); text-decoration: underline;\" href=\"mailto:accommodations@chime.com\">accommodations@chime.com</a></span>.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">To learn more about how Chime collects and uses your personal information during the application process, please see the <a href=\"https://www.chime.com/careers/chime-applicant-privacy-notice/\"><span style=\"text-decoration: underline; color: rgb(35, 111, 161);\">Chime Applicant Privacy Notice</span>. </a></span></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "Sr. Program Manager, AI and Support Experience Operations. About the role Chime is building a world-class customer (member) experience. Wrapped around our in"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:figma:6298084004",
+      "company": "Figma",
+      "title": "Technical Program Manager, Business Systems ",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "salary": "USD 140,000-296,000 (Annual Base Salary Range:)",
+      "official_url": "https://job-boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004",
+      "posted": "2026-12-18T09:11:21-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs/6298084004?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We’re looking for an experienced Technical Program Manager (TPM) to join our Technology Services team. In this role, you’ll partner with our Business (Finance, GTM, Engineering) and Technology teams (Business Systems, GRC &amp; IT) to lead cross-functional programs that are critical to how we scale. You’ll ensure alignment across teams, deliver on commitments, and clear roadblocks so we can move forward together. Beyond execution, you’ll roll up your sleeves to shape how teams work together—championing tools, advancing AI and automation adoption, and solving tough problems with scalable, repeatable practices.</p> <p>This is a full time role that can be held from one of our US hubs or remotely in the United States.</p> <h4>What you'll do at Figma:</h4> <ul> <li>Lead highly cross-functional programs, using strong TPM craft and collaboration skills to deliver complex initiatives</li> <li>Drive project alignment by managing dependencies, guiding technical discussions, and making sure the right conversations happen at the right time</li> <li>Anticipate risks and blockers, escalate when needed, and keep momentum toward resolution</li> <li>Influence outcomes by building trusted, strong partnerships across the organization</li> <li>Champion effective ways of working—finding the right balance of tools, structure &amp; practices while continuously improving how we collaborate and deliver on our commitments</li> </ul> <h4>We’d love to hear from you if you have:</h4> <ul> <li>5+ years of program and project management experience in a cloud/SaaS environment, supporting technology teams</li> <li>Comfort diving into technical details and using that knowledge to guide conversations, drive alignment, and solve tough challenges</li> <li>The ability to thrive in ambiguity, operating with autonomy to create clarity and momentum</li> <li>Understanding of different communication styles, knowing when to dive deep, when to zoom out, and how to adapt to your audience</li> <li>A track record of building a culture of knowledge-sharing and transparency through strong collaboration</li> <li>Proficiency with project management and collaboration tools (Asana, GSuite, Zoom, Notion, Figma, etc.) and the judgment to tailor their use to the team’s needs</li> </ul> <h4>While it’s not required, it’s an added plus if you also have:</h4> <ul> <li>PMP &amp; Scrum Certifications&nbsp;</li> <li>Prior experience with business systems that support QTC (billing platforms, Salesforce, NetSuite)</li> </ul> <p>At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong><span style=\"font-size: 16px;\">Pay Transparency Disclosure</span></strong></p> <p>Job level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.&nbsp;</p> <p>Figma offers equity to employees, as well as a competitive package of additional benefits, including health, dental, and vision coverage; retirement benefits with company contributions; parental leave and reproductive or family planning support; mental health and wellness benefits; and paid time off. Figma provides paid sick leave, holidays, and other leave benefits in compliance with applicable federal, state, and local laws, including the requirements of the Washington Minimum Wage Act and related regulations. Exempt employees are eligible for employer‑provided paid flexible PTO in addition to flexible paid sick leave. PTO is subject to manager approval. Additional benefits may include company recharge days, cell phone and home internet reimbursements, and a number of lifestyle spending accounts. Figma also offers sales incentive compensation for most sales roles and an annual bonus plan for eligible non-sales roles. All compensation and benefits are subject to applicable plan terms and may be modified by Figma at any time, consistent with applicable law.</p></div><div class=\"title\">Annual Base Salary Range:</div><div class=\"pay-range\"><span>$140,000</span><span class=\"divider\">&mdash;</span><span>$296,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an <a href=\"https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf\">equal opportunity workplace</a> - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status<strong>, </strong>or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.</p> <p>We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please reach out to <a href=\"mailto:accommodations-ext@figma.com\">accommodations-ext@figma.com</a>. These modifications enable an individual with a disability to have an equal opportunity not only to get a job, but successfully perform their job tasks to the same extent as people without disabilities.&nbsp;</p> <p>Examples of accommodations include but are not limited to:&nbsp;</p> <ul> <li>Holding interviews in an accessible location</li> <li>Enabling closed captioning on video conferencing</li> <li>Ensuring all written communication be compatible with screen readers</li> <li>Changing the mode or format of interviews&nbsp;</li> </ul> <p>To ensure the integrity of our hiring process and facilitate a more personal connection, we require all candidates keep their cameras on during video interviews. Additionally, if hired you will be required to attend in person onboarding.</p> <p>By applying for this job, the candidate acknowledges and agrees that any personal data contained in their application or supporting materials will be processed in accordance with <a class=\"c-link c-link--underline\" href=\"https://www.figma.com/legal/candidate-privacy-notice/\" target=\"_blank\" data-stringify-link=\"https://www.figma.com/legal/candidate-privacy-notice/\" data-sk=\"tooltip_parent\">Figma's Candidate Privacy Notice</a>.</p> <p><strong>Application limits:</strong> To help candidates focus on the opportunities most relevant to their skills and experience, Figma limits the number and frequency of applications. These limits apply to all roles:</p> <ul> <li>Candidates may submit up to 5 applications during any rolling 30-day period.</li> <li>Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.</li> </ul> <p>Once the applicable days has passed, candidates are welcome to apply again.</p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Agile"
+      ],
+      "focus_evidence": {
+        "Agile": "’s not required, it’s an added plus if you also have: PMP & Scrum Certifications Prior experience with business systems that support QTC (billing platforms, Salesfor"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Agile"
+      ]
+    },
+    {
+      "id": "ashby:openai:e1b8fd3a-315c-4480-9105-98228093d429",
+      "company": "OpenAI",
+      "title": "Technical Systems Program Manager, Support",
+      "location": "San Francisco, California, United States; Remote: United States",
+      "salary": "$216K - $240K",
+      "official_url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+      "posted": "2026-12-18",
+      "date_evidence": "JobPosting.datePosted",
+      "evidence_url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+      "description": "About the Team The User Operations team (Support) is central to ensuring that our customers' experience with our products is nothing short of exceptional. We resolve complex issues, provide technical guidance, and support customers in maximizing value and adoption from deploying our products. We work closely with Sales, Technical Success, Product, Engineering and others to deliver the best possible experience to our customers at scale. OpenAI's customers represent a range of diverse backgrounds and maturity, from early-stage startups to established global enterprises. About the Role As a Technical Systems Program Manager on the Support team, you’ll lead programs across our CRM, internal tools, and data infrastructure. You’ll trace how customer information moves between Salesforce and connected systems, identify where workflows break down, and work with Engineering to fix them. You’ll partner with Revenue Operations, Data, and Enterprise Platform teams to prioritize changes, design integrations, and build and test AI-assisted workflows. You’ll decide where automation can help and where a person needs to review the result. This role is based in San Francisco, CA, and the team works a hybrid schedule (Monday - Wednesday in office). We will offer relocation assistance if needed. In this role, you will: Own the strategy and execution of cross-functional initiatives spanning Support’s CRM platforms, internal tooling, and data infrastructure. Partner with senior business stakeholders and engineering teams to identify operational pain points, define scalable solutions, evaluate technical tradeoffs, and execute across Salesforce and adjacent platforms Align cross-functional stakeholders including Revenue Operations, Support Delivery, Risk, Engineering, Data, Legal, and Enterprise Platform teams while driving prioritization and execution Help design and operationalize AI-native workflows by defining and building scalable automation, orchestration, agentic workflows, and human-in-the-loop processes in partnership with cross-functional teams You might thrive in this role if you have: You have 8+ years of experience driving high-impact technical programs in a program management, technical program management or adjacent role Strong understanding of CRM workflows and customer systems supporting user operations or support organizations Experience working across CRM systems, routing engines, and adjacent systems Proven ability to drive complex cross-functional initiatives from discovery and stakeholder alignment through execution and operationalization Strong technical fluency across APIs, integrations, data modeling, data ingestion and egress, event-driven architectures, enterprise SaaS ecosystems, and Salesforce platform capabilities Experience partnering closely with Engineering, Revenue Operations, Security, and Enterprise Platform teams Experience operating within SOX/SOC2-controlled environments with strong understanding of SDLC, QA, release management, and operational governance Strong written and verbal communication skills with the ability to clearly communicate priorities, tradeoffs, risks, and execution plans Ability to independently reason through technical system design, integration dependencies, and operational tradeoffs alongside engineering teams Experience working within AI-native, high-growth, or highly ambiguous operating environments About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement . Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations. To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link . OpenAI Global Applicant Privacy Policy At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+      "linkedin_url": "",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Official workplaceType field: Hybrid",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "l Systems Program Manager, Support. About the Team The User Operations team (Support) is central to ensuring that our customers' experience with our products is nothing s"
+      },
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000167931299",
+      "company": "AECOM",
+      "title": "Chemical Warfare Material Program Manager",
+      "location": "Huntsville, AL, us (Remote)",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000167931299-chemical-warfare-material-program-manager",
+      "posted": "2026-12-18T16:37:19.237Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000167931299",
+      "description": "Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. AECOM has a need for a Chemical Warfare Material Manager to based anywhere in the United States. You will work with a team of technical experts to deliver remediation services to our clients in the Federal market. In this role, you will perform a variety of functions and serve as a Deputy Program and Client Manager for the USACE Huntsville Center.. This position can be remote. AECOM is proud to provide our employees with exciting, challenging projects and career opportunities. Imagine working on rewarding projects and having access to exceptional training and career development opportunities. Working at AECOM means being part of a global team, working with award-winning professionals across the world. Responsibilities will include, but may not be limited to the following: Manage/perform CWM removal under a FFP or CPFF contract for USACE Develop complex technical approaches and competitive pricing for the identification and removal of CWM and/or traditional munitions. Prepare CWM workplans and schedules, managed budgets and quality, and lead field teams during removal actions in the field. MINIMUM REQUIREMENTS: BS/BA in engineering, environmental science, soil science, geology and or an earth science-related field 10+ years’ experience, including 2 years of leadership, as a Project Manager of federal projects and or demonstrated equivalency of experience and /or education Due to the nature of the work, US citizenship is required PREFERRED REQUIREMENTS: USACE MMRP experience performing CWM remediation operations. Thorough knowledge of USACE EP 75-1-3 and been involved with the development and implementation of a DDESB-approved Chemical Safety Submission (CSS) to conduct CWM removal actions. 5+ years’ experience managing CWM task order work for USACE Huntsville Center strongly preferred Demonstrated ability to manage projects to scope, schedule, and budget Knowledge of project financial accounting, reporting, and controls Excellent communication and interpersonal skills, including both oral and written Organizational management skills and ability to perform detail-oriented work Experienced on MMR programs, including CWM and advanced geophysical classification Experience managing CWM projects for the USACE Huntsville Center and/or Redstone Arsenal. Demonstrated proposal-writing skills, Multiple Award Task Order Contract proposals Demonstrated ability to market and win work successfully and effectively Advanced knowledge of DoD and USACE MMR focusing on CWM requirements and processes Excellent and relevant references Position may require travel THIS POSTING IS FOR A CURRENT VACANCY, AND AECOM INTENDS TO FILL THIS POSITION BY MARCH 15, 2027. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "UIREMENTS: USACE MMRP experience performing CWM remediation operations. Thorough knowledge of USACE EP 75-1-3 and been involved with the development and implementation of"
+      },
+      "work_mode": "Remote available",
+      "work_mode_evidence": "The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AbbVie:3743990017538967",
+      "company": "AbbVie",
+      "title": "Program Manager, Aseptic",
+      "location": "Durham, NC, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017538967-program-manager-aseptic",
+      "posted": "2026-12-18T17:18:28.842Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AbbVie/postings/3743990017538967",
+      "description": "About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com . Follow @abbvie on LinkedIn, Facebook , Instagram , X and YouTube. New to North Carolina. Known for pursuing breakthroughs in medicine. Ready to join our team? At AbbVie, we bring together talented people and innovative science to develop medicines that help patients. Now, we’re bringing that commitment to Durham, North Carolina, with a new manufacturing campus that will expand our ability to produce medicines and create opportunities in the Research Triangle. The campus will integrate advanced manufacturing, laboratory technologies and AI to support the production of immunology, oncology and neuroscience medicines. The first phase will include manufacturing facilities, next-generation laboratories, a warehouse, administrative offices and employee wellness facilities. To learn more about this investment, please visit https://www.abbvie.com/abbvie-north-carolina-manufacturing.html We are now recruiting our Program Manager as part of the core start up leadership team . ROLE DESCRIPTION Leads complex, enterprise-wide project governance and commercial strategy initiatives, applying advanced professional expertise to deliver measurable outcomes across global programs, transformation portfolios, and project finance environments. The role manages work through cross-functional teams and partners, without direct people-management responsibility. Owns end-to-end delivery of strategic programs and workstreams, establishing governance, financial discipline, commercial alignment, and delivery transparency. Integrates plans, dependencies, resources, risks, and stakeholder expectations to enable timely decisions and sustainable business results. KEY RESPONSIBILITIES Global Program & Transformation Delivery Integrated Planning, Dependencies & Resources Procurement, Contracts & Commercial Strategy Risk, Issue & Root-Cause Resolution Stakeholder Engagement & Executive Reporting Methods, Documentation & Continuous Improvement 1. Portfolio Governance & Project Finance — Design and operate project finance portfolio governance that supports investment discipline, prioritization, and executive decision-making. Establish consistent financial controls, business-case standards, and performance measures across the portfolio. Translate portfolio insights into clear recommendations on funding, value realization, and corrective actions. 2. Global Program & Transformation Delivery — Lead end-to-end delivery of complex global programs and transformation workstreams from initiation through closeout. Define integrated plans, milestones, deliverables, and acceptance criteria aligned to strategic objectives. Coordinate cross-functional teams to sustain momentum and deliver committed outcomes. 3. Integrated Planning, Dependencies & Resources — Sequence work across interdependent initiatives, identifying critical paths, handoffs, and resource constraints. Align capacity, priorities, and delivery timelines with functional leaders and program sponsors. Anticipate dependency impacts and adjust plans to protect enterprise commitments. 4. Procurement, Contracts & Commercial Strategy — Shape commercial strategies that balance value, risk, cost, supplier capability, and delivery requirements. Partner with procurement, legal, finance, and business stakeholders on sourcing, contracting, and vendor governance. Monitor commercial commitments and escalate material contractual, financial, or delivery exposures. 5. Risk, Issue & Root-Cause Resolution — Identify, assess, and manage program risks, issues, assumptions, and decisions using disciplined governance practices. Lead structured root-cause analysis and coordinate practical recovery plans for complex delivery challenges. Escalate significant matters with clear options, impacts, and recommended actions. 6. Stakeholder Engagement & Executive Reporting — Build productive relationships with senior stakeholders, sponsors, functional leaders, and external partners. Deliver concise reporting on milestones, risks, financial performance, dependencies, and deliverables. Facilitate governance forums that enable timely decisions, accountability, and alignment. 7. Methods, Documentation & Continuous Improvement — Apply and strengthen program and project management methods, tools, controls, and documentation standards. Improve governance processes, reporting quality, and delivery practices through lessons learned and data-driven insights. Promote repeatable ways of working that improve transparency, efficiency, and execution quality. EDUCATION AND EXPERIENCE Bachelor’s degree in engineering or science required; master’s degree or MBA preferred. 8–10 years of progressive experience in program/project management, portfolio governance, transformation, project finance, commercial strategy, or related disciplines. Demonstrated success delivering complex, cross-functional programs or workstreams in a matrixed, global, or enterprise environment. Strong negotiation and communication skills are required. Strong proficiency in setting up of WBS, SAP finance, legal agreements for equipment and services, digital and AI literacy. Experience in planning software such as Primavera is an advantage. CORE SKILLS AND CAPABILITIES Advanced program and project management expertise, including planning, governance, dependency management, and delivery controls. Strong financial, commercial, procurement, and contract-management acumen. Ability to analyze complex information, resolve issues at root cause, and translate findings into clear actions. Excellent executive communication, stakeholder engagement, facilitation, and influencing skills. Proficiency with project and portfolio management methods, reporting tools, and governance documentation. Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our long-term incentive programs. Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law.​ AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community. Equal Opportunity Employer/Veterans/Disabled. US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more: https://www.abbvie.com/join-us/reasonable-accommodations.html",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "r Engagement & Executive Reporting Methods, Documentation & Continuous Improvement 1. Portfolio Governance & Project Finance — Design and operate project finance portfolio governance"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:chime:8993858002",
+      "company": "Chime Financial, Inc",
+      "title": "Sr. Program Manager, AI and Support Experience Operations",
+      "location": "New York, NY, USA",
+      "salary": "USD 130,000-180,000 (Wage Notice)",
+      "official_url": "https://job-boards.greenhouse.io/chime/jobs/8993858002?gh_jid=8993858002",
+      "posted": "2026-12-18T16:56:24-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/chime/jobs/8993858002?pay_transparency=true",
+      "description": "<h2>About the role</h2> <p>Chime is building a world-class customer (member) experience. Wrapped around our industry-leading product suite, the member experience is a critical part of why we’re the most loved checking account in America. We are obsessed with delivering frictionless experiences, providing self-service and automated capabilities to help members solve their own issues, creating virtual communities for members to support each other, and providing excellent service when members do choose to contact us. Our member obsession shows up in every part of the member experience.</p> <p>As a Senior Program Manager of the Member and Agent Intelligence Operations team,&nbsp; you are a key member of the Member Strategy &amp; Experience Operations organization responsible for delivering successful insights, initiatives and recommendations to improve our member experience. As a program leader, you will use quantitative and qualitative analysis to help Chime identify areas of opportunity that provide the most value towards our KPIs. You will use various points of data to develop insights, turn those insights into recommendations, and through your cross-functional partnerships, help launch initiatives to improve the member and agent experience. Using your relationships &amp; your ability to manage change, you will help the organization rally around your initiatives and be able to tell the story of how your initiatives met your targeted goals.</p> <h2>In this role, you can expect to</h2> <ul> <li>Own the end-to-end member experience for voice across the IVR and Gen AI Voicebot channelsDrive the development of the IVR roadmap in close partnership with Product and Operations teams</li> <li>Own, analyze,&nbsp; and optimize key IVR member experience and operational metrics</li> <li>Translate business and technical requirements into roadmap deliverables</li> <li>Deep dive into performance data for the voice channels to understand the key drivers for key metrics</li> <li>Deliver weekly and monthly insights and roadmaps for the Voice support channels</li> <li>Develop a robust set of leading indicators for Voice bot performance</li> <li>Partner closely with IVR and AR tools,&nbsp; platforms, and vendors&nbsp; to improve and optimize performance</li> </ul> <h2>To thrive in this role, you have</h2> <ul> <li>7+ years of experience leading cross-functional initiatives in product management, program management, or consulting, ideally in customer experience.</li> <li>5+ years developing product roadmaps and working with product, engineering and operations teams</li> <li>2+ plus years experience operationalizing and managing Gen AI customer experience products and features</li> <li>Strong project management experience; you have a demonstrated track record of multi-tasking and coordinating efforts across multiple stakeholders&nbsp;</li> <li>Strong ability to understand and synthesize insights into meaningful and actionable steps.</li> <li>Excellent communication and presentation skills; a track record of successful engagement of both internal and external stakeholders</li> <li>Ability to synthesize disparate information quickly to develop a succinct, accurate summary of the opportunity/need.&nbsp;</li> <li>Demonstrated the ability to influence and foster deep positive relationships with external partners.</li> <li>Comfortable in a fast-paced environment where vision remains the same but information may not be 100% available and priorities can change frequently</li> <li>Ability and willingness to travel domestically and internationally, approx. 25% of the time</li> </ul> <p>#LI-Onsite #LI-AM1</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=\"title\">Wage Notice</div><div class=\"pay-range\"><span>$130,000</span><span class=\"divider\">&mdash;</span><span>$180,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>A little about us</strong></span></h2> <p><span style=\"font-family: helvetica, arial, sans-serif;\">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Because if we don't—who will?</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p> <h2>&nbsp;</h2> <h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>What we offer for our full-time, regular employees</strong></span></h2> <ul> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏝 Generous vacation policy and company-wide paid days off</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🫂 1% of your time off to support local community organizations of your choice</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👪 Access to family planning reimbursement</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li> </ul> <p>&nbsp;</p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact:&nbsp;<span style=\"text-decoration: underline; color: rgb(35, 111, 161);\"><a style=\"color: rgb(35, 111, 161); text-decoration: underline;\" href=\"mailto:accommodations@chime.com\">accommodations@chime.com</a></span>.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">To learn more about how Chime collects and uses your personal information during the application process, please see the <a href=\"https://www.chime.com/careers/chime-applicant-privacy-notice/\"><span style=\"text-decoration: underline; color: rgb(35, 111, 161);\">Chime Applicant Privacy Notice</span>. </a></span></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "Sr. Program Manager, AI and Support Experience Operations. About the role Chime is building a world-class customer (member) experience. Wrapped around our in"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:chime:8993859002",
+      "company": "Chime Financial, Inc",
+      "title": "Sr. Program Manager, AI and Support Experience Operations",
+      "location": "Chicago, IL, USA",
+      "salary": "USD 130,000-180,000 (Wage Notice)",
+      "official_url": "https://job-boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002",
+      "posted": "2026-12-18T16:56:22-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/chime/jobs/8993859002?pay_transparency=true",
+      "description": "<h2>About the role</h2> <p>Chime is building a world-class customer (member) experience. Wrapped around our industry-leading product suite, the member experience is a critical part of why we’re the most loved checking account in America. We are obsessed with delivering frictionless experiences, providing self-service and automated capabilities to help members solve their own issues, creating virtual communities for members to support each other, and providing excellent service when members do choose to contact us. Our member obsession shows up in every part of the member experience.</p> <p>As a Senior Program Manager of the Member and Agent Intelligence Operations team,&nbsp; you are a key member of the Member Strategy &amp; Experience Operations organization responsible for delivering successful insights, initiatives and recommendations to improve our member experience. As a program leader, you will use quantitative and qualitative analysis to help Chime identify areas of opportunity that provide the most value towards our KPIs. You will use various points of data to develop insights, turn those insights into recommendations, and through your cross-functional partnerships, help launch initiatives to improve the member and agent experience. Using your relationships &amp; your ability to manage change, you will help the organization rally around your initiatives and be able to tell the story of how your initiatives met your targeted goals.</p> <h2>In this role, you can expect to</h2> <ul> <li>Own the end-to-end member experience for voice across the IVR and Gen AI Voicebot channelsDrive the development of the IVR roadmap in close partnership with Product and Operations teams</li> <li>Own, analyze,&nbsp; and optimize key IVR member experience and operational metrics</li> <li>Translate business and technical requirements into roadmap deliverables</li> <li>Deep dive into performance data for the voice channels to understand the key drivers for key metrics</li> <li>Deliver weekly and monthly insights and roadmaps for the Voice support channels</li> <li>Develop a robust set of leading indicators for Voice bot performance</li> <li>Partner closely with IVR and AR tools,&nbsp; platforms, and vendors&nbsp; to improve and optimize performance</li> </ul> <h2>To thrive in this role, you have</h2> <ul> <li>7+ years of experience leading cross-functional initiatives in product management, program management, or consulting, ideally in customer experience.</li> <li>5+ years developing product roadmaps and working with product, engineering and operations teams</li> <li>2+ plus years experience operationalizing and managing Gen AI customer experience products and features</li> <li>Strong project management experience; you have a demonstrated track record of multi-tasking and coordinating efforts across multiple stakeholders&nbsp;</li> <li>Strong ability to understand and synthesize insights into meaningful and actionable steps.</li> <li>Excellent communication and presentation skills; a track record of successful engagement of both internal and external stakeholders</li> <li>Ability to synthesize disparate information quickly to develop a succinct, accurate summary of the opportunity/need.&nbsp;</li> <li>Demonstrated the ability to influence and foster deep positive relationships with external partners.</li> <li>Comfortable in a fast-paced environment where vision remains the same but information may not be 100% available and priorities can change frequently</li> <li>Ability and willingness to travel domestically and internationally, approx. 25% of the time</li> </ul> <p>#LI-Onsite #LI-AM1</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=\"title\">Wage Notice</div><div class=\"pay-range\"><span>$130,000</span><span class=\"divider\">&mdash;</span><span>$180,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>A little about us</strong></span></h2> <p><span style=\"font-family: helvetica, arial, sans-serif;\">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Because if we don't—who will?</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p> <h2>&nbsp;</h2> <h2><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>What we offer for our full-time, regular employees</strong></span></h2> <ul> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🏝 Generous vacation policy and company-wide paid days off</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">🫂 1% of your time off to support local community organizations of your choice</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">👪 Access to family planning reimbursement</span></li> <li style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-family: helvetica, arial, sans-serif;\">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li> </ul> <p>&nbsp;</p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact:&nbsp;<span style=\"text-decoration: underline; color: rgb(35, 111, 161);\"><a style=\"color: rgb(35, 111, 161); text-decoration: underline;\" href=\"mailto:accommodations@chime.com\">accommodations@chime.com</a></span>.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif;\">To learn more about how Chime collects and uses your personal information during the application process, please see the <a href=\"https://www.chime.com/careers/chime-applicant-privacy-notice/\"><span style=\"text-decoration: underline; color: rgb(35, 111, 161);\">Chime Applicant Privacy Notice</span>. </a></span></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "Sr. Program Manager, AI and Support Experience Operations. About the role Chime is building a world-class customer (member) experience. Wrapped around our in"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:coreweave:4737566006",
+      "company": "CoreWeave",
+      "title": "Analyst & Developer Relations Program Manager",
+      "location": "New York, NY",
+      "salary": "Not disclosed",
+      "official_url": "https://coreweave.com/careers/job?4737566006&board=coreweave&gh_jid=4737566006",
+      "posted": "2026-12-18T16:22:47-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs/4737566006?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=\"http://www.coreweave.com/\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU\">www.coreweave.com</a>.</span></div> </div> </div> </div> </div></div><p><strong>About the Team</strong></p> <p>CoreWeave is seeking a <strong>Analyst &amp; Developer Relations Program Manager </strong>&nbsp;to sit within our <strong>Product Marketing (PMM)</strong> team. In this role, you will lead strategy, planning, and execution for analyst- and developer-centric events, working in close partnership with AR, DevRel, Product Marketing, and our centralized Event Marketing team.</p> <p>You will champion experiences that showcase how developers and technical influencers interact with CoreWeave—from hands-on workshops and developer summits to high-touch analyst roundtables and advisory councils. You’ll bridge product positioning with flawless event execution to ensure CoreWeave’s technical capabilities and platform ecosystem shine across every touchpoint.</p> <p><strong>Key Responsibilities:</strong></p> <ul> <li>Lead the end-to-end event management strategy and execution for analyst and developer-centric events, including developer summits, analyst days, advisory boards, workshops, and roundtables.</li> <li>Partner closely with the central Event Marketing team on global logistics, venue selection, vendor management, budget tracking, and event operations.</li> <li>Collaborate with Product Marketing, Analyst Relations, and Developer Relations teams to shape technical agendas, speaker tracks, demo experiences, and content themes.</li> <li>Manage event promotion, attendee recruitment, registration workflows, speaker preparation, and post-event nurture and reporting.</li> <li>Drive targeted event activations for key technical initiatives, such as CoreWeave Forge and Physical AI, highlighting developer tools, APIs, and real-world ML workflows.</li> <li>Oversee third-party developer conference sponsorships, technical meetups, and analyst community engagements, ensuring strong brand presence and lead follow-through.</li> <li>Manage program budgets, vendor contracts, sponsor opportunities, and ROI measurement across all AR and DevRel events.</li> <li>Coordinate run-of-show, technical stage setups, hands-on lab environments, and speaker rehearsals alongside technical leads and DevRel advocates.</li> </ul> <p><strong>Qualifications:&nbsp;</strong></p> <ul> <li>5–8 years of experience in event management, field marketing, or developer marketing within B2B SaaS, cloud infrastructure, or developer-centric technology companies.</li> <li>Proven track record of planning and executing technical events, including developer summits, user groups, hackathons, and analyst advisory days.</li> <li>Demonstrated ability to work within a Product Marketing organization while bridging technical teams (DevRel, AR, Engineering) and centralized Event Ops.</li> <li>Strong project management skills, including budget management, vendor negotiations, timeline tracking, and event technology platforms (e.g., registration, mobile apps, hybrid streaming).</li> <li>Understanding of developer and industry analyst audiences, with empathy for technical content, hands-on demos, and peer networking needs.</li> <li>Excellent storytelling skills rooted in real developer workflows and outcomes.</li> <li>Exceptional communication, organizational, and cross-functional leadership abilities.</li> </ul> <p><strong>Preferred Skills:</strong></p> <ul> <li>Experience working directly with Developer Relations (DevRel) or Analyst Relations (AR) teams on event messaging and agenda development.</li> <li>Familiarity with open-source ecosystems or technical influencer programs.</li> <li>Experience supporting multi-product or multi-brand organizations.</li> <li>Passion for creating memorable, high-impact experiences for technical and analytical audiences.</li> <li>Strong problem-solving skills with a proactive and analytical mindset, with a demonstrated ability to work collaboratively in a fast-paced environment.</li> </ul> <p><strong>Why CoreWeave?</strong></p> <p>At CoreWeave, we work hard, have fun, and move fast! We’re in an exciting stage of hyper-growth that you will not want to miss out on. We’re not afraid of a little chaos, and we’re constantly learning. Our team cares deeply about how we build our product and how we work together, which is represented through our core values:&nbsp;</p> <ul> <li>Be Curious at Your Core</li> <li>Act Like an Owner</li> <li>Empower Employees</li> <li>Deliver Best-in-Class Client Experiences</li> <li>Achieve More Together</li> </ul> <p>We support and encourage an entrepreneurial outlook and independent thinking. We foster an environment that encourages collaboration and enables the development of innovative solutions to complex problems. As we get set for takeoff, the organization's growth opportunities are constantly expanding. You will be surrounded by some of the best talent in the industry, who will want to learn from you, too. Come join us!&nbsp;&nbsp;</p> <p><strong>Compensation &amp; Benefits</strong></p> <p><em data-stringify-type=\"italic\">The base salary range for this role is $177,000 to $237,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).</em></p> <p>&nbsp;</p><div class=\"content-conclusion\"><p><strong>What We Offer</strong></p> <p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p> <ul> <li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li> <li>Company-paid Life Insurance&nbsp;</li> <li>Voluntary supplemental life insurance&nbsp;</li> <li>Short and long-term disability insurance&nbsp;</li> <li>Flexible Spending Account</li> <li>Health Savings Account</li> <li>Tuition Reimbursement&nbsp;</li> <li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li> <li>Mental Wellness Benefits through Spring Health&nbsp;</li> <li>Family-Forming support provided by Carrot</li> <li>Paid Parental Leave&nbsp;</li> <li>Flexible, full-service childcare support with Kinside</li> <li>401(k) with a generous employer match</li> <li>Flexible PTO</li> <li>Catered lunch each day in our office and data center locations</li> <li>A casual work environment</li> <li>A work culture focused on innovative disruption</li> </ul> <p><strong>California Applicants</strong></p> <p><a href=\"https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing\" target=\"_blank\">California Consumer Privacy Act&nbsp;</a></p> <p><strong>Equal Opportunity &amp; Accommodations</strong></p> <p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p> <p><em>As part of this commitment and consistent with the </em><a href=\"https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination\" target=\"_blank\"><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=\"mailto:careers@coreweave.com\">careers@coreweave.com</a>.</em></p> <p><strong>Export Control Compliance</strong></p> <p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ue selection, vendor management, budget tracking, and event operations. Collaborate with Product Marketing, Analyst Relations, and Developer Relations teams to shape tech"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    }
+  ]
+}
