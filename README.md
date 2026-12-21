@@ -10,17 +10,17 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-19
+## Dashboard: 2026-12-20
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-19. Verified at: 2026-12-19T21:57:19.344760-08:00 (America/Los_Angeles).
+Publication day: 2026-12-20. Verified at: 2026-12-20T22:59:08.717323-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59128 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 0
+Reviewed: 59003 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 4 | Outside topic focus: 0
 
-Accessible sources: 271 | LinkedIn candidates: 21
+Accessible sources: 271 | LinkedIn candidates: 77
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
@@ -51,8 +51,8 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -142,9 +142,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
-- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
