@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-21",
+  "verified_at": "2026-12-21T23:23:19.939671-08:00",
+  "metrics": {
+    "reviewed": 59048,
+    "sources_ok": 271,
+    "unverified": 3,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 92,
+    "linkedin": "Public access available: 42 searches; publication dates verified only against official sources",
+    "errors": [
+      "cursor: HTTPError",
+      "devot: HTTPError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden",
+      "HOPE - Hispanas Organized for Political Equality: https://www.governmentjobs.com/careers/oaklandca/jobs/5436057-0/program-analyst-iii-selective-certification-cultural-funding-coordinator: <urlopen error timed out>",
+      "Lean In Latinas: https://leaninlatinas.org/resources/: <urlopen error [Errno 101] Network is unreachable>",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+      "Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": [
+          "https://www.governmentjobs.com/careers/oaklandca/jobs/5436057-0/program-analyst-iii-selective-certification-cultural-funding-coordinator: <urlopen error timed out>"
+        ]
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://leaninlatinas.org/resources/: <urlopen error [Errno 101] Network is unreachable>"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 22,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 2,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+          "https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 31,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 10,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 2,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "smartrecruiters:Intuitive:744000168248241",
+      "company": "Intuitive",
+      "title": "Technical Program Manager",
+      "location": "Sunnyvale, CA, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/Intuitive/744000168248241-technical-program-manager",
+      "posted": "2026-12-21T14:56:04.383Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/Intuitive/postings/744000168248241",
+      "description": "It started with a simple idea: what if surgery could be less invasive and recovery less painful? Nearly 30 years later, that question still fuels everything we do at Intuitive. As a global leader in robotic-assisted surgery and minimally invasive care, our technologies—like the da Vinci surgical system and Ion—have transformed how care is delivered for millions of patients worldwide. We’re a team of engineers, clinicians, and innovators united by one purpose: to make surgery smarter, safer, and more human. Every day, our work helps care teams perform with greater precision and patients recover faster, improving outcomes around the world. The problems we solve demand creativity, rigor, and collaboration. The work is challenging, but deeply meaningful—because every improvement we make has the potential to change a life. If you’re ready to contribute to something bigger than yourself and help transform the future of healthcare, you’ll find your purpose here. Primary function of position The Technical Program Manager for Country-Specific Labeling (CSL) owns end-to-end delivery and long-term support of Intuitive’s custom CSL system, from architecture and design through implementation and at sites throughout the world and manage continuous improvements and feature enhancements. You will translate multi-country Regulatory Affairs requirements into scalable system requirements, labeling schemas, and templates, and drive integration with SAP and warehouse management systems. You will lead cross-functional execution across IT, Quality, Regulatory, warehouse logistics, and label suppliers, including UAT planning and go-live readiness, to ensure compliant and efficient labeling. This role sits within Technical Services, reporting to the Product Labeling & Packaging Operations Manager. Roles and responsibilities Essential duties Own the end-to-end CSL program , serving as the primary driver for planning, execution, delivery, and stakeholder alignment across RA, IT, Quality, Operations, suppliers, and logistics sites. Lead Country-Specific Labeling requirements management , partnering with Regulatory Affairs (RA/RSAs) to interpret country regulatory assessments and convert them into clear, testable requirements. Drive schema development with IT/engineering teams by defining requirements, acceptance criteria, traceability, and change impacts; ensure schemas are scalable and aligned to enterprise standards. Lead integration delivery for labeling capabilities with SAP and warehouse management systems, coordinating dependencies, interface readiness, and cutover planning. Coordinate with warehouse logistics teams and external partners to implement labeling workflows, including label printing/handling, verification steps, exception management, and training/readiness. Facilitate label template design discussions to ensure templates work as expected across countries, products, printer constraints, and warehouse execution. Manage workstreams related to supplier-printed labels , including specifications alignment, readiness tracking, issue triage, and operational deployment coordination. Define and structure User Acceptance Testing (UAT) for labeling (test strategy, test cases, traceability, execution coordination, defect management, and sign-off). Partner with Quality to manage labeling-related non-conformances (NCs) and CAPAs , supporting investigation coordination, corrective action execution, and effectiveness checks. Establish and maintain program documentation (program plans, RAID logs, requirements traceability, SOP/work instructions impacts, release notes) and drive standardization of CSL delivery processes. Drive continuous improvement initiatives to reduce labeling errors, shorten cycle times, improve audit readiness, and strengthen operational controls. Education, experience, skills and training Education and experience Minimum of bachelor’s degree in engineering or a related field. Minimum of 8+ years of experience working in labeling, hardware, system production, or test environment primarily in healthcare industry. Technical skills Lead technical, cross-functional programs end-to-end (requirements → build/config → testing → deployment) in a regulated and/or operationally complex environment. Strong ability to translate regulatory labeling requirements into system requirements, schemas, templates, and warehouse-operational processes. Demonstrated ability to coordinate across RA, IT/engineering, Quality, warehouse operations/logistics, suppliers, and external partners (3PLs) . Hands-on experience running UAT (planning, traceability, execution coordination, defect triage, and release readiness). Experience building and maintaining enterprise program artifacts: requirements traceability, release governance, cutover plans, training/readiness , and stakeholder reporting. Other skills and abilities Able to learn and apply established procedures in a reliable and consistent manner. Strong communication skills (written and verbal) with the ability to drive alignment, decisions, and execution across multiple stakeholders. Ability to lead and deliver in a matrix environment. Strong problem-solving skills and ability to be self-managed in a fast-paced environment utilizing agile/sprint methodologies. Quick learner with ability to understand complex products and processes. Ability to work in a team environment. High level of attention to technical details and accuracy. Ability to work independently and with minimal supervision Ability to multitask, and handle tasks with competing priorities effectively Proficient with MS Office applications Integrity Accepting and adhering to high ethical, moral, and personal values in decisions, communications, actions, and when dealing with others. Travel Role is set schedule and based in Sunnyvale, California. Ability to travel domestically and internationally (10%) as needed to support programs at other facilities. Due to the nature of our business and the role, please note that Intuitive and/or your customer(s) may require that you show current proof of vaccination against certain diseases including COVID-19. Details can vary by role. Intuitive is an Equal Opportunity Employer. We provide equal employment opportunities to all qualified applicants and employees, and prohibit discrimination and harassment of any type, without regard to race, sex, pregnancy, sexual orientation, gender identity, national origin, color, age, religion, protected veteran or disability status, genetic information or any other status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR §743.13(b)), some roles at Intuitive Surgical may be subject to U.S. export controls for prospective employees who are nationals from countries currently on embargo or sanctions status. Certain information you provide as part of the application will be used for purposes of determining whether Intuitive Surgical will need to (i) obtain an export license from the U.S. Government on your behalf (note: the government’s licensing process can take 3 to 6+ months) or (ii) implement a Technology Control Plan (“TCP”) (note: typically adds 2 weeks to the hiring process). For any Intuitive role subject to export controls, final offers are contingent upon obtaining an approved export license and/or an executed TCP prior to the prospective employee’s start date, which may or may not be flexible, and within a timeframe that does not unreasonably impede the hiring need. If applicable, candidates will be notified and instructed on any requirements for these purposes. We will consider for employment qualified applicants with arrest and conviction records in accordance with fair chance laws. Preference will be given to qualified candidates who do not reside, or plan to reside, in Alabama, Arkansas, Delaware, Florida, Indiana, Iowa, Louisiana, Maryland, Mississippi, Missouri, Oklahoma, Pennsylvania, South Carolina, or Tennessee. This position may be filled at a different job level than listed here depending on business need and/or on the selected candidate’s experience, knowledge and skills. Compensation will be based primarily on the job level at which the role is filled and the candidate’s qualifications, consistent with applicable law. Accommodation & Accessibility Notice: Intuitive is committed to providing reasonable accommodations to qualified individuals with disabilities. If you require assistance or an accommodation during any part of the application or interview process, please contact People Services at HRHelpNow@intusurg.com. We provide market-competitive compensation packages, inclusive of base pay, incentives, benefits, and equity. It would not be typical for someone to be hired at the top end of range for the role, as actual pay will be determined based on several factors, including experience, skills, and qualifications. The target compensation ranges are listed.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Agile",
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Agile": "ty to be self-managed in a fast-paced environment utilizing agile/sprint methodologies. Quick learner with ability to understand complex products and processes. Abil",
+        "Operations": "cal Services, reporting to the Product Labeling & Packaging Operations Manager. Roles and responsibilities Essential duties Own the end-to-end CSL program , serving as th"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 70,
+      "matched_skills": [
+        "Agile",
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:pinterest:8474066",
+      "company": "Pinterest",
+      "title": "Sr. Technical Program Manager",
+      "location": "Palo Alto, CA, US; Remote, US",
+      "salary": "USD 123,684-254,644 (US based applicants only)",
+      "official_url": "https://www.pinterestcareers.com/jobs/8474066/sr-technical-program-manager/",
+      "posted": "2026-12-21T22:10:21-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8474066?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p> <p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=\"https://www.pinterestcareers.com/our-life/pinflex/\">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p> <p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p> <p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=\"https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/\">here</a>.</p></div><p>The Ads organization sits at the heart of Pinterest's business, connecting advertisers to Pinners across machine learning, measurement, creative formats, marketplace, and advertiser tooling. This team drives high-impact, cross-functional work that improves performance, relevance, and scalability across the ads stack — spanning auction and marketplace, measurement and attribution, formats, advertiser tooling, and new surfaces — helping advertisers achieve measurable results while supporting strong Pinner experiences.&nbsp;</p> <p>&nbsp;</p> <p><strong>What you’ll do:</strong></p> <ul> <li>Own end-to-end program delivery for complex Ads initiatives, driving planning, execution, and launch across multiple teams with clear goals, milestones, and success metrics aligned to Ads outcomes and company OKRs.&nbsp;</li> <li>Use GenAI as the default operating model for Ads PgM execution—producing AI-assisted first drafts of core program artifacts, modernizing high-toil workflows into AI-first mechanisms (e.g., intake triage, status synthesis, action/decision extraction, risk &amp; dependency tracking), and synthesizing signals to proactively surface risks, decision/trade-offs, and escalation paths.</li> <li>Turn ambiguous problem spaces into clear program charters, roadmaps, and decision points, while proactively identifying and resolving gaps in ownership, requirements, resourcing, and data readiness.&nbsp;</li> <li>Partner closely with Engineering, Product, Data Science, Design, Analytics, Sales, Business Development, Research, and Product Marketing to align stakeholders and turn opportunities into actionable outcomes.</li> <li>Build durable program mechanisms and best practices, including intake, prioritization, and launch criteria.&nbsp;</li> <li>Communicate program state, risks, and recommendations clearly to cross-functional stakeholders and leadership, and proactively escalate when broader alignment or decisions are needed.&nbsp;</li> <li>Follow Pinterest AI guidance for risk, governance, and safety-by-design: appropriately handle sensitive data, validate AI-generated outputs, document assumptions/limits, and ensure AI-assisted workflows meet applicable policy/compliance expectations before broad adoption.&nbsp;</li> </ul> <p>&nbsp;</p> <p><strong>What we’re looking for:</strong></p> <ul> <li>Minimum 5 years of experience as a Technical Program Manager or in a related role.&nbsp;</li> <li>Strong leadership skills with an entrepreneurial mindset and the ability to lead new initiatives from the ground up in ambiguous environments.</li> <li>Passion for execution and a track record of driving large, complex programs to completion.</li> <li>Solid technical background with the ability to understand system design, technical challenges, and risks, and to break down complex problems to drive decisions.</li> <li>Strong analytical skills, including experience using metrics and data to identify opportunities, risks, and incidents.</li> <li>Excellent written and verbal communication skills, with the ability to explain nuanced technical concepts to a range of internal and external stakeholders.</li> <li>Proven ability to influence teams and drive alignment across multiple stakeholders and organizations.</li> <li>Experience building scalable processes and operating mechanisms in cross-functional environments.</li> <li>Preferred: experience in the ads space, especially across ads ecosystems, measurement, APIs, data pipelines, integrations, or data products.</li> <li>AI-forward by default — demonstrated ability to use agentic AI tools and workflows to accelerate planning, synthesis, communications, and execution, with strong judgment on when and how to apply AI within governance expectations.</li> <li>Bachelor's degree in a technical field or equivalent work experience</li> </ul> <p><strong>In-Office Requirement Statement:</strong></p> <ul> <li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li> <li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.</li> </ul> <p>&nbsp;</p> <p><strong>Relocation Statement:</strong></p> <ul> <li>This position is not eligible for relocation assistance. Visit our<a href=\"https://www.pinterestcareers.com/pinflex/\"> PinFlex</a> page to learn more about our working model.</li> </ul> <p>&nbsp;</p> <p>#LI-REMOTE<br><span data-sheets-root=\"1\">#LI-DM57</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p> <p><em><span style=\"font-weight: 400;\">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=\"https://www.pinterestcareers.com/pinterest-life/\" target=\"_blank\">here</a>.</span></em></p></div><div class=\"title\">US based applicants only</div><div class=\"pay-range\"><span>$123,684</span><span class=\"divider\">&mdash;</span><span>$254,644 USD</span></div></div></div><div class=\"content-conclusion\"><p><strong>Our Commitment to Inclusion:</strong></p> <div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=\"https://forms.gle/sS24D4WboEKUZMQK6\">this form</a> for support.</div> <div>&nbsp;</div> <div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "OKRs",
+        "Operations"
+      ],
+      "focus_evidence": {
+        "OKRs": "es, and success metrics aligned to Ads outcomes and company OKRs. Use GenAI as the default operating model for Ads PgM execution—producing AI-assisted first drafts ",
+        "Operations": " to Ads outcomes and company OKRs. Use GenAI as the default operating model for Ads PgM execution—producing AI-assisted first drafts of core program artifacts, modernizing hig"
+      },
+      "work_mode": "Remote available",
+      "work_mode_evidence": "The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.",
+      "match": 70,
+      "matched_skills": [
+        "OKRs",
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:lyft:8993363002",
+      "company": "Lyft",
+      "title": "Senior Program Manager, TechOps (M&A)",
+      "location": "Toronto, Canada",
+      "salary": "Not disclosed",
+      "official_url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002",
+      "posted": "2026-12-21T14:04:58-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs/8993363002?pay_transparency=true",
+      "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>We believe that our people are our greatest asset, and the technology that supports them is crucial to our success. Within Corporate Engineering, IT, Privacy and Security teams, we’re focused on partnering with our business customers and stakeholders to elevate their impact to game-changing status. Our strategic initiatives, formulated through our customer-obsession culture, deliver the technology they need to increase their velocity and impact. We're seeking an experienced Senior TechOps Program Manager to drive high-impact, high-value initiatives that propel Lyft forward. The ideal candidate will partner cross-functionally with business leaders and technology delivery teams, serving as the critical connection point that ensures our organization moves with unified purpose and measurable impact.</p> <p>The TechOps Program Manager in this role will be supporting the Corporate Engineering &amp; IT organization, with a deep focus on sales, marketing, legal, and corporate data infrastructure and integrations across advertising and B2B organizations. You will own the lead to order workstreams for M&amp;A integrations, driving the global migration of newly acquired companies' Marketing, Sales, Legal, and Data systems onto Lyft's platforms. You will collaborate with Marketing, Sales, Legal, Engineering, Product, Data Science, Analytics, and Operations on technology programs that help to support our internal Sales priorities to deliver Lyft company objectives. Tech Ops Program Managers at Lyft drive cross-functional initiatives, leveraging strong leadership, planning, communication, and collaboration skills. Our Tech Ops Program Managers are problem solvers who make things happen around them by setting clear goals and inspiring teams to deliver. They are both strategic and tactical and do what it takes to successfully deliver key programs that have a material impact on the business.</p> <h2><strong>Responsibilities:</strong></h2> <ul> <li>Lead lead to order workstreams for M&amp;A integrations, planning and executing the migration of acquired companies' CRM, Marketing, contract management, and data systems onto Lyft's stack, from discovery through cutover and TSA exit</li> <li>Lead iterative delivery of strategic cross-functional initiatives from concept to ship, through focus, transparency, communication, visibility, and accountability</li> <li>Leverage deep Lead to Order and Sales, Marketing, and Data systems expertise to build comprehensive plans, identify risks, and ensure smooth project launches with a goal of meeting our revenue targets</li> <li>Work with stakeholders in Marketing, Legal, Sales, and Operations to design and optimize the systems and processes that speed up deal approval and order processing, from lead through signed order</li> <li>Work cross functionally to develop processes &amp; policies, tools, training and change management</li> <li>Identify and resolve systemic issues impacting our Lyft Sales, Marketing, Legal, and Data solutions and aggressively take action to resolve</li> </ul> <h2><strong>&nbsp;Experience:</strong></h2> <ul> <li>At least six years of Lead to Order and Sales, Marketing, Data &amp; Analytics, and Legal systems experience.</li> <li>Experience leading system migrations or integrations for acquired companies, including data migration, cutover planning, and coordination across legal entities and regions.</li> <li>Thorough understanding of system architecture, contribute valuable insights to technical discussions and assist various teams (Marketing Operations, Data Operations, Sales Operations) in finding optimal solutions that cater to defined requirements.</li> <li>Experience with Salesforce CRM, Hubspot, Ironclad, Data platforms like Databricks/Snowflake</li> <li>Experience leading cross-functional teams to deliver complex projects iteratively with multiple dependencies and constraints, in a highly dynamic and agile environment</li> <li>Proven ability to operate effectively and autonomously across multiple teams in situations of extreme ambiguity, with only high-level direction</li> <li>Have experience designing and implementing program governance frameworks in fast-paced, high-growth environments with complex revenue models and multi-system architectures including roadmaps, release plans, project plans with a thorough understanding of dependency management</li> <li>Able to translate highly technical problems and solutions to all levels from engineer to partner to C-level executives</li> <li>Able to influence, negotiate and inspire others in a matrixed environment. Excellent organization, planning skills, and attention to detail</li> <li>Experience compiling and presenting business &amp; technology options, backed by data &amp; experimentation, to decision makers</li> <li>Demonstrate strong problem-solving abilities in managing Sales and Marketing domain challenges and can navigate complex integrations while maintaining focus on delivery excellence and business outcomes</li> </ul> <h2><strong>Benefits:</strong></h2> <ul> <li>Extended health and dental coverage options, along with life insurance and disability benefits</li> <li>Mental health benefits</li> <li>Family building benefits</li> <li>Child care and pet benefits</li> <li>Access to a Lyft funded Health Care Savings Account</li> <li>RRSP plan with company match to help save for your future</li> <li>In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service&nbsp;</li> <li>Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible.</li> <li>Subsidized commuter benefits and Lyft ride credits</li> </ul> <p>Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.</p> <p>Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid</p> <p>The expected base pay range for this position in the Toronto area is CAD $122,000 - CAD $152,500, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.</p> <p>Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.</p> <p>This job fills an existing vacancy.</p>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Agile",
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Agile": "tiple dependencies and constraints, in a highly dynamic and agile environment Proven ability to operate effectively and autonomously across multiple teams in situati",
+        "Operations": ", Legal, Engineering, Product, Data Science, Analytics, and Operations on technology programs that help to support our internal Sales priorities to deliver Lyft company o"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays",
+      "match": 70,
+      "matched_skills": [
+        "Agile",
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:rubrik:8488852",
+      "company": "Rubrik Job Board",
+      "title": "Senior Product Strategy and Operations Program Manager",
+      "location": "Palo Alto, CA",
+      "salary": "USD 187,800-281,600 (US Pay Range)",
+      "official_url": "https://www.rubrik.com/company/careers/departments/job.8488852?gh_jid=8488852",
+      "posted": "2026-12-21T19:05:57-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs/8488852?pay_transparency=true",
+      "description": "<h2 style=\"text-align: center;\"><strong>Senior Product Strategy &amp; Operations Program Manager</strong></h2> <p style=\"text-align: center;\"><strong>Location: Palo Alto, CA (hybrid), Open to remote</strong></p> <h3><strong>About the Role</strong></h3> <p>We're looking for a Senior Product Strategy &amp; Operations professional to help our product organization execute at scale. You'll manage a portfolio that spans strategic programs and operational improvements, and the role has two core parts:</p> <ul> <li><strong>Run our highest-visibility, cross-functional programs</strong> from concept through launch. Own the outcome. You're accountable for getting our most important launches across the line, and for making sure every team is aligned, equipped and ready to win.</li> <li><strong>Shape how our product organization works.</strong> Define the processes, system workflows and automation that make teams faster, and drive adoption across the organization.</li> </ul> <p>This isn't about building bureaucracy. It's about designing the invisible infrastructure that lets teams move fast without breaking things. We believe the best processes are guardrails, not gates, and that adoption is the true measure of success.</p> <h3><strong>What You'll Do</strong></h3> <p><strong>Program Management &amp; Execution</strong></p> <ul> <li>Own the outcomes of critical, cross-functional programs from planning through general availability.&nbsp;</li> <li>Understand what you are managing: what each program is building, why, and for whom. Know each cross-functional team member's objectives, connect the dots between them, and cover the gray areas that fall between functional owners so nothing is missed.</li> <li>Translate ambiguous leadership directives into phased plans with clear owners and deliverables.&nbsp;</li> <li>Define and drive program need dates, so every affected function is aligned, accountable and ready on time. Find creative paths to the outcome when the obvious one is blocked.</li> <li>Surface risks and blockers early, with the impact and a recommended path forward before they become problems.</li> <li>Take initiative on the follow-through that keeps programs moving, so product experts can focus on product decisions.</li> </ul> <p><strong>Strategic Infrastructure &amp; Systems Design</strong></p> <ul> <li>Partner with leadership to understand strategy, then design the operational pieces that bring it to life.</li> <li>Design processes that are simple and&nbsp; intuitive to teams, treating process design as a user-experience journey.</li> <li>Build and maintain the tooling, automation and AI-enabled workflows that power product execution at scale, such as reporting dashboards and bots.</li> <li>Measure adoption and gather feedback, then iterate. Retire what no longer serves the organization.</li> </ul> <h3><strong>What We Expect</strong></h3> <ul> <li><strong>Know the work.</strong> You understand the programs and functions well enough to spot risks without being asked, and you use available training and enablement to get there quickly.</li> <li><strong>Be the source of truth.</strong> What you record is correct, current and verified.</li> <li><strong>Own the outcome.</strong> You drive urgency and alignment instead of tracking status.</li> </ul> <h3><strong>The Ideal Candidate</strong></h3> <ul> <li>5+ years in program management, technical program management, product operations or product management.</li> <li>A track record of running complex, cross-functional programs with many stakeholders and shifting dates and priorities. Experience turning ambiguous direction into concrete, actionable plans.</li> <li>Curious problem solver who doesn't stop at the first fix. You dig to the root cause to ensure you are solving the right problem, the right way.</li> <li>Strong knowledge of the product development lifecycle and/or go-to-market launch processes.</li> <li>Exceptional verbal and written communicator who can distill complex, ambiguous or technical topics into crisp narratives, status updates and decision requests. Equally effective in a one-on-one, a working session or an executive readout.</li> <li>Hands-on experience with tools such as Aha!, Jira. Comfort using AI and automation to improve workflows.</li> <li>Technical fluency, or the ability to learn technical concepts quickly and converse with engineering.</li> </ul> <p>&nbsp;</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><span style=\"font-weight: 400;\">The minimum and maximum base salaries for this role are posted below; additionally, the role is eligible for bonus potential, equity and benefits. The range displayed reflects the minimum and maximum target for new hire salaries for the role based on U.S. location. Within the range, the salary offered will be determined by work location and additional factors, including job-related skills, experience, and relevant education or training.</span></div><div class=\"title\">US Pay Range</div><div class=\"pay-range\"><span>$187,800</span><span class=\"divider\">&mdash;</span><span>$281,600 USD</span></div></div></div><div class=\"content-conclusion\"><h2>Join Us in Securing and Accelerating the World's AI Transformation</h2> <p>Rubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so security is never the reason ambition stalls.</p> <p><a href=\"https://www.linkedin.com/company/rubrik-inc/mycompany/verification/\">Linkedin</a> | <a href=\"https://twitter.com/rubrikinc\">X (formerly Twitter)</a> | <a href=\"https://www.instagram.com/rubrikinc/\" target=\"_blank\">Instagram</a> |&nbsp;<a href=\"https://www.rubrik.com\">Rubrik.com</a></p> <h2>Inclusion @ Rubrik</h2> <p>At Rubrik, we are dedicated to fostering a culture where people from all backgrounds are valued, feel they belong, and believe they can succeed. Our commitment to inclusion is at the heart of our mission to secure the world’s data.</p> <p>Our goal is to hire and promote the best talent, regardless of background. We continually review our hiring practices to ensure fairness and strive to create an environment where every employee has equal access to opportunities for growth and excellence. We believe in empowering everyone to bring their authentic selves to work and achieve their fullest potential.</p> <h3>Our inclusion strategy focuses on three core areas of our business and culture:</h3> <ul> <li> <p style=\"line-height: 1;\">Our Company: We are committed to building a merit-based organization that offers equal access to growth and success for all employees globally. Your potential is limitless here.</p> </li> <li style=\"line-height: 1;\"> <p>Our Culture: We strive to create an inclusive atmosphere where individuals from all backgrounds feel a strong sense of belonging, can thrive, and do their best work. Your contributions help us innovate and break boundaries.</p> </li> <li> <p style=\"line-height: 1;\">Our Communities: We are dedicated to expanding our engagement with the communities we operate in, creating opportunities for underrepresented talent and driving greater innovation for our clients. Your impact extends beyond Rubrik, contributing to safer and stronger communities.</p> </li> </ul> <h2>Equal Opportunity Employer/Veterans/Disabled</h2> <p>Rubrik is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, genetic information, protected veteran status, or any other status protected by applicable law. Rubrik provides equal employment opportunities to employees and applicants in all terms and conditions of employment, including recruiting, hiring, promotion, compensation, training, leave, and termination.</p> <p>Rubrik provides reasonable accommodations to qualified applicants and employees with disabilities in accordance with applicable law. If you need an accommodation to participate in the application process or to perform your job, please contact&nbsp;<a href=\"mailto:hr@rubrik.com\" target=\"_blank\">hr@rubrik.com</a>. Accommodations may include changes to the application process, documents in an alternate format, a sign language interpreter, or specialized equipment.</p> <p><a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\" target=\"_blank\">EEO IS THE LAW</a></p> <p><a href=\"https://www.dol.gov/sites/dolgov/files/olms/regs/compliance/eo_posters/employeerightsposter2page_19final.pdf\" target=\"_blank\">NOTIFICATION OF EMPLOYEE RIGHTS UNDER FEDERAL LABOR LAWS</a></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "Senior Product Strategy and Operations Program Manager. Senior Product Strategy & Operations Program Manager Location: Palo Alto, CA (hybr"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:stripe:8499999",
+      "company": "Stripe",
+      "title": "Operations Program Manager (Collections) ",
+      "location": "San Francisco, NYC",
+      "salary": "Not disclosed",
+      "official_url": "https://stripe.com/careers/listing/operations-program-manager-collections/8499999?gh_jid=8499999",
+      "posted": "2026-12-21T08:10:50-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8499999?pay_transparency=true",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p>Our Collections team focuses on effectively recovering overdue Stripe Capital loans while maintaining a positive user experience. We are committed to balancing the necessity of efficient collections with a customer-centric approach. By aligning with Stripe's values and the PXO (Product Experience Operations) standards, we strive to enhance recovery rates and streamline our operations, ensuring clarity and support for our customers at every step.</p> <h2><strong>What You’ll Do</strong></h2> <p>As a Collections Program Manager, you will own and evolve the programs that drive our collections operations—while staying close to the work itself. You will directly handle complex cases to build deep process knowledge and customer empathy, and use those insights to design scalable, data-driven improvements. Your work will span program strategy, hands-on casework, cross-functional collaboration, and operational scaling to improve key objectives such as recovery rates, customer experience and compliance.</p> <h2><strong>Responsibilities</strong></h2> <ul> <li>Casework &amp; Process Expertise: Own complex and escalated collections cases end-to-end, building firsthand understanding of customer pain points, process gaps, and regulatory nuances to inform program decisions.</li> <li>Program Strategy &amp; Execution: Design, launch, and manage collections programs aligned with business objectives, regulatory requirements, and customer experience goals.</li> <li>Scaling &amp; Process Optimization: Identify opportunities to automate, standardize, and scale collections operations—reducing manual effort while improving efficiency and consistency as volume grows.</li> <li>Compliance &amp; Quality Assurance: Ensure regulatory and policy compliance across all collections activities. Build and maintain QA frameworks—including audits and calibration—to uphold quality standards.</li> <li>Data &amp; Performance Management: Monitor program performance through analytics, identify trends and areas for improvement, and develop data-driven strategies to optimize outcomes.</li> <li>Cross-Functional Collaboration: Partner with Product, Engineering, Compliance, and Operations teams to align collections programs with platform capabilities and drive long-term systemic improvements.</li> <li>Documentation &amp; Enablement: Build and maintain process documentation, playbooks, and training materials that empower the team and reduce knowledge silos.</li> </ul> <h2><strong>Who You Are</strong></h2> <p>We're looking for someone who is equally comfortable in the details of a complex case and in the strategic design of programs that serve thousands of customers. You are a proactive problem solver who constantly challenges the status quo and pushes for innovation in how collections operations run. If you meet the minimum requirements below, we encourage you to apply.</p> <h2><strong>Minimum Requirements</strong></h2> <ul> <li>6+ years of program management experience, with a focus on operational process design, implementation, and scaling.</li> <li>Eagerness to perform hands-on casework alongside program responsibilities.</li> <li>Strong analytical skills with the ability to use data to drive decisions and measure impact.</li> <li>Proven experience delivering cross-functional initiatives and influencing stakeholders without direct authority.</li> <li>Excellent communication skills—comfortable conveying complex or sensitive topics to both technical and non-technical audiences.</li> <li>Experience managing multiple concurrent projects in a fast-paced, high-growth environment with shifting priorities..</li> </ul> <h2><strong>Preferred Qualifications</strong></h2> <ul> <li>Experience in financial services or fintech, particularly in collections or lending operations.</li> <li>Familiarity with automation tools and techniques, including a working knowledge of SQL.</li> <li>Experience in change management—taking initiatives from conception through scaled execution.</li> <li>Background in a compliance-sensitive environment with knowledge of relevant regulatory frameworks.</li> <li>Experience designing or managing QA programs, including audit methodologies, scoring calibration, and quality feedback loops.</li> </ul>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "Operations Program Manager (Collections) . Who we are About Stripe Stripe is a financial infrastructure platfo"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000168305539",
+      "company": "AECOM",
+      "title": "Sr. Program Manager - Aviation",
+      "location": "Arlington, VA, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000168305539-sr-program-manager-aviation",
+      "posted": "2026-12-21T20:07:19.126Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168305539",
+      "description": "Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. AECOM is seeking an experienced Sr. Program Manager- Aviation to lead major U.S. airport development and capital improvement programs. This position will be based in Arlington, VA. The Sr. Program Manager will provide strategic direction, oversight, and leadership for complex aviation initiatives, ensuring successful delivery across planning, design, and construction. This individual will work closely with airport authorities, multidisciplinary teams, external stakeholders, and AECOM leadership to drive program execution, mitigate risks, and maintain alignment with client objectives. This position offers an opportunity to manage high-visibility airside and landside programs that shape long-term airport infrastructure, enhance passenger experience, and support operational efficiency. Job Responsibilities Program Leadership & Strategy Oversee full program lifecycle for large, multi-year aviation development programs, including planning, design, procurement, and construction. Provide executive-level leadership, decision-making guidance, and strategic direction to technical teams. Establish program governance frameworks, reporting structures, and performance metrics. Drive alignment between client goals, regulatory requirements, operational constraints, and project execution plans. Stakeholder Engagement Serve as the primary interface with airport authorities, senior leadership, regulatory agencies, and third-party partners. Facilitate program workshops, progress meetings, executive presentations, and stakeholder coordination sessions. Build and maintain strong, trust-based relationships with clients and key program participants. Technical Oversight Review program scopes, design deliverables, technical studies, phasing concepts, cost estimates, and construction packages. Provide direction on airside, landside, and terminal elements including runways, taxiways, aprons, roadways, utilities, vertical facilities, and support infrastructure. Monitor adherence to FAA regulations, airport design standards, environmental requirements, and industry best practices. Program Controls & Reporting Manage program budgets, schedules, risk registers, change control, and cost forecasts. Oversee program reporting, dashboard development, and executive summaries. Ensure prompt resolution of issues affecting cost, schedule, quality, safety, and operational continuity. Team Leadership Lead, mentor, and support multidisciplinary teams of project managers, engineers, construction managers, and controls specialists. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requirements BA/BS and 12 years of related experience in program or project management for aviation infrastructure projects or demonstrated equivalency of experience and/or education, including 4 years of leadership. As a condition of employment, candidate must pass client required screenings including airport-specific background checks to obtain badges or clearances. Preferred Qualifications Master’s degree in Engineering, Planning, Business Administration, or related discipline. PMP certification or equivalent. Proven experience delivering major airport development programs (airside, landside, or terminal). Strong understanding of FAA standards, airport planning principles, environmental processes, and construction phasing. Demonstrated ability to lead large, cross-functional teams and manage client relationships at the executive level. Experience with program controls systems and reporting platforms. Experience with major hub airports and multi-billion-dollar capital programs. Familiarity with AECOM processes, tools, and integrated delivery models. Strong communication, negotiation, and organizational skills. Sponsorship for US employment authorization is not available now or in the future for this position. Relocation support may be available. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "sts. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requ"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:braze:8498430",
+      "company": "Braze",
+      "title": "Technical Program Manager",
+      "location": "São Paulo",
+      "salary": "Not disclosed",
+      "official_url": "https://job-boards.greenhouse.io/braze/jobs/8498430",
+      "posted": "2026-12-21T13:52:33-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/braze/jobs/8498430?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p>At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew.</p> <p>We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a global scale while striving for greater equity and opportunity – inside and outside our organization.</p> <p>To flourish here, you must be prepared to set a high bar for yourself and those around you. There is always a way to contribute: Acting with autonomy, having accountability and being open to new perspectives are essential to our continued success.</p> <p>Our deep curiosity to learn and our eagerness to share diverse passions with others gives us balance and injects a one-of-a-kind vibrancy into our culture.</p> <p>If you are driven to solve exhilarating challenges and have a bias toward action in the face of change, you will be empowered to make a real impact here, with a sharp and passionate team at your back. If Braze sounds like a place where you can thrive, we can’t wait to meet you.</p></div><p><strong>WHAT YOU'LL DO</strong></p> <p>We are looking for a Sao Paulo-based experienced Technical Program Manager, potentially lead level, prepared to set a high bar for yourself and those around you in the Sao Paulo office. This unique opportunity requires a strong background that includes acting with autonomy, having accountability, and being open to new perspectives are essential to our continued success. If you are driven to solve exhilarating challenges and have a bias toward action in the face of change, you will be empowered to make a real impact here, with a sharp and passionate team at your back. If Braze sounds like a place where you can thrive, we can’t wait to meet you.</p> <p>Responsibilities:</p> <p>You will work with senior leaders at Braze, and your work will shape how a platform that sends billions of messages a day is run. We are hiring more than one person; you will report to the Director of Business Operations in Technology Services.</p> <ul> <li>Own cross-team technology programs from a loosely defined goal to done, so leaders get a plan, named owners and a clear record of decisions</li> <li>Set a baseline and a target for every program, so we can show what changed and what it cost</li> <li>Get commitments from teams that don't report to you, and escalate early, in writing, with a recommendation, so decisions come while there is time to act</li> <li>Run the lightest process that works, in the tools teams already use, so engineers keep their time for engineering</li> <li>Bring decisions to leaders as one-page memos with options and a recommendation, so a director can decide without another meeting</li> <li>Plan approvals, vendor steps and audit evidence from day one, so we move quickly and stay audit-ready</li> </ul> <p><strong>WHO YOU ARE</strong></p> <ul> <li>A track record of technical delivery with many cross-team dependencies, and can explain its critical path to an engineer</li> <li>Proficiency learning a new technical domain from its documents and tickets, and leave written notes others can use</li> <li>Proven experience taking a loosely defined goal across several teams to delivery, including through a change of plan</li> <li>Comfort influencing without authority. You have escalated in writing, with a recommendation, when a team you did not manage missed a commitment</li> <li>A history of owning outcomes, with a baseline, a target and a result</li> <li>You choose the simplest process that works, in the tools teams already have</li> </ul><div class=\"content-conclusion\"><p><strong>WHAT WE OFFER</strong></p> <p><em>Braze benefits vary by location, and we encourage you to review our specific benefits offerings for each country at <a href=\"https://www.braze.com/company/careers/how-we-hire#benefit-section\">here</a>. More details on benefits plans will be provided if you receive an offer of employment.</em></p> <p>From offering comprehensive benefits to fostering hybrid ways of working, we've got you covered so you can prioritize work-life harmony. Braze offers benefits such as:</p> <ul> <li>Competitive compensation that may include equity</li> <li>Retirement and Employee Stock Purchase Plans</li> <li>Flexible paid time off</li> <li>Comprehensive benefit plans covering medical, dental, vision, life, and disability</li> <li>Family services that include fertility benefits and equal paid parental leave</li> <li>Professional development supported by formal career pathing, learning platforms, and a yearly learning stipend</li> <li>A curated in-office employee experience, designed to foster community, team connections, and innovation</li> <li>Opportunities to give back to your community, including an annual company-wide Volunteer Week and donation matching</li> <li>Employee Resource Groups that provide supportive communities within Braze</li> <li>Collaborative, transparent, and fun culture recognized as a Great Place to Work®</li> </ul> <p>We value in-person collaboration. We operate on a hybrid model with a minimum of two days per week at office locations. Specific expectations may vary by team and location.</p> <p><strong>ABOUT BRAZE</strong></p> <p>Braze is the leading customer engagement platform that empowers brands to Be Absolutely Engaging™ Braze helps brands deliver great customer experiences that drive value both for consumers and for their businesses. Built on a foundation of composable intelligence, BrazeAI™ allows marketers to combine and activate AI agents, models, and features at every touchpoint throughout the Braze Customer Engagement Platform for smarter, faster, and more meaningful customer engagement. From cross-channel messaging and journey orchestration to Al-powered decisioning and optimization, Braze enables companies to turn action into interaction through autonomous, 1:1 personalized experiences.</p> <p>The company has repeatedly been recognized as a Leader in marketing technology by industry analysts, and was voted a G2 “Best of Marketing and Digital Advertising Software Product” in 2025.</p> <p>Braze was also named a 2025 Best Companies To Work For by U.S. News and World Report, a 2025 America’s Greatest Companies by Newsweek, and a 2025 Fortune Best Workplace in Technology™ by Great Place To Work®, among other accolades. Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore.</p> <p>The company is headquartered in New York with offices in Austin, Berlin, Bucharest, Chicago, Dubai, Jakarta, London, Paris, San Francisco, São Paulo, Singapore, Seoul, Sydney and Tokyo.</p> <p><strong>BRAZE IS AN EQUAL OPPORTUNITY EMPLOYER</strong></p> <p>At Braze, we strive to create equitable growth and opportunities inside and outside the organization.</p> <p>Building meaningful connections is at the heart of everything we do, and that includes our recruiting practices. We're committed to offering all candidates a fair, accessible, and inclusive experience – regardless of age, color, disability, gender identity, marital status, maternity, national origin, pregnancy, race, religion, sex, sexual orientation, or status as a protected veteran. When applying and interviewing with Braze, we want you to feel comfortable showcasing what makes you you.</p> <p>We know that sometimes different circumstances can lead talented people to hesitate to apply for a role unless they meet 100% of the criteria. If this sounds familiar, we encourage you to apply, as we’d love to meet you</p> <p><strong>OUR AI-POWERED BRAZE RECRUITMENT PROCESS</strong></p> <p>At Braze, we’re committed to a fair and transparent candidate experience. To help our recruitment teams focus on what matters most — the person behind each application — we use AI-assisted tools at certain stages of our recruitment process.</p> <p>This includes using AI to analyze the experience, skills and qualifications in your application materials to help with screening and prioritizing candidates. Such screening may amount to a form of solely automated decision-making. We also use AI for administrative support, like scheduling and recording interviews and summarizing interview notes. Our recruiting teams remain responsible for all hiring decisions and are involved throughout the process.</p> <p>Depending on where you are located, you may have certain rights available to you in relation to Braze’s use of AI:</p> <ul> <li>To opt out of AI-assisted review of your application, please click the “Learn More” at the end of the application form below and follow the instructions before submitting your application. Please note, if you apply to multiple roles at Braze, you will need to opt out in relation to each application.</li> <li>To exercise other types of rights, such as rights to request further information about how AI is used in our recruitment process, to request a <strong>retroactive</strong> manual review of any decision made or to contest a decision, please contact us at <a href=\"talentdata.privacy@braze.com\">talentdata.privacy@braze.com</a>.&nbsp;</li> </ul> <p>Please contact us at <a href=\"talentdata.privacy@braze.com\">talentdata.privacy@braze.com</a> with any questions. To find out more about our hiring process, check out <a href=\"https://www.braze.com/company/careers/how-we-hire\">this page</a>.</p> <p><strong>Notice Regarding Automated Employment Decision Tool (NYC Local Law 144)</strong></p> <p>Our use of AI during the application review process may include the use of automated employment decision tools. Pursuant to New York City Local Law 144, for roles based in New York City, or if you reside in New York City, you have the right to request an alternative selection process or a reasonable accommodation instead of AI-assisted review.&nbsp;</p> <p>To opt out of AI-assisted review of your application, please click the “Learn More” button below and follow the instructions before submitting your application. Please note, if you apply to multiple roles at Braze, you will need to opt out in relation to each application. Please submit any other request to our Talent Acquisition team at <a href=\"talentdata.privacy@braze.com\">talentdata.privacy@braze.com</a> promptly after applying. Summaries of the most recent bias audit results for such tools are available <a href=\"https://www.braze.com/company/legal/bias-audit-candidates\">here</a>.</p> <p><em>Please see our</em><a href=\"https://www.braze.com/company/legal/privacy-policy-job-candidates\"> Candidate </a><em><a href=\"https://www.braze.com/company/legal/privacy-policy-job-candidates\">Privacy Policy</a> for more information on how Braze processes your personal information during the recruitment process and, if applicable based on your location, how you can exercise any privacy rights.<br></em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "han one person; you will report to the Director of Business Operations in Technology Services. Own cross-team technology programs from a loosely defined goal to done, so "
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:Eurofins:744000168293099",
+      "company": "Eurofins",
+      "title": "Equipment Maintenance Specialist (TPM)",
+      "location": "Des Moines, IA, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/Eurofins/744000168293099-equipment-maintenance-specialist-tpm-",
+      "posted": "2026-12-21T18:23:24.025Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/Eurofins/postings/744000168293099",
+      "description": "Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate. Eurofins is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. Eurofins is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. The Group also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products. In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to 55,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 50 countries. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products. Overall Objectives and Responsibilities: Develop preventative and predictive maintenance schedules for equipment including but not limited to LC, LC-MS/MS, GC, spectrophotometers, autoturbs, ICPs, ICP-MS, and more. Coordinate with technical departments for both routine maintenance and major repair. Create and maintain the data base for equipment, equipment repair and preventative maintenance, using EIMS in D4 when relevant. Provide assistance on troubleshooting for chromatographic instrument methods. Train analysts on equipment best practices and basic troubleshooting. Serve as the backup for the administrator of the Empower database, the Empower database server, Empower acquisition servers, and the network composed of the above. Assist Instrumentation Manager with Empower software installation and support on all Empower client PCs and acquisition servers. Act as secondary contact for all technical matters regarding equipment OEMs and Eurofins ENAC. Be involved in soliciting quotes from equipment manufacturers for purchases and calibration services of laboratory equipment, such as Waters, Agilent, Perkin Elmer, Foss, Leco, scale OEM, etc. Understand and follow Quality System documents relevant to employment responsibilities. Maintain and perform appropriate equipment calibrations as assigned. Adhere to all health, safety, and environmental regulations relative to assigned work; maintain and assist others in maintaining a clean and safe work environment. Communicate clearly and concisely to management and staff both orally and in writing. Maintain a perpetual state of readiness and willingness to respond to the queries and needs of clients, staff, and co-workers. Remain current on technical, industry, and business advancements and trends as suggested by the Business Unit Manager. Perform other duties as assigned. Required Qualities/Profile: Excellent interpersonal, organizational, and analytical skills. Excellent communication skills. Responsive, independent problem solver and action oriented Adept at technical, hands-on skills. Education Background Bachelor’s degree in Science or related field and at least 1 years of laboratory instrument use and maintenance experience. Preferred experience or coursework in laboratory procedures, data analysis, computer operations, mathematics, and technical/business writing. Knowledge and experience of ISO systems such as 17025. Knowledge and experience with TPM. Candidates currently living within a commutable distance of Des Moines, IA are encouraged to apply. What we offer: Excellent full time benefits including comprehensive medical coverage, dental, and vision options Life and disability insurance 401(k) with company match Paid vacation and holidays Eurofins USA Food Testing is a Disabled and Veteran Equal Employment Opportunity employer.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "oursework in laboratory procedures, data analysis, computer operations, mathematics, and technical/business writing. Knowledge and experience of ISO systems such as 17025"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:zoominfo:8970797002",
+      "company": "ZoomInfo Technologies LLC",
+      "title": "AI Automation Program Manager II",
+      "location": "Bethesda, Maryland, United States; Vancouver, Washington, United States; Waltham, Massachusetts, United States",
+      "salary": "Not disclosed",
+      "official_url": "https://www.zoominfo.com/careers/8970797002",
+      "posted": "2026-12-21T13:02:23-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs/8970797002?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p>ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.</p></div><p>&nbsp;</p> <p>ZoomInfo is seeking a self-motivated, results-oriented AI Automation Program Manager to join our CX Technologies team. This role helps scale the Customer Solutions organization by managing and improving the technologies that support our customers and internal teams—including customer-facing platforms, automation, and AI-powered tools.</p> <p>You’ll review customer and operational trends, assess new technology capabilities, identify opportunities to improve the customer experience, and coordinate ongoing enhancements across CX systems and tools.</p> <p><strong>What You’ll Do:</strong></p> <p><strong>Management and Maintenance of CX Technologies — Ada Tool</strong></p> <p>Manage and continuously improve the technologies that support customer interactions across channels (including chat and email channels). Help ensure tools, including AI and automation solutions, provide accurate, timely, and relevant support. Monitor performance, review customer inquiries and interactions, identify issues, and coordinate improvements with partner teams.</p> <p><strong>Key Responsibilities</strong></p> <ul> <li>Build, maintain, and optimize CX technologies and tools through regular performance reviews, issue identification, and continuous improvement.</li> <li>Review customer cases, conversations, and operational trends to identify recurring needs, gaps, and opportunities.</li> <li>Identify opportunities to bring new data, integrations, and product capabilities into CX tools to improve personalization and context.</li> <li>Participate in internal stakeholder meetings and product enablement sessions; translate relevant updates into customer-accessible content and tool improvements.</li> <li>Partner with Product to share customer themes, trends, and insights gathered through CX technologies, helping inform future product development.</li> <li>Support proactive customer programs across channels such as web and SMS to encourage adoption and deflection.</li> <li>Collaborate with Customer Solutions teams to align on emerging themes and communication strategies and maintain consistency across the customer experience.</li> </ul> <p><br><strong>CX Program Technologies Team Responsibilities</strong></p> <p>Collaborate across the CX Technologies Team and partner functions to coordinate projects, maintain relevant content, and support a consistent customer experience.</p> <p><strong> </strong><strong>Key Responsibilities&nbsp;</strong></p> <ul> <li>Partner with the Customer Enablement team for Content: Identify and request updates to new and existing materials so content reflects current business needs and supports the customer experience strategy.</li> <li>Coordinate with RevOps and Business Technologies: Work together to scope, plan, and manage projects, integrations, and cross-functional initiatives.</li> <li>Support effective execution: Help keep stakeholders aligned on project requirements, timelines, and content needs.</li> <li>Identify and resolve issues: Surface issues promptly, assess their impact, and partner with the appropriate teams to define a solution, establish a delivery timeline, and drive it through implementation.</li> </ul> <p><strong>What You Bring:</strong></p> <ul> <li>Bachelor’s degree or at least 2 years of relevant experience.</li> <li>Knowledge of the ZoomInfo product suite, including how customers use the platform and the common questions or issues they encounter.</li> <li>Ability to collaborate effectively with Product, Customer Enablement, Engineering, CX teams, and other areas of Customer Solutions to maintain tools across product areas.</li> <li>Salesforce experience required.</li> <li>Proven ability to manage multiple priorities and tasks effectively.</li> <li>Strong attention to detail and a self-directed, solutions-oriented approach.</li> <li>Ability to adapt and reprioritize in a fast-paced, changing environment.</li> <li>Excellent organizational, written, and verbal communication skills, including the ability to explain technical concepts clearly to audiences ranging from beginners to developers.</li> <li>Project management skills, including the ability to track tool updates, priorities, and status.</li> </ul> <p>The US base salary range for this position is $62,650 to $87,500 + benefits.</p> <p>Actual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process.</p> <p>We want our employees and their families to thrive. In addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well-being. Learn more about ZoomInfo benefits<a href=\"https://www.zoominfo.com/careers#benefits\"> here</a></p> <p>&nbsp;</p> <p><span style=\"font-weight: 400;\">#LI-LP</span></p> <p><span style=\"font-weight: 400;\">#LI-Hybrid</span></p><div class=\"content-conclusion\"><p><strong>About us:</strong>&nbsp;</p> <p>ZoomInfo (NASDAQ: GTM), the all-in-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go-to-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.</p> <p>ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant <a href=\"https://drive.google.com/file/d/1yiG-k0YX_sW10PiJk_xliDc3W-veJCrK/view?usp=drive_link\" target=\"_blank\">Privacy Notice</a> for more details on how we handle your personal information.</p> <p>ZoomInfo may use a software-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available <a href=\"https://www.zoominfo.com/legal/nyc-local-law-144-notice\" target=\"_blank\">here</a>.</p> <p>ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.</p> <p>For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.</p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ough regular performance reviews, issue identification, and continuous improvement. Review customer cases, conversations, and operational trends to identify recurring needs, gaps, an"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    }
+  ]
+}

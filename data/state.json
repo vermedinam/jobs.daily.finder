@@ -674,6 +674,51 @@
       "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017538967-program-manager-aseptic",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    "greenhouse:braze:8498430": {
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8498430",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "greenhouse:lyft:8993363002": {
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "greenhouse:pinterest:8474066": {
+      "url": "https://www.pinterestcareers.com/jobs/8474066/sr-technical-program-manager",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "greenhouse:rubrik:8488852": {
+      "url": "https://www.rubrik.com/company/careers/departments/job.8488852?gh_jid=8488852",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "greenhouse:stripe:8499999": {
+      "url": "https://stripe.com/careers/listing/operations-program-manager-collections/8499999?gh_jid=8499999",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "greenhouse:zoominfo:8970797002": {
+      "url": "https://www.zoominfo.com/careers/8970797002",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "smartrecruiters:AECOM2:744000168305539": {
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168305539-sr-program-manager-aviation",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "smartrecruiters:Eurofins:744000168293099": {
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000168293099-equipment-maintenance-specialist-tpm-",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "smartrecruiters:Intuitive:744000168248241": {
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000168248241-technical-program-manager",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     }
   }
 }
