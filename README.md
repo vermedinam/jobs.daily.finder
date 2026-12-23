@@ -10,140 +10,126 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-21
+## Dashboard: 2026-12-22
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-21. Verified at: 2026-12-21T23:23:19.939671-08:00 (America/Los_Angeles).
+Publication day: 2026-12-22. Verified at: 2026-12-22T22:56:43.167260-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 59048 | Recommended: 9 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 2
+Reviewed: 58976 | Recommended: 8 | Applied excluded: 0 | Previously seen: 0 | Unverified: 9 | Outside topic focus: 1
 
-Accessible sources: 271 | LinkedIn candidates: 92
+Accessible sources: 271 | LinkedIn candidates: 85
 
-LinkedIn: Public access available: 42 searches; publication dates verified only against official sources
+LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 9.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 8.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | Intuitive | Technical Program Manager | Sunnyvale, CA, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/Intuitive/744000168248241-technical-program-manager>) |
-| 70% | Pinterest | Sr. Technical Program Manager | Palo Alto, CA, US; Remote, US | Remote available | [Apply](<https://www.pinterestcareers.com/jobs/8474066/sr-technical-program-manager/>) |
-| 70% | Lyft | Senior Program Manager, TechOps (M&amp;A) | Toronto, Canada | Hybrid | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002>) |
-| 55% | Rubrik Job Board | Senior Product Strategy and Operations Program Manager | Palo Alto, CA | Not specified | [Apply](<https://www.rubrik.com/company/careers/departments/job.8488852?gh_jid=8488852>) |
-| 55% | Stripe | Operations Program Manager (Collections) | San Francisco, NYC | Not specified | [Apply](<https://stripe.com/careers/listing/operations-program-manager-collections/8499999?gh_jid=8499999>) |
+| 55% | Brex | Privacy Program Manager | San Francisco, California, United States | Hybrid | [Apply](<https://www.brex.com/careers/8997957002?gh_jid=8997957002>) |
+| 55% | AECOM | Copy of Program Manager - Aviation | Arizona City, AZ, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168580400-copy-of-program-manager-aviation>) |
+| 55% | AECOM | Program Manager - Aviation | Salt Lake City, UT, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168579625-program-manager-aviation>) |
+| 55% | AECOM | Program Manager - Aviation | Arizona City, AZ, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168578950-program-manager-aviation>) |
+| 55% | Brex | Privacy Program Manager | Seattle, Washington, United States | Hybrid | [Apply](<https://www.brex.com/careers/8997961002?gh_jid=8997961002>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | Intuitive / Technical Program Manager | Sunnyvale, CA, us | Not specified | Not disclosed | 2026-12-21T14:56:04.383Z | [Apply](<https://jobs.smartrecruiters.com/Intuitive/744000168248241-technical-program-manager>) | Not available |
-| 70% | Pinterest / Sr. Technical Program Manager | Palo Alto, CA, US; Remote, US | Remote available | USD 123,684-254,644 (US based applicants only) | 2026-12-21T22:10:21-05:00 | [Apply](<https://www.pinterestcareers.com/jobs/8474066/sr-technical-program-manager/>) | Not available |
-| 70% | Lyft / Senior Program Manager, TechOps (M&amp;A) | Toronto, Canada | Hybrid | Not disclosed | 2026-12-21T14:04:58-05:00 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002>) | Not available |
-| 55% | Rubrik Job Board / Senior Product Strategy and Operations Program Manager | Palo Alto, CA | Not specified | USD 187,800-281,600 (US Pay Range) | 2026-12-21T19:05:57-05:00 | [Apply](<https://www.rubrik.com/company/careers/departments/job.8488852?gh_jid=8488852>) | Not available |
-| 55% | Stripe / Operations Program Manager (Collections) | San Francisco, NYC | Not specified | Not disclosed | 2026-12-21T08:10:50-05:00 | [Apply](<https://stripe.com/careers/listing/operations-program-manager-collections/8499999?gh_jid=8499999>) | Not available |
-| 55% | AECOM / Sr. Program Manager - Aviation | Arlington, VA, us | Not specified | Not disclosed | 2026-12-21T20:07:19.126Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168305539-sr-program-manager-aviation>) | Not available |
-| 55% | Braze / Technical Program Manager | São Paulo | Not specified | Not disclosed | 2026-12-21T13:52:33-05:00 | [Apply](<https://job-boards.greenhouse.io/braze/jobs/8498430>) | Not available |
-| 55% | Eurofins / Equipment Maintenance Specialist (TPM) | Des Moines, IA, us | Not specified | Not disclosed | 2026-12-21T18:23:24.025Z | [Apply](<https://jobs.smartrecruiters.com/Eurofins/744000168293099-equipment-maintenance-specialist-tpm->) | Not available |
-| 55% | ZoomInfo Technologies LLC / AI Automation Program Manager II | Bethesda, Maryland, United States; Vancouver, Washington, United States; Waltham, Massachusetts, United States | Not specified | Not disclosed | 2026-12-21T13:02:23-05:00 | [Apply](<https://www.zoominfo.com/careers/8970797002>) | Not available |
+| 55% | Brex / Privacy Program Manager | San Francisco, California, United States | Hybrid | Not disclosed | 2026-12-22T17:04:25-05:00 | [Apply](<https://www.brex.com/careers/8997957002?gh_jid=8997957002>) | Not available |
+| 55% | AECOM / Copy of Program Manager - Aviation | Arizona City, AZ, us | Not specified | Not disclosed | 2026-12-22T17:06:49.519Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168580400-copy-of-program-manager-aviation>) | Not available |
+| 55% | AECOM / Program Manager - Aviation | Salt Lake City, UT, us | Not specified | Not disclosed | 2026-12-22T17:07:10.448Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168579625-program-manager-aviation>) | Not available |
+| 55% | AECOM / Program Manager - Aviation | Arizona City, AZ, us | Not specified | Not disclosed | 2026-12-22T17:06:25.186Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168578950-program-manager-aviation>) | Not available |
+| 55% | Brex / Privacy Program Manager | Seattle, Washington, United States | Hybrid | Not disclosed | 2026-12-22T17:04:27-05:00 | [Apply](<https://www.brex.com/careers/8997961002?gh_jid=8997961002>) | Not available |
+| 55% | Brex / Privacy Program Manager | New York, New York, United States | Hybrid | Not disclosed | 2026-12-22T17:04:22-05:00 | [Apply](<https://www.brex.com/careers/8997326002?gh_jid=8997326002>) | Not available |
+| 55% | Cohere / Technical Program Manager, AI Delivery for Public Sector &amp; Defence, Canada | Ottawa, Ontario, Canada; Remote: Canada | Hybrid | CA$200K - CA$245K | 2026-12-22 | [Apply](<https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda>) | Not available |
+| 55% | NBCUniversal / Producer, B2B Digital Content | New York, NEW YORK, us | Hybrid | Not disclosed | 2026-12-22T19:21:12.830Z | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000168601916-producer-b2b-digital-content>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Intuitive: Technical Program Manager
+### Brex: Privacy Program Manager
 
-- Job ID: smartrecruiters:Intuitive:744000168248241
+- Job ID: greenhouse:brex:8997957002
 - Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T14:56:04.383Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/Intuitive/postings/744000168248241>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
-- Theme evidence: the official title or description mentions Operations.
-
-### Pinterest: Sr. Technical Program Manager
-
-- Job ID: greenhouse:pinterest:8474066
-- Application status: Not recorded as applied
-- Work arrangement: Remote available. The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.
-- Publication date: 2026-12-21T22:10:21-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8474066?pay_transparency=true>)
-- Relevant themes: OKRs, Operations.
-- Theme evidence: the official title or description mentions OKRs.
-- Theme evidence: the official title or description mentions Operations.
-
-### Lyft: Senior Program Manager, TechOps (M&amp;A)
-
-- Job ID: greenhouse:lyft:8993363002
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. This role will be in-office on a hybrid schedule - Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays
-- Publication date: 2026-12-21T14:04:58-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/lyft/jobs/8993363002?pay_transparency=true>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
-- Theme evidence: the official title or description mentions Operations.
-
-### Rubrik Job Board: Senior Product Strategy and Operations Program Manager
-
-- Job ID: greenhouse:rubrik:8488852
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T19:05:57-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/rubrik/jobs/8488852?pay_transparency=true>)
+- Work arrangement: Hybrid. Where you'll work This role will be based in our San Francisco office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
+- Publication date: 2026-12-22T17:04:25-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997957002?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### Stripe: Operations Program Manager (Collections)
+### AECOM: Copy of Program Manager - Aviation
 
-- Job ID: greenhouse:stripe:8499999
+- Job ID: smartrecruiters:AECOM2:744000168580400
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T08:10:50-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8499999?pay_transparency=true>)
+- Publication date: 2026-12-22T17:06:49.519Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168580400>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### AECOM: Sr. Program Manager - Aviation
+### AECOM: Program Manager - Aviation
 
-- Job ID: smartrecruiters:AECOM2:744000168305539
+- Job ID: smartrecruiters:AECOM2:744000168579625
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T20:07:19.126Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168305539>)
+- Publication date: 2026-12-22T17:07:10.448Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168579625>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### Braze: Technical Program Manager
+### AECOM: Program Manager - Aviation
 
-- Job ID: greenhouse:braze:8498430
+- Job ID: smartrecruiters:AECOM2:744000168578950
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T13:52:33-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/braze/jobs/8498430?pay_transparency=true>)
+- Publication date: 2026-12-22T17:06:25.186Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168578950>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### Eurofins: Equipment Maintenance Specialist (TPM)
+### Brex: Privacy Program Manager
 
-- Job ID: smartrecruiters:Eurofins:744000168293099
+- Job ID: greenhouse:brex:8997961002
 - Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T18:23:24.025Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/Eurofins/postings/744000168293099>)
+- Work arrangement: Hybrid. Where you'll work This role will be based in our Seattle office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
+- Publication date: 2026-12-22T17:04:27-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997961002?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### ZoomInfo Technologies LLC: AI Automation Program Manager II
+### Brex: Privacy Program Manager
 
-- Job ID: greenhouse:zoominfo:8970797002
+- Job ID: greenhouse:brex:8997326002
 - Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-21T13:02:23-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs/8970797002?pay_transparency=true>)
+- Work arrangement: Hybrid. Where you'll work This role will be based in our New York City office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
+- Publication date: 2026-12-22T17:04:22-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997326002?pay_transparency=true>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### Cohere: Technical Program Manager, AI Delivery for Public Sector &amp; Defence, Canada
+
+- Job ID: ashby:cohere:01a34bc3-6421-4af2-bf5b-f42e98155dda
+- Application status: Not recorded as applied
+- Work arrangement: Hybrid. Official workplaceType field: Hybrid
+- Publication date: 2026-12-22. Zoned timestamps are evaluated in California time.
+- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### NBCUniversal: Producer, B2B Digital Content
+
+- Job ID: smartrecruiters:NBCUniversal3:744000168601916
+- Application status: Not recorded as applied
+- Work arrangement: Hybrid. have unrestricted work authorization to work in the United States Must be 18 years or older Hybrid: This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week
+- Publication date: 2026-12-22T19:21:12.830Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/NBCUniversal3/postings/744000168601916>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
@@ -154,11 +140,11 @@ New verified employer boards retained for future searches: 0.
 | Source category | Source | Accessible seed pages | Candidate pages checked | Official date-verified discoveries before deduplication | Issues |
 |---|---|---|---|---|---|
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
-| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 1 |
-| Latino and professional associations | Lean In Latinas | 0 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 22 | 0 | 0 |
+| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
+| Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
+| Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
 | Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
+| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -171,7 +157,7 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | PowerToFly | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
-| Women and inclusive career networks | Started by Women | 1 | 0 | 0 | 1 |
+| Women and inclusive career networks | Started by Women | 1 | 2 | 0 | 0 |
 | Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
@@ -183,7 +169,7 @@ New verified employer boards retained for future searches: 0.
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
 | Remote and international | Wellfound Remote | 1 | 31 | 0 | 0 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
-| Remote and international | Remotely | 1 | 10 | 0 | 0 |
+| Remote and international | Remotely | 1 | 9 | 0 | 0 |
 ## Coverage and source issues
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
@@ -247,11 +233,8 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - checkoutcom: HTTPError
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
-- HOPE - Hispanas Organized for Political Equality: https://www.governmentjobs.com/careers/oaklandca/jobs/5436057-0/program-analyst-iii-selective-certification-cultural-funding-coordinator:
-- Lean In Latinas: https://leaninlatinas.org/resources/:
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
-- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
@@ -262,7 +245,6 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Started by Women: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted

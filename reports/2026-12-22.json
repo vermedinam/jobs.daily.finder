@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-22",
+  "verified_at": "2026-12-22T22:56:43.167260-08:00",
+  "metrics": {
+    "reviewed": 58976,
+    "sources_ok": 271,
+    "unverified": 9,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 85,
+    "linkedin": "Public access limited (HTTPError); no bypass or login attempted",
+    "errors": [
+      "cursor: HTTPError",
+      "devot: HTTPError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden",
+      "Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 24,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 4,
+        "candidates": 1,
+        "verified": 0,
+        "issues": [
+          "https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 31,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 9,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 1,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "greenhouse:brex:8997957002",
+      "company": "Brex",
+      "title": "Privacy Program Manager",
+      "location": "San Francisco, California, United States",
+      "salary": "Not disclosed",
+      "official_url": "https://www.brex.com/careers/8997957002?gh_jid=8997957002",
+      "posted": "2026-12-22T17:04:25-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997957002?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h2><strong>Privacy at Brex</strong></h2> <p>Brex handles business and personal financial data for customers around the world, works with issuing bank partners, and operates within Capital One's enterprise privacy and risk framework. The Privacy Program Manager runs Brex's privacy program day to day and reports to Product &amp; Privacy Counsel. You will turn requirements from Product &amp; Privacy Counsel, Compliance, and Capital One standards into processes, controls, and evidence that hold up in audits and partner reviews. You will work closely with Engineering, Product, Security, and Data teams to build privacy into how Brex ships products.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Drive the privacy program roadmap and operating cadence across CCPA/CPRA, GDPR/UK GDPR, GLBA, and other U.S. state and international privacy laws, in partnership with Product &amp; Privacy Counsel and Compliance.</li> <li>Run privacy operations at scale: data subject requests (intake, identity verification, fulfillment, and SLA reporting), records of processing (RoPA) and data inventories, and retention and deletion.</li> <li>Administer consent and cookie management across Brex's websites and products, including banner and tracker configuration by market.</li> <li>Use SQL to query Brex's data warehouse and privacy tooling such as Transcend, to locate, validate, and document personal data for data subject requests, data inventories, and retention and deletion.</li> <li>Run privacy reviews of new products, features, and AI/ML use cases, including intake for AI tools and automated decision-making, and escalate legal questions to counsel.</li> <li>Lead the privacy review of vendor and third-party risk assessments, including data processing agreements, Standard Contractual Clauses, and transfer impact assessments for cross-border data flows.</li> <li>Turn privacy obligations in bank partner agreements and Capital One enterprise standards into operating procedures, and maintain the evidence that shows they are met.</li> <li>Prepare for and support internal audits, SOC 1/SOC 2 examinations, and partner or regulatory reviews, and track findings and corrective actions to closure.</li> <li>Lead the privacy workstream in incident response, including impact analysis and support for breach notification decisions with Legal and Security.</li> <li>Report program metrics, risks, and audit outcomes to Legal leadership and governance committees.</li> <li>Write and maintain privacy procedures and internal guidance, and deliver privacy training.</li> <li>Support privacy readiness as Brex expands internationally, including its EU operations.</li> </ul> <h2><strong>Where you'll work</strong></h2> <p>This role will be based in our San Francisco office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We require three coordinated days in the office per week — Monday, Wednesday, and Thursday. As a perk, we also have up to four weeks per year of fully remote work!</p> <h2><strong>Requirements</strong></h2> <ul> <li>5–10 years in privacy program management or privacy compliance, including 3+ years in fintech, payments, or financial services.</li> <li>Hands-on experience running core privacy operations: data subject requests, RoPA and data mapping, consent management, and retention and deletion.</li> <li>Working knowledge of SQL (joins, filters, aggregations), with the ability to write and run queries in a data warehouse to find and verify personal data.</li> <li>Working knowledge of CCPA/CPRA, GDPR/UK GDPR, and GLBA, and how they apply to financial products.</li> <li>Experience reviewing vendors for privacy risk and managing data processing agreements, Standard Contractual Clauses, and transfer impact assessments.</li> <li>Experience preparing for audits (SOC 1/SOC 2 or similar) and maintaining control evidence.</li> <li>Ability to turn legal requirements into processes that engineers and business teams can follow, and to lead through influence across Legal, Engineering, Product, Security, and Compliance.</li> <li>CIPP/US, CIPP/E, or CIPM certification.</li> <li>Bachelor's degree or equivalent experience.</li> </ul> <h2><strong>Bonus points</strong></h2> <ul> <li>Experience administering Transcend, or a comparable consent and privacy platform.</li> <li>AI governance experience, including intake and review of AI tools.</li> <li>Experience working with bank partners or sponsor banks on privacy requirements.</li> <li>Experience with Canadian (PIPEDA) or other international privacy laws.</li> <li>Experience working within a bank's enterprise risk management and three-lines-of-defense model.</li> </ul> <h2><strong>Compensation</strong></h2> <p class=\"p1\"><span class=\"s1\">The expected salary range for this role is $221,832.00 - $277,290.00. However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</span></p><div class=\"content-conclusion\"><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=\"c-link\" href=\"http://brex.com/\" target=\"_blank\" data-stringify-link=\"http://brex.com\" data-sk=\"tooltip_parent\">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ware, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-c"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Where you'll work This role will be based in our San Francisco office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000168580400",
+      "company": "AECOM",
+      "title": "Copy of Program Manager - Aviation",
+      "location": "Arizona City, AZ, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000168580400-copy-of-program-manager-aviation",
+      "posted": "2026-12-22T17:06:49.519Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168580400",
+      "description": "Work with Us. Change the World. At AECOM, we understand that large programs require the management, coordination and integration of multiple, concurrent projects. By connecting our expertise across services, markets, and geographies, we manage outcome-driven projects that deliver social, economic and environmental value. These include programs of critical national importance in defense, transportation, water, clean energy, environmental clean-up, international development and disaster recovery, as well as the shaping of many of the world’s major cities. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. AECOM is seeking an experienced Sr Program Manager to lead major U.S. airport development and capital improvement programs. This position will be based in Las Vegas, NV . This right candidate provide strategic direction, oversight, and leadership for complex aviation initiatives, ensuring successful delivery across planning, design, and construction. The Senior Program Manager will work closely with airport authorities, multidisciplinary teams, external stakeholders, and AECOM leadership to drive program execution, mitigate risks, and maintain alignment with client objectives. This position offers an opportunity to manage high-visibility airside and landside programs that shape long-term airport infrastructure, enhance passenger experience, and support operational efficiency. Job Responsibilities Program Leadership & Strategy Oversee full program lifecycle for large, multi-year aviation development programs, including planning, design, procurement, and construction. Provide executive-level leadership, decision-making guidance, and strategic direction to technical teams. Establish program governance frameworks, reporting structures, and performance metrics. Drive alignment between client goals, regulatory requirements, operational constraints, and project execution plans. Stakeholder Engagement Serve as the primary interface with airport authorities, senior leadership, regulatory agencies, and third-party partners. Facilitate program workshops, progress meetings, executive presentations, and stakeholder coordination sessions. Build and maintain strong, trust-based relationships with clients and key program participants. Technical Oversight Review program scopes, design deliverables, technical studies, phasing concepts, cost estimates, and construction packages. Provide direction on airside, landside, and terminal elements including runways, taxiways, aprons, roadways, utilities, vertical facilities, and support infrastructure. Monitor adherence to FAA regulations, airport design standards, environmental requirements, and industry best practices. Program Controls & Reporting Manage program budgets, schedules, risk registers, change control, and cost forecasts. Oversee program reporting, dashboard development, and executive summaries. Ensure prompt resolution of issues affecting cost, schedule, quality, safety, and operational continuity. Team Leadership Lead, mentor, and support multidisciplinary teams of project managers, engineers, construction managers, and controls specialists. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requirements BA/BS and 12+ years of related experience in program or project management for aviation infrastructure projects or demonstrated equivalency of experience and/or education, including 4 years of leadership. This position requires passing airport-specific background checks and obtaining badges or clearances. Preferred Qualifications Master’s degree in Engineering, Planning, Business Administration, or related discipline. PMP certification or equivalent. Proven experience delivering major airport development programs (airside, landside, or terminal). Strong understanding of FAA standards, airport planning principles, environmental processes, and construction phasing. Demonstrated ability to lead large, cross-functional teams and manage client relationships at the executive level. Experience with program controls systems and reporting platforms. Experience with major hub airports and multi-billion-dollar capital programs. Familiarity with AECOM processes, tools, and integrated delivery models. Strong communication, negotiation, and organizational skills. All your information will be kept confidential according to EEO guidelines. You will join a global organisation recognised for delivering complex and high-impact water and wastewater programs that protect public health, support environmental stewardship, and strengthen communities. This role offers the opportunity to lead transformative infrastructure programs across multiple U.S. markets while contributing to leadership continuity and the development of future program directors. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "sts. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requ"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000168579625",
+      "company": "AECOM",
+      "title": "Program Manager - Aviation",
+      "location": "Salt Lake City, UT, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000168579625-program-manager-aviation",
+      "posted": "2026-12-22T17:07:10.448Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168579625",
+      "description": "Work with Us. Change the World. At AECOM, we understand that large programs require the management, coordination and integration of multiple, concurrent projects. By connecting our expertise across services, markets, and geographies, we manage outcome-driven projects that deliver social, economic and environmental value. These include programs of critical national importance in defense, transportation, water, clean energy, environmental clean-up, international development and disaster recovery, as well as the shaping of many of the world’s major cities. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. AECOM is seeking an experienced Sr Program Manager to lead major U.S. airport development and capital improvement programs. This position will be based in Las Vegas, NV . This right candidate provide strategic direction, oversight, and leadership for complex aviation initiatives, ensuring successful delivery across planning, design, and construction. The Senior Program Manager will work closely with airport authorities, multidisciplinary teams, external stakeholders, and AECOM leadership to drive program execution, mitigate risks, and maintain alignment with client objectives. This position offers an opportunity to manage high-visibility airside and landside programs that shape long-term airport infrastructure, enhance passenger experience, and support operational efficiency. Job Responsibilities Program Leadership & Strategy Oversee full program lifecycle for large, multi-year aviation development programs, including planning, design, procurement, and construction. Provide executive-level leadership, decision-making guidance, and strategic direction to technical teams. Establish program governance frameworks, reporting structures, and performance metrics. Drive alignment between client goals, regulatory requirements, operational constraints, and project execution plans. Stakeholder Engagement Serve as the primary interface with airport authorities, senior leadership, regulatory agencies, and third-party partners. Facilitate program workshops, progress meetings, executive presentations, and stakeholder coordination sessions. Build and maintain strong, trust-based relationships with clients and key program participants. Technical Oversight Review program scopes, design deliverables, technical studies, phasing concepts, cost estimates, and construction packages. Provide direction on airside, landside, and terminal elements including runways, taxiways, aprons, roadways, utilities, vertical facilities, and support infrastructure. Monitor adherence to FAA regulations, airport design standards, environmental requirements, and industry best practices. Program Controls & Reporting Manage program budgets, schedules, risk registers, change control, and cost forecasts. Oversee program reporting, dashboard development, and executive summaries. Ensure prompt resolution of issues affecting cost, schedule, quality, safety, and operational continuity. Team Leadership Lead, mentor, and support multidisciplinary teams of project managers, engineers, construction managers, and controls specialists. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requirements BA/BS and 12+ years of related experience in program or project management for aviation infrastructure projects or demonstrated equivalency of experience and/or education, including 4 years of leadership. This position requires passing airport-specific background checks and obtaining badges or clearances. Preferred Qualifications Master’s degree in Engineering, Planning, Business Administration, or related discipline. PMP certification or equivalent. Proven experience delivering major airport development programs (airside, landside, or terminal). Strong understanding of FAA standards, airport planning principles, environmental processes, and construction phasing. Demonstrated ability to lead large, cross-functional teams and manage client relationships at the executive level. Experience with program controls systems and reporting platforms. Experience with major hub airports and multi-billion-dollar capital programs. Familiarity with AECOM processes, tools, and integrated delivery models. Strong communication, negotiation, and organizational skills. All your information will be kept confidential according to EEO guidelines. You will join a global organisation recognised for delivering complex and high-impact water and wastewater programs that protect public health, support environmental stewardship, and strengthen communities. This role offers the opportunity to lead transformative infrastructure programs across multiple U.S. markets while contributing to leadership continuity and the development of future program directors. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "sts. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requ"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:AECOM2:744000168578950",
+      "company": "AECOM",
+      "title": "Program Manager - Aviation",
+      "location": "Arizona City, AZ, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/AECOM2/744000168578950-program-manager-aviation",
+      "posted": "2026-12-22T17:06:25.186Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168578950",
+      "description": "Work with Us. Change the World. At AECOM, we understand that large programs require the management, coordination and integration of multiple, concurrent projects. By connecting our expertise across services, markets, and geographies, we manage outcome-driven projects that deliver social, economic and environmental value. These include programs of critical national importance in defense, transportation, water, clean energy, environmental clean-up, international development and disaster recovery, as well as the shaping of many of the world’s major cities. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. AECOM is seeking an experienced Sr Program Manager to lead major U.S. airport development and capital improvement programs. This position will be based in Las Vegas, NV . This right candidate provide strategic direction, oversight, and leadership for complex aviation initiatives, ensuring successful delivery across planning, design, and construction. The Senior Program Manager will work closely with airport authorities, multidisciplinary teams, external stakeholders, and AECOM leadership to drive program execution, mitigate risks, and maintain alignment with client objectives. This position offers an opportunity to manage high-visibility airside and landside programs that shape long-term airport infrastructure, enhance passenger experience, and support operational efficiency. Job Responsibilities Program Leadership & Strategy Oversee full program lifecycle for large, multi-year aviation development programs, including planning, design, procurement, and construction. Provide executive-level leadership, decision-making guidance, and strategic direction to technical teams. Establish program governance frameworks, reporting structures, and performance metrics. Drive alignment between client goals, regulatory requirements, operational constraints, and project execution plans. Stakeholder Engagement Serve as the primary interface with airport authorities, senior leadership, regulatory agencies, and third-party partners. Facilitate program workshops, progress meetings, executive presentations, and stakeholder coordination sessions. Build and maintain strong, trust-based relationships with clients and key program participants. Technical Oversight Review program scopes, design deliverables, technical studies, phasing concepts, cost estimates, and construction packages. Provide direction on airside, landside, and terminal elements including runways, taxiways, aprons, roadways, utilities, vertical facilities, and support infrastructure. Monitor adherence to FAA regulations, airport design standards, environmental requirements, and industry best practices. Program Controls & Reporting Manage program budgets, schedules, risk registers, change control, and cost forecasts. Oversee program reporting, dashboard development, and executive summaries. Ensure prompt resolution of issues affecting cost, schedule, quality, safety, and operational continuity. Team Leadership Lead, mentor, and support multidisciplinary teams of project managers, engineers, construction managers, and controls specialists. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requirements BA/BS and 12+ years of related experience in program or project management for aviation infrastructure projects or demonstrated equivalency of experience and/or education, including 4 years of leadership. This position requires passing airport-specific background checks and obtaining badges or clearances. Preferred Qualifications Master’s degree in Engineering, Planning, Business Administration, or related discipline. PMP certification or equivalent. Proven experience delivering major airport development programs (airside, landside, or terminal). Strong understanding of FAA standards, airport planning principles, environmental processes, and construction phasing. Demonstrated ability to lead large, cross-functional teams and manage client relationships at the executive level. Experience with program controls systems and reporting platforms. Experience with major hub airports and multi-billion-dollar capital programs. Familiarity with AECOM processes, tools, and integrated delivery models. Strong communication, negotiation, and organizational skills. All your information will be kept confidential according to EEO guidelines. You will join a global organisation recognised for delivering complex and high-impact water and wastewater programs that protect public health, support environmental stewardship, and strengthen communities. This role offers the opportunity to lead transformative infrastructure programs across multiple U.S. markets while contributing to leadership continuity and the development of future program directors. At AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment. About AECOM AECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options , well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan. AECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com. What makes AECOM a great place to work You will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity. As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "sts. Foster a culture of collaboration, accountability, and continuous improvement. Support staff development, recruitment, performance reviews, and succession planning. Minimum Requ"
+      },
+      "work_mode": "Not specified",
+      "work_mode_evidence": "The reviewed official source does not confirm the work arrangement for this role.",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:brex:8997961002",
+      "company": "Brex",
+      "title": "Privacy Program Manager",
+      "location": "Seattle, Washington, United States",
+      "salary": "Not disclosed",
+      "official_url": "https://www.brex.com/careers/8997961002?gh_jid=8997961002",
+      "posted": "2026-12-22T17:04:27-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997961002?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h2><strong>Privacy at Brex</strong></h2> <p>Brex handles business and personal financial data for customers around the world, works with issuing bank partners, and operates within Capital One's enterprise privacy and risk framework. The Privacy Program Manager runs Brex's privacy program day to day and reports to Product &amp; Privacy Counsel. You will turn requirements from Product &amp; Privacy Counsel, Compliance, and Capital One standards into processes, controls, and evidence that hold up in audits and partner reviews. You will work closely with Engineering, Product, Security, and Data teams to build privacy into how Brex ships products.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Drive the privacy program roadmap and operating cadence across CCPA/CPRA, GDPR/UK GDPR, GLBA, and other U.S. state and international privacy laws, in partnership with Product &amp; Privacy Counsel and Compliance.</li> <li>Run privacy operations at scale: data subject requests (intake, identity verification, fulfillment, and SLA reporting), records of processing (RoPA) and data inventories, and retention and deletion.</li> <li>Administer consent and cookie management across Brex's websites and products, including banner and tracker configuration by market.</li> <li>Use SQL to query Brex's data warehouse and privacy tooling such as Transcend, to locate, validate, and document personal data for data subject requests, data inventories, and retention and deletion.</li> <li>Run privacy reviews of new products, features, and AI/ML use cases, including intake for AI tools and automated decision-making, and escalate legal questions to counsel.</li> <li>Lead the privacy review of vendor and third-party risk assessments, including data processing agreements, Standard Contractual Clauses, and transfer impact assessments for cross-border data flows.</li> <li>Turn privacy obligations in bank partner agreements and Capital One enterprise standards into operating procedures, and maintain the evidence that shows they are met.</li> <li>Prepare for and support internal audits, SOC 1/SOC 2 examinations, and partner or regulatory reviews, and track findings and corrective actions to closure.</li> <li>Lead the privacy workstream in incident response, including impact analysis and support for breach notification decisions with Legal and Security.</li> <li>Report program metrics, risks, and audit outcomes to Legal leadership and governance committees.</li> <li>Write and maintain privacy procedures and internal guidance, and deliver privacy training.</li> <li>Support privacy readiness as Brex expands internationally, including its EU operations.</li> </ul> <h2><strong>Where you'll work</strong></h2> <p>This role will be based in our Seattle office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We require three coordinated days in the office per week — Monday, Wednesday, and Thursday. As a perk, we also have up to four weeks per year of fully remote work!</p> <h2><strong>Requirements</strong></h2> <ul> <li>5–10 years in privacy program management or privacy compliance, including 3+ years in fintech, payments, or financial services.</li> <li>Hands-on experience running core privacy operations: data subject requests, RoPA and data mapping, consent management, and retention and deletion.</li> <li>Working knowledge of SQL (joins, filters, aggregations), with the ability to write and run queries in a data warehouse to find and verify personal data.</li> <li>Working knowledge of CCPA/CPRA, GDPR/UK GDPR, and GLBA, and how they apply to financial products.</li> <li>Experience reviewing vendors for privacy risk and managing data processing agreements, Standard Contractual Clauses, and transfer impact assessments.</li> <li>Experience preparing for audits (SOC 1/SOC 2 or similar) and maintaining control evidence.</li> <li>Ability to turn legal requirements into processes that engineers and business teams can follow, and to lead through influence across Legal, Engineering, Product, Security, and Compliance.</li> <li>CIPP/US, CIPP/E, or CIPM certification.</li> <li>Bachelor's degree or equivalent experience.</li> </ul> <h2><strong>Bonus points</strong></h2> <ul> <li>Experience administering Transcend, or a comparable consent and privacy platform.</li> <li>AI governance experience, including intake and review of AI tools.</li> <li>Experience working with bank partners or sponsor banks on privacy requirements.</li> <li>Experience with Canadian (PIPEDA) or other international privacy laws.</li> <li>Experience working within a bank's enterprise risk management and three-lines-of-defense model.</li> </ul> <h2><strong>Compensation</strong></h2> <p class=\"p1\"><span class=\"s1\">The expected salary range for this role is $221,832.00 - $277,290.00. However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</span></p><div class=\"content-conclusion\"><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=\"c-link\" href=\"http://brex.com/\" target=\"_blank\" data-stringify-link=\"http://brex.com\" data-sk=\"tooltip_parent\">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ware, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-c"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Where you'll work This role will be based in our Seattle office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "greenhouse:brex:8997326002",
+      "company": "Brex",
+      "title": "Privacy Program Manager",
+      "location": "New York, New York, United States",
+      "salary": "Not disclosed",
+      "official_url": "https://www.brex.com/careers/8997326002?gh_jid=8997326002",
+      "posted": "2026-12-22T17:04:22-05:00",
+      "date_evidence": "Greenhouse.first_published",
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997326002?pay_transparency=true",
+      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h2><strong>Privacy at Brex</strong></h2> <p>Brex handles business and personal financial data for customers around the world, works with issuing bank partners, and operates within Capital One's enterprise privacy and risk framework. The Privacy Program Manager runs Brex's privacy program day to day and reports to Product &amp; Privacy Counsel. You will turn requirements from Product &amp; Privacy Counsel, Compliance, and Capital One standards into processes, controls, and evidence that hold up in audits and partner reviews. You will work closely with Engineering, Product, Security, and Data teams to build privacy into how Brex ships products.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Drive the privacy program roadmap and operating cadence across CCPA/CPRA, GDPR/UK GDPR, GLBA, and other U.S. state and international privacy laws, in partnership with Product &amp; Privacy Counsel and Compliance.</li> <li>Run privacy operations at scale: data subject requests (intake, identity verification, fulfillment, and SLA reporting), records of processing (RoPA) and data inventories, and retention and deletion.</li> <li>Administer consent and cookie management across Brex's websites and products, including banner and tracker configuration by market.</li> <li>Use SQL to query Brex's data warehouse and privacy tooling such as Transcend, to locate, validate, and document personal data for data subject requests, data inventories, and retention and deletion.</li> <li>Run privacy reviews of new products, features, and AI/ML use cases, including intake for AI tools and automated decision-making, and escalate legal questions to counsel.</li> <li>Lead the privacy review of vendor and third-party risk assessments, including data processing agreements, Standard Contractual Clauses, and transfer impact assessments for cross-border data flows.</li> <li>Turn privacy obligations in bank partner agreements and Capital One enterprise standards into operating procedures, and maintain the evidence that shows they are met.</li> <li>Prepare for and support internal audits, SOC 1/SOC 2 examinations, and partner or regulatory reviews, and track findings and corrective actions to closure.</li> <li>Lead the privacy workstream in incident response, including impact analysis and support for breach notification decisions with Legal and Security.</li> <li>Report program metrics, risks, and audit outcomes to Legal leadership and governance committees.</li> <li>Write and maintain privacy procedures and internal guidance, and deliver privacy training.</li> <li>Support privacy readiness as Brex expands internationally, including its EU operations.</li> </ul> <h2><strong>Where you'll work</strong></h2> <p>This role will be based in our New York City office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We require three coordinated days in the office per week — Monday, Wednesday, and Thursday. As a perk, we also have up to four weeks per year of fully remote work!</p> <h2><strong>Requirements</strong></h2> <ul> <li>5–10 years in privacy program management or privacy compliance, including 3+ years in fintech, payments, or financial services.</li> <li>Hands-on experience running core privacy operations: data subject requests, RoPA and data mapping, consent management, and retention and deletion.</li> <li>Working knowledge of SQL (joins, filters, aggregations), with the ability to write and run queries in a data warehouse to find and verify personal data.</li> <li>Working knowledge of CCPA/CPRA, GDPR/UK GDPR, and GLBA, and how they apply to financial products.</li> <li>Experience reviewing vendors for privacy risk and managing data processing agreements, Standard Contractual Clauses, and transfer impact assessments.</li> <li>Experience preparing for audits (SOC 1/SOC 2 or similar) and maintaining control evidence.</li> <li>Ability to turn legal requirements into processes that engineers and business teams can follow, and to lead through influence across Legal, Engineering, Product, Security, and Compliance.</li> <li>CIPP/US, CIPP/E, or CIPM certification.</li> <li>Bachelor's degree or equivalent experience.</li> </ul> <h2><strong>Bonus points</strong></h2> <ul> <li>Experience administering Transcend, or a comparable consent and privacy platform.</li> <li>AI governance experience, including intake and review of AI tools.</li> <li>Experience working with bank partners or sponsor banks on privacy requirements.</li> <li>Experience with Canadian (PIPEDA) or other international privacy laws.</li> <li>Experience working within a bank's enterprise risk management and three-lines-of-defense model.</li> </ul> <h2><strong>Compensation</strong></h2> <p class=\"p1\"><span class=\"s1\">The expected salary range for this role is $221,832.00 - $277,290.00. However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</span></p><div class=\"content-conclusion\"><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=\"c-link\" href=\"http://brex.com/\" target=\"_blank\" data-stringify-link=\"http://brex.com\" data-sk=\"tooltip_parent\">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "ware, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-c"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Where you'll work This role will be based in our New York City office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "ashby:cohere:01a34bc3-6421-4af2-bf5b-f42e98155dda",
+      "company": "Cohere",
+      "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, Canada",
+      "location": "Ottawa, Ontario, Canada; Remote: Canada",
+      "salary": "CA$200K - CA$245K",
+      "official_url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda",
+      "posted": "2026-12-22",
+      "date_evidence": "JobPosting.datePosted",
+      "evidence_url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda",
+      "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why This Role? We're seeking an experienced Program Manager to join Cohere's customer-facing Program Management team, with a focus on Canadian public sector and defence accounts. This is a highly specialized role requiring an individual who understands technical program delivery, the technical complexity of frontier AI models and the unique requirements of government and defence organizations. You will be the critical bridge between our cutting-edge AI capabilities and the specific needs of Canadian federal departments, provincial agencies, Crown corporations, and defence organizations. You'll navigate complex procurement processes, stringent security requirements, data sovereignty concerns, and regulatory compliance while ensuring our customers successfully deploy and scale our AI solutions. In this role, you'll collaborate with our Strategic Customer team, Applied ML (AML) Engineering, Forward Deployed Engineering (FDE), Platform, Product, and Go-to-Market teams, serving as the technical program lead and trusted advisor for our most sensitive and high-impact government engagements. Location: Ottawa required Security Clearance: Active Top Secret clearance strongly preferred; candidates eligible and willing to obtain clearance will also be considered. What You'll Do Customer Program Leadership: Own end-to-end technical program delivery for Canadian public sector and defence customers, from initial deployment through production scaling Serve as the primary technical program point of contact for government customers, building trusted relationships with departmental CIOs, IT directors, and technical teams Translate complex government requirements (security, compliance, accessibility, bilingualism, data sovereignty) into actionable engineering plans Navigate government procurement processes, RFP responses, and contractual technical obligations. Strategic Communication: Provide clear, timely, and objective communication across Cohere's engineering organization, customer stakeholders, and government leadership Translate between AI/ML technical concepts and government-appropriate language for decision-makers who may not have deep technical backgrounds Present technical roadmaps and status updates to senior government officials and departmental executives Represent Cohere's technical capabilities in sensitive government and defence contexts. Complex Program Management: Create and manage project schedules that account for government timelines, security review processes, and ministerial approval cycles Identify and manage dependencies across government departments, security authorities, cloud service providers, and internal Cohere teams Navigate risks unique to government deployments: privacy compliance, Algorithmic Impact Assessments, Treasury Board submissions, security authorizations Drive alignment between product development priorities and specific government requirements. Technical Delivery & Execution: Ensure on-time delivery of AI solutions that meet government-grade security, privacy, accessibility, and performance standards Coordinate technical work across multiple teams: model customization, security hardening, integration with government systems, bilingual support Establish governance checkpoints appropriate for high-stakes government deployments Problem-solve complex technical challenges in air-gapped, on-premises, or highly regulated environments. You May Be a Good Fit If: Required Experience: 6+ years of experience as a customer-facing Technical or Engineering Program Manager in AI/ML consulting, technology transformation, or enterprise software delivery. Excellent executive communication and stakeholder management. Experience working with government, defence, or heavily regulated customers (public sector, defence contractors). Proven track record managing complex, multi-stakeholder technical programs with stringent compliance requirements. Bachelor’s degree in a relevant field; advanced degree or technical certs a plus. Technical Background: Strong understanding of enterprise software deployment architectures (cloud, on-premises, hybrid, air-gapped) Working knowledge of or experience with modern AI: LLMs, agentic systems, MCP, RAG, fine-tuning, evals, and responsible AI would be a strong differentiator Comfortable discussing API integrations, model inference, data pipelines, and ML operations with technical stakeholders. Government & Defence Acumen: Deep understanding of how government organizations procure, evaluate, and deploy technology Familiarity with Canadian government requirements: data sovereignty, privacy laws (Privacy Act), accessibility standards, official languages obligations, security classifications Understanding of defence and national security considerations in AI deployment Experience with Algorithmic Impact Assessments or AI ethics frameworks is a strong asset Eligible to obtain Canadian government security clearance (Top Secret preferred) Nice to Have: Active Canadian government security clearance (Secret or Top Secret) - strong preference for active Top Secret clearance Bilingual (English/French) proficiency Background in or strong familiarity with Canadian defence, intelligence, or critical infrastructure sectors Experience with GC Cloud services (Azure, AWS GovCloud) or Protected B/C environments Project management certification (PMP, PgMP) or government-specific methodologies. Security Clearance Requirements This role requires eligibility for Canadian government security clearance. Strong preference will be given to candidates who currently hold an active Top Secret (TS) clearance, as this will enable immediate engagement with our most sensitive defence and national security customers. However, we will also consider exceptional candidates who: Currently hold Secret clearance and are eligible for TS upgrade Do not currently hold clearance, but are eligible and willing to undergo the Top Secret clearance process Have a previous government security clearance that has lapsed Please note that obtaining Top Secret clearance can take 12-18 months. Candidates without active clearance will work on non-classified public sector accounts while the clearance process is underway. What Makes This Role Unique This isn't typical program management—it's a highly specialized role at the intersection of frontier AI, national security, and public sector digital transformation. You'll work on some of Canada's most sensitive and impactful AI deployments, helping government organizations harness cutting-edge technology while maintaining the highest standards of security, ethics, and accountability. If you're passionate about responsible AI adoption, understand the unique constraints and opportunities within government, and want to have an outsized impact on how Canada leverages AI to serve its citizens, this role is for you. Full-Time Employees at Cohere enjoy these Perks: A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch. Full health and dental benefits, including a separate budget for mental health. RRSP matching, 401K, Pension Scheme. 100% Parental Leave top-up for up to 6 months, for either parent. Annual enrichment benefits: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit. Education & learning stipend for conferences, courses, and coaching. 6 weeks of paid vacation (30 working days!) Budget for traveling to other offices if you are remote, plus an annual company offsite. Full-Time Employees at Cohere enjoy these Perks: A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch. Full health and dental benefits, including a separate budget for mental health. RRSP matching, 401K, Pension Scheme. 100% Parental Leave top-up for up to 6 months, for either parent. Annual enrichment benefits: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit. Education & learning stipend for conferences, courses, and coaching. 6 weeks of paid vacation (30 working days!) Budget for traveling to other offices if you are remote, plus an annual company offsite. How and Where We Work: Cohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon. For those in the office: a daily lunch program, plenty of snacks, and regular community and social events. For those not near an office: a co-working benefit so you can work alongside others in your city. Everyone receives a $500 home office stipend to set up your workspace properly. If any of the above doesn’t line up exactly with your experience, we still encourage you to apply. We strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form , and we will work together to meet your needs. We may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider. Beware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify these through our official careers page.",
+      "linkedin_url": "",
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "Official workplaceType field: Hybrid",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "g API integrations, model inference, data pipelines, and ML operations with technical stakeholders. Government & Defence Acumen: Deep understanding of how government orga"
+      },
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    },
+    {
+      "id": "smartrecruiters:NBCUniversal3:744000168601916",
+      "company": "NBCUniversal",
+      "title": "Producer, B2B Digital Content",
+      "location": "New York, NEW YORK, us",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000168601916-producer-b2b-digital-content",
+      "posted": "2026-12-22T19:21:12.830Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/NBCUniversal3/postings/744000168601916",
+      "description": "NBCUniversal is one of the world's leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local Stations, Bravo, and Peacock, our premium ad-supported streaming service. We produce and distribute premier filmed entertainment and programming through our powerhouse film and television studios, including Universal Pictures, DreamWorks Animation, and Focus Features, and the four global television studios under the Universal Studio Group banner, and operate industry-leading theme parks and experiences around the world through Universal Destinations & Experiences, including Universal Orlando Resort, home to Universal Epic Universe, and Universal Studios Hollywood. NBCUniversal is a subsidiary of Comcast Corporation. Visit www.nbcuniversal.com for more information. Our impact is rooted in improving the communities where our employees, customers, and audiences live and work. We have a rich tradition of giving back and ensuring our employees have the opportunity to serve their communities. We champion an inclusive culture and strive to attract and develop a talented workforce to create and deliver a wide range of content reflecting our world. Reporting to the VP, B2B Media, the B2B Digital Content Producer will lead the ideation, creation, and execution of social-first, concept-driven content across NBCUniversal Advertising & Partnerships’ digital channels. This role will bring NBCUniversal’s advertising story to life through bold creative concepts, compelling storytelling, and high-impact visual content, helping to drive demand, educate the marketplace, and strengthen brand perception. This individual will play a key role in identifying and capturing content opportunities, shaping narratives in real time, and translating business priorities into engaging, platform-native creative. Responsibilities: Conceptualize and pitch original, social-first content ideas and campaigns that translate business priorities into engaging, platform-native storytelling Develop and produce end-to-end content—from concept to final edit—including scripting, storyboarding, filming, and editing for social-first formats (e.g., Instagram, LinkedIn, and other emerging platforms) Create and adapt content across key platforms, staying ahead of emerging trends, tools, and best practices to keep work fresh and relevant Partner with stakeholders to uncover stories and transform them into compelling, audience-first content concepts that align with brand voice and go-to-market priorities Write, edit, and manage approvals for social copy, including captions, scripts, metadata, and collaborative/community content Generate ideas to expand reach and engage new audiences across NBCUniversal’s advertising ecosystem Support priority initiatives—including launches, announcements, and events—with integrated social and digital content Leverage analytics and insights to track performance, inform strategy, and optimize content in real time Manage day-to-day operations including content scheduling, asset organization, documentation, and cross-team coordination Travel to key events to capture and publish real-time, in-field content as needed Bachelor’s degree required 10+ years of experience in social media, digital content, or a related role Proven track record creating and managing content across major social platforms Strong creative instincts with a demonstrated ability to develop compelling content concepts and visual storytelling approaches Hands-on experience editing video, motion graphics, and social content using Adobe Creative Suite and/or native platform tools Experience pitching and selling creative ideas to cross-functional stakeholders and internal (and external) partners Eye for design, pacing, and storytelling across short-form and social-first formats Fluency in current content trends, creator ecosystems, and platform-native storytelling styles Proficiency with standard workplace tools (e.g., Microsoft Office Suite) Advanced skills in Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere), with a focus on vertical video and social-first design Proficient with social media management (e.g., Sprout), in-app editing tools, and analytics platforms Comfortable working in fast-paced, cross-functional environments Strong portfolio showcasing social-first creative work Eligibility Requirements: External candidates must submit a resume/CV through nbcunicareers.com to be considered Must be willing to submit to a background investigation Willingness to travel and work overtime Must have unrestricted work authorization to work in the United States Must be 18 years or older Hybrid: This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week. The Company reserves the right to change in-office requirements at any time. This position is eligible for company sponsored benefits, including medical, dental and vision insurance, 401(k), paid leave, tuition reimbursement, and a variety of other discounts and perks. Learn more about the benefits offered by NBCUniversal by visiting the Benefits page of the Careers website. Salary range: $80,000 - $105,000 (SIC eligible) As part of our selection process, external candidates may be required to attend an in-person interview with an NBCUniversal employee at one of our locations prior to a hiring decision. NBCUniversal's policy is to provide equal employment opportunities to all applicants and employees without regard to race, color, religion, creed, gender, gender identity or expression, age, national origin or ancestry, citizenship, disability, sexual orientation, marital status, pregnancy, veteran status, membership in the uniformed services, genetic information, or any other basis protected by applicable law. If you are a qualified individual with a disability or a disabled veteran and require support throughout the application and/or recruitment process as a result of your disability, you have the right to request a reasonable accommodation. You can submit your request to AccessibilitySupport@nbcuni.com.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Operations": "rategy, and optimize content in real time Manage day-to-day operations including content scheduling, asset organization, documentation, and cross-team coordination Travel"
+      },
+      "work_mode": "Hybrid",
+      "work_mode_evidence": "have unrestricted work authorization to work in the United States Must be 18 years or older Hybrid: This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week",
+      "match": 55,
+      "matched_skills": [
+        "Operations"
+      ]
+    }
+  ]
+}
