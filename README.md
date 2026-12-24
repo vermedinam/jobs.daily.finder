@@ -10,126 +10,104 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-22
+## Dashboard: 2026-12-23
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-22. Verified at: 2026-12-22T22:56:43.167260-08:00 (America/Los_Angeles).
+Publication day: 2026-12-23. Verified at: 2026-12-23T23:09:22.150485-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 58976 | Recommended: 8 | Applied excluded: 0 | Previously seen: 0 | Unverified: 9 | Outside topic focus: 1
+Reviewed: 58774 | Recommended: 6 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 1
 
-Accessible sources: 271 | LinkedIn candidates: 85
+Accessible sources: 270 | LinkedIn candidates: 20
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 8.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 6.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 55% | Brex | Privacy Program Manager | San Francisco, California, United States | Hybrid | [Apply](<https://www.brex.com/careers/8997957002?gh_jid=8997957002>) |
-| 55% | AECOM | Copy of Program Manager - Aviation | Arizona City, AZ, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168580400-copy-of-program-manager-aviation>) |
-| 55% | AECOM | Program Manager - Aviation | Salt Lake City, UT, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168579625-program-manager-aviation>) |
-| 55% | AECOM | Program Manager - Aviation | Arizona City, AZ, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168578950-program-manager-aviation>) |
-| 55% | Brex | Privacy Program Manager | Seattle, Washington, United States | Hybrid | [Apply](<https://www.brex.com/careers/8997961002?gh_jid=8997961002>) |
+| 55% | AECOM | Aviation Senior Program Manager | San Diego, CA, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793209-aviation-senior-program-manager>) |
+| 55% | Faire | Sr. Program Manager | San Francisco, CA | Not specified | [Apply](<https://job-boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002>) |
+| 55% | Stripe | Marketing Operations, Events Program Manager | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | Remote available | [Apply](<https://stripe.com/careers/listing/marketing-operations-events-program-manager/8501492?gh_jid=8501492>) |
+| 55% | AECOM | Aviation Senior Program Manager | Dallas, TX, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793359-aviation-senior-program-manager>) |
+| 55% | AECOM | Aviation Senior Program Manager | Houston, TX, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793020-aviation-senior-program-manager>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 55% | Brex / Privacy Program Manager | San Francisco, California, United States | Hybrid | Not disclosed | 2026-12-22T17:04:25-05:00 | [Apply](<https://www.brex.com/careers/8997957002?gh_jid=8997957002>) | Not available |
-| 55% | AECOM / Copy of Program Manager - Aviation | Arizona City, AZ, us | Not specified | Not disclosed | 2026-12-22T17:06:49.519Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168580400-copy-of-program-manager-aviation>) | Not available |
-| 55% | AECOM / Program Manager - Aviation | Salt Lake City, UT, us | Not specified | Not disclosed | 2026-12-22T17:07:10.448Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168579625-program-manager-aviation>) | Not available |
-| 55% | AECOM / Program Manager - Aviation | Arizona City, AZ, us | Not specified | Not disclosed | 2026-12-22T17:06:25.186Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168578950-program-manager-aviation>) | Not available |
-| 55% | Brex / Privacy Program Manager | Seattle, Washington, United States | Hybrid | Not disclosed | 2026-12-22T17:04:27-05:00 | [Apply](<https://www.brex.com/careers/8997961002?gh_jid=8997961002>) | Not available |
-| 55% | Brex / Privacy Program Manager | New York, New York, United States | Hybrid | Not disclosed | 2026-12-22T17:04:22-05:00 | [Apply](<https://www.brex.com/careers/8997326002?gh_jid=8997326002>) | Not available |
-| 55% | Cohere / Technical Program Manager, AI Delivery for Public Sector &amp; Defence, Canada | Ottawa, Ontario, Canada; Remote: Canada | Hybrid | CA$200K - CA$245K | 2026-12-22 | [Apply](<https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda>) | Not available |
-| 55% | NBCUniversal / Producer, B2B Digital Content | New York, NEW YORK, us | Hybrid | Not disclosed | 2026-12-22T19:21:12.830Z | [Apply](<https://jobs.smartrecruiters.com/NBCUniversal3/744000168601916-producer-b2b-digital-content>) | Not available |
+| 55% | AECOM / Aviation Senior Program Manager | San Diego, CA, us | Not specified | Not disclosed | 2026-12-23T17:37:05.547Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793209-aviation-senior-program-manager>) | Not available |
+| 55% | Faire / Sr. Program Manager | San Francisco, CA | Not specified | Not disclosed | 2026-12-23T15:14:56-05:00 | [Apply](<https://job-boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002>) | [LinkedIn](<https://www.linkedin.com/jobs/view/sr-program-manager-at-faire-4504934770?position=5&pageNum=0&refId=%2F%2BNVd0IyjBHCy9qwA%2BPf5A%3D%3D&trackingId=3ETfsNW%2FbHd3fi87JQ0PGA%3D%3D>) |
+| 55% | Stripe / Marketing Operations, Events Program Manager | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | Remote available | Not disclosed | 2026-12-23T10:26:35-05:00 | [Apply](<https://stripe.com/careers/listing/marketing-operations-events-program-manager/8501492?gh_jid=8501492>) | Not available |
+| 55% | AECOM / Aviation Senior Program Manager | Dallas, TX, us | Not specified | Not disclosed | 2026-12-23T17:38:07.272Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793359-aviation-senior-program-manager>) | Not available |
+| 55% | AECOM / Aviation Senior Program Manager | Houston, TX, us | Not specified | Not disclosed | 2026-12-23T17:37:49.359Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000168793020-aviation-senior-program-manager>) | Not available |
+| 55% | OneTrust / Sales Program Manager | Atlanta, Georgia | Not specified | USD 1-100 (Salary Range) | 2026-12-23T11:57:42-05:00 | [Apply](<https://job-boards.greenhouse.io/onetrust/jobs/8472785>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Brex: Privacy Program Manager
+### AECOM: Aviation Senior Program Manager
 
-- Job ID: greenhouse:brex:8997957002
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. Where you'll work This role will be based in our San Francisco office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
-- Publication date: 2026-12-22T17:04:25-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997957002?pay_transparency=true>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### AECOM: Copy of Program Manager - Aviation
-
-- Job ID: smartrecruiters:AECOM2:744000168580400
+- Job ID: smartrecruiters:AECOM2:744000168793209
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-22T17:06:49.519Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168580400>)
+- Publication date: 2026-12-23T17:37:05.547Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168793209>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### AECOM: Program Manager - Aviation
+### Faire: Sr. Program Manager
 
-- Job ID: smartrecruiters:AECOM2:744000168579625
+- Job ID: greenhouse:faire:8999197002
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-22T17:07:10.448Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168579625>)
+- Publication date: 2026-12-23T15:14:56-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/faire/jobs/8999197002?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### AECOM: Program Manager - Aviation
+### Stripe: Marketing Operations, Events Program Manager
 
-- Job ID: smartrecruiters:AECOM2:744000168578950
+- Job ID: greenhouse:stripe:8501492
+- Application status: Not recorded as applied
+- Work arrangement: Remote available. The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.
+- Publication date: 2026-12-23T10:26:35-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8501492?pay_transparency=true>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
+
+### AECOM: Aviation Senior Program Manager
+
+- Job ID: smartrecruiters:AECOM2:744000168793359
 - Application status: Not recorded as applied
 - Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-22T17:06:25.186Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168578950>)
+- Publication date: 2026-12-23T17:38:07.272Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168793359>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### Brex: Privacy Program Manager
+### AECOM: Aviation Senior Program Manager
 
-- Job ID: greenhouse:brex:8997961002
+- Job ID: smartrecruiters:AECOM2:744000168793020
 - Application status: Not recorded as applied
-- Work arrangement: Hybrid. Where you'll work This role will be based in our Seattle office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
-- Publication date: 2026-12-22T17:04:27-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997961002?pay_transparency=true>)
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-23T17:37:49.359Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000168793020>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
-### Brex: Privacy Program Manager
+### OneTrust: Sales Program Manager
 
-- Job ID: greenhouse:brex:8997326002
+- Job ID: greenhouse:onetrust:8472785
 - Application status: Not recorded as applied
-- Work arrangement: Hybrid. Where you'll work This role will be based in our New York City office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home
-- Publication date: 2026-12-22T17:04:22-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/brex/jobs/8997326002?pay_transparency=true>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### Cohere: Technical Program Manager, AI Delivery for Public Sector &amp; Defence, Canada
-
-- Job ID: ashby:cohere:01a34bc3-6421-4af2-bf5b-f42e98155dda
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. Official workplaceType field: Hybrid
-- Publication date: 2026-12-22. Zoned timestamps are evaluated in California time.
-- Date evidence: [JobPosting.datePosted](<https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
-
-### NBCUniversal: Producer, B2B Digital Content
-
-- Job ID: smartrecruiters:NBCUniversal3:744000168601916
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. have unrestricted work authorization to work in the United States Must be 18 years or older Hybrid: This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week
-- Publication date: 2026-12-22T19:21:12.830Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/NBCUniversal3/postings/744000168601916>)
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-23T11:57:42-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/onetrust/jobs/8472785?pay_transparency=true>)
 - Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
@@ -142,9 +120,9 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
-| Regional technology and startups | Built In San Francisco | 3 | 24 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
+| Regional technology and startups | Built In San Francisco | 3 | 22 | 0 | 0 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -158,7 +136,7 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
 | Women and inclusive career networks | Started by Women | 1 | 2 | 0 | 0 |
-| Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
+| Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
@@ -174,6 +152,7 @@ New verified employer boards retained for future searches: 0.
 
 The daily 5 pm run cannot include listings published after it begins. Historical searches include postings still accessible when checked. First-seen dates are never substituted for publication dates. SmartRecruiters release dates may refer to reposts. Work arrangements are not inferred from a city or an onboarding event. Additional discovery boards are checked through accessible public HTML with robots.txt respected. Member-only and JavaScript-only results may be unavailable. Third-party publication dates never replace official date evidence.
 - cursor: HTTPError
+- coursera: HTTPError
 - devot: HTTPError
 - thoughtworks: HTTPError
 - udemy: HTTPError
@@ -234,7 +213,9 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
@@ -245,6 +226,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
