@@ -10,17 +10,17 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-24
+## Dashboard: 2026-12-25
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-24. Verified at: 2026-12-24T23:29:38.579693-08:00 (America/Los_Angeles).
+Publication day: 2026-12-25. Verified at: 2026-12-25T23:02:16.005987-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 58326 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 6 | Outside topic focus: 0
+Reviewed: 58059 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 0
 
-Accessible sources: 270 | LinkedIn candidates: 41
+Accessible sources: 270 | LinkedIn candidates: 81
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
@@ -48,11 +48,11 @@ New verified employer boards retained for future searches: 0.
 | Source category | Source | Accessible seed pages | Candidate pages checked | Official date-verified discoveries before deduplication | Issues |
 |---|---|---|---|---|---|
 | Latino and professional associations | Prospanica | 0 | 0 | 0 | 1 |
-| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 1 |
+| Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 21 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 0 | 0 | 1 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -142,9 +142,8 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - checkoutcom: HTTPError
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
-- HOPE - Hispanas Organized for Political Equality: https://www.governmentjobs.com/careers/oaklandca/jobs/5436057-0/program-analyst-iii-selective-certification-cultural-funding-coordinator:
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
