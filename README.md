@@ -10,36 +10,47 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-25
+## Dashboard: 2026-12-26
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-25. Verified at: 2026-12-25T23:02:16.005987-08:00 (America/Los_Angeles).
+Publication day: 2026-12-26. Verified at: 2026-12-26T22:54:55.850116-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 58059 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 0
+Reviewed: 58023 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 0
 
-Accessible sources: 270 | LinkedIn candidates: 81
+Accessible sources: 270 | LinkedIn candidates: 86
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-No verified listings met all filters in the accessible sources.
+| 55% | Anthropic | Legal Program Manager, AI Model Development | San Francisco, CA &#124; New York City, NY | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5516474008>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
+| 55% | Anthropic / Legal Program Manager, AI Model Development | San Francisco, CA &#124; New York City, NY | Hybrid | USD 180,000-225,000 (Annual Salary:) | 2026-12-26T10:59:09-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5516474008>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
+
+### Anthropic: Legal Program Manager, AI Model Development
+
+- Job ID: greenhouse:anthropic:5516474008
+- Application status: Not recorded as applied
+- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
+- Publication date: 2026-12-26T10:59:09-05:00. Zoned timestamps are evaluated in California time.
+- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5516474008?pay_transparency=true>)
+- Relevant themes: Operations.
+- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -51,8 +62,8 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 21 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 1 | 0 | 1 |
+| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -66,7 +77,7 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
 | Women and inclusive career networks | Started by Women | 1 | 2 | 0 | 0 |
-| Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
+| Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
@@ -143,7 +154,9 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Welcome to the Jungle: https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/technical-program-manager-science-operations-code_paris_MA_m7LrdDN: HTTP Error 403: Forbidden
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden
@@ -154,7 +167,6 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
