@@ -10,47 +10,36 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-26
+## Dashboard: 2026-12-27
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-26. Verified at: 2026-12-26T22:54:55.850116-08:00 (America/Los_Angeles).
+Publication day: 2026-12-27. Verified at: 2026-12-27T23:51:29.729862-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 58023 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 3 | Outside topic focus: 0
+Reviewed: 57848 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 1 | Outside topic focus: 0
 
-Accessible sources: 270 | LinkedIn candidates: 86
+Accessible sources: 270 | LinkedIn candidates: 66
 
-LinkedIn: Public access limited (HTTPError); no bypass or login attempted
+LinkedIn: Public access available: 42 searches; publication dates verified only against official sources
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 55% | Anthropic | Legal Program Manager, AI Model Development | San Francisco, CA &#124; New York City, NY | Hybrid | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5516474008>) |
+No verified listings met all filters in the accessible sources.
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 55% | Anthropic / Legal Program Manager, AI Model Development | San Francisco, CA &#124; New York City, NY | Hybrid | USD 180,000-225,000 (Annual Salary:) | 2026-12-26T10:59:09-05:00 | [Apply](<https://job-boards.greenhouse.io/anthropic/jobs/5516474008>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
-
-### Anthropic: Legal Program Manager, AI Model Development
-
-- Job ID: greenhouse:anthropic:5516474008
-- Application status: Not recorded as applied
-- Work arrangement: Hybrid. ience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time
-- Publication date: 2026-12-26T10:59:09-05:00. Zoned timestamps are evaluated in California time.
-- Date evidence: [Greenhouse.first_published](<https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5516474008?pay_transparency=true>)
-- Relevant themes: Operations.
-- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -77,16 +66,16 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
 | Women and inclusive career networks | Started by Women | 1 | 2 | 0 | 0 |
-| Regional technology and startups | Wellfound California | 1 | 1 | 0 | 0 |
+| Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
-| Games and entertainment | Gaming Industry Job Tracker | 1 | 0 | 0 | 1 |
+| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 0 |
 | Games and entertainment | ASGC Games Jobs | 1 | 0 | 0 | 1 |
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 31 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 31 | 0 | 1 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
 | Remote and international | Remotely | 1 | 9 | 0 | 0 |
 ## Coverage and source issues
@@ -167,14 +156,15 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
-- Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound Remote: https://wellfound.com/jobs/4824311-outreach-training-and-program-manager: HTTP Error 410: Gone
 - Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden
 
 <!-- DASHBOARD:END -->
