@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-29",
+  "verified_at": "2026-12-29T23:43:07.111307-08:00",
+  "metrics": {
+    "reviewed": 57572,
+    "sources_ok": 270,
+    "unverified": 8,
+    "applied_excluded": 0,
+    "seen_excluded": 0,
+    "linkedin_candidates": 13,
+    "linkedin": "Public access limited (HTTPError); no bypass or login attempted",
+    "errors": [
+      "cursor: HTTPError",
+      "coursera: HTTPError",
+      "devot: HTTPError",
+      "dropbox / 8494957: ValueError",
+      "dropbox / 8494956: ValueError",
+      "thoughtworks: HTTPError",
+      "udemy: HTTPError",
+      "xai: HTTPError",
+      "wiz: HTTPError",
+      "yelp: HTTPError",
+      "contentsquare: HTTPError",
+      "factorialhr: HTTPError",
+      "factorial: HTTPError",
+      "travelperk: HTTPError",
+      "jobandtalent: HTTPError",
+      "glovo: HTTPError",
+      "bookingcom: HTTPError",
+      "expediagroup: HTTPError",
+      "cimpress: HTTPError",
+      "vistaprint: HTTPError",
+      "softtek: HTTPError",
+      "agileengine: HTTPError",
+      "konfio: HTTPError",
+      "clipmx: HTTPError",
+      "kueski: HTTPError",
+      "klar: HTTPError",
+      "yalo: HTTPError",
+      "nowports: HTTPError",
+      "remitly: HTTPError",
+      "payjoy: HTTPError",
+      "tala: HTTPError",
+      "openpay: HTTPError",
+      "global66: HTTPError",
+      "habi: HTTPError",
+      "truora: HTTPError",
+      "platzi: HTTPError",
+      "clara: HTTPError",
+      "bitso: HTTPError",
+      "stori: HTTPError",
+      "mendel: HTTPError",
+      "factorial: HTTPError",
+      "lodgify: HTTPError",
+      "secretsource: HTTPError",
+      "sastrify: HTTPError",
+      "safetywing: HTTPError",
+      "jobgether: HTTPError",
+      "lemonio: HTTPError",
+      "nearsure: HTTPError",
+      "crunchyroll: HTTPError",
+      "amdocs: HTTPError",
+      "slalom: HTTPError",
+      "slalombuild: HTTPError",
+      "cprime: HTTPError",
+      "avature: HTTPError",
+      "guidewire: HTTPError",
+      "netsuite: HTTPError",
+      "eon: HTTPError",
+      "epamanywhere: HTTPError",
+      "akamai: HTTPError",
+      "thoughtmachine: HTTPError",
+      "checkoutcom: HTTPError",
+      "flywire: HTTPError",
+      "Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden",
+      "Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted",
+      "WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Branch official careers: https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden",
+      "thatgamecompany official careers: https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed",
+      "HLPA: https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable",
+      "SHPE: https://careercenter.shpe.org/: HTTP Error 403: Forbidden",
+      "Techqueria: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Latinx in Tech Career Center: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "PowerToFly: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Women Who Design: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Wellfound California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable",
+      "Bloks: https://bloks.gg/: Host is not explicitly allowlisted",
+      "ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests",
+      "BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable",
+      "Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+    ],
+    "discovery": [
+      {
+        "source": "Prospanica",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "HOPE - Hispanas Organized for Political Equality",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Lean In Latinas",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Built In San Francisco",
+        "category": "Regional technology and startups",
+        "pages": 3,
+        "candidates": 22,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Hitmarker",
+        "category": "Games and entertainment",
+        "pages": 3,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Welcome to the Jungle",
+        "category": "Regional technology and startups",
+        "pages": 4,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Biocom Career Hub",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "WelbeHealth official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Branch official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://ats.rippling.com/nl-NL/branch/jobs: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "thatgamecompany official careers",
+        "category": "Company careers",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://thatgamecompany.com/company/jobs/: Only public HTTPS URLs are allowed"
+        ]
+      },
+      {
+        "source": "Turtle Rock Studios official careers",
+        "category": "Company careers",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "HLPA",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.hlpa.com/employment/search.aspx: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "SHPE",
+        "category": "Latino and professional associations",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://careercenter.shpe.org/: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Techqueria",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Latinx in Tech Career Center",
+        "category": "Latino and professional associations",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "PowerToFly",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women Who Design",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Women in Games International",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Started by Women",
+        "category": "Women and inclusive career networks",
+        "pages": 1,
+        "candidates": 2,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Wellfound California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Y Combinator California",
+        "category": "Regional technology and startups",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Games Jobs Direct",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable"
+        ]
+      },
+      {
+        "source": "Bloks",
+        "category": "Games and entertainment",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://bloks.gg/: Host is not explicitly allowlisted"
+        ]
+      },
+      {
+        "source": "Gaming Industry Job Tracker",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 1,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "ASGC Games Jobs",
+        "category": "Games and entertainment",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "BioSpace California",
+        "category": "Life sciences",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "source": "BioTalent",
+        "category": "Life sciences",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Manfred Spain",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "No supported role links in public HTML; dynamic or member-only results may be unavailable"
+        ]
+      },
+      {
+        "source": "Wellfound Remote",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 30,
+        "verified": 0,
+        "issues": []
+      },
+      {
+        "source": "Jobgether",
+        "category": "Remote and international",
+        "pages": 0,
+        "candidates": 0,
+        "verified": 0,
+        "issues": [
+          "https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden"
+        ]
+      },
+      {
+        "source": "Remotely",
+        "category": "Remote and international",
+        "pages": 1,
+        "candidates": 10,
+        "verified": 0,
+        "issues": []
+      }
+    ],
+    "new_employer_boards": 0,
+    "focus_excluded": 1,
+    "mexico_verified_candidates": 0,
+    "spain_verified_candidates": 0
+  },
+  "jobs": [
+    {
+      "id": "smartrecruiters:Endava:744000169283909",
+      "company": "Endava",
+      "title": "Program Manager ",
+      "location": "Remote, us (Remote)",
+      "salary": "Not disclosed",
+      "official_url": "https://jobs.smartrecruiters.com/Endava/744000169283909-program-manager-",
+      "posted": "2026-12-29T20:59:59.575Z",
+      "date_evidence": "SmartRecruiters.releasedDate (release; may be a repost)",
+      "evidence_url": "https://api.smartrecruiters.com/v1/companies/Endava/postings/744000169283909",
+      "description": "Technology is our how. And people are our why. For over two decades, we have been harnessing technology to drive meaningful change. By combining world-class engineering, industry expertise and a people-centric mindset, we consult and partner with leading brands from various industries to create dynamic platforms and intelligent digital experiences that drive innovation and transform businesses. From prototype to real-world impact - be part of a global shift by doing work that matters. This role requires visible, active accountability, seasoned vendor governance experience, critical thinking, and disciplined financial stewardship. You will partner closely with the Governance Lead, FinTech Product Managers, Business Process Owners (BPOs), Enterprise Architecture, and executive leadership to ensure decisions made across governance bodies are systematically tracked, communicated, and executed to time, scope, and budget. Essential Duties & Responsibilities The following duties and responsibilities reflect the core expectations of this role: Program Management Standards, Integrated Scheduling & Critical Path Control Integrated Master Schedule (IMS): Build, baseline, and maintain the comprehensive cross-functional Integrated Master Schedule in partnership with System Integrator, coordinating business workstreams, technical teams, and change management and training through final SOW completion and warranty expiration in April 2029. Critical Path & Dependency Management: Actively identify, govern, and protect the program critical path across functional configuration, data cleansing, conversion objects, system integrations, reports, testing cycles (SIT, UAT), cutover dress rehearsals, and operational readiness. Stage-Gate Governance: in Partnership with the Product Manager, establish and run formal stage-gate tollgate reviews, ensuring all prerequisite exit criteria, sign-offs, and evidence artifacts are strictly satisfied before advancing phases. Centralized RAID & Action Item Command: Direct the unified J-PMO RAID (Risks, Assumptions, Issues, Dependencies) log and Action Item register. Ensure risks and issues have clear mitigation plans, designated owners, and required-by resolution dates; lead root-cause analysis and actionable Path-to-Green recovery plans for red/yellow milestones. Operating Rhythms & Executive Health Reporting: Lead weekly J-PMO tactical operating reviews, drive daily standups as needed, and synthesize complex delivery data into transparent, executive-ready dashboards, steering committee scorecards, and cross-lane stakeholder updates. Systems Integrator Delivery & Contractual SOW Governance Co-Delivery Leadership: Co-chair the J-PMO alongside the SI partner Delivery Manager, establishing shared accountability, collaborative ways of working, and day-to-day delivery alignment between internal DaVita teammates and external consulting workstream leads. SOW Deliverable Management & Acceptance: Govern the formal submission, review, and sign-off workflow for all contractual SOW deliverables (per SOW Schedule 3). Ensure internal DaVita subject matter experts and BPOs conduct rigorous reviews against established acceptance criteria within contractual review windows. Milestone Invoice Validation & Holdback Controls: Validate completed deliverables against milestone gating requirements to authorize invoice milestones, specifically governing the contractual 10% performance holdback releases and ensuring payment is tied strictly to quality-verified delivery milestones. Formal Scope & Baseline Change Control: Enforce strict contract change control procedures for any requested modifications to timeline, staffing profiles, functional scope, or technical inventories (integrations, reports, conversions). Evaluate commercial, resource, and schedule impacts within contractual timeframes before submission to the Steering Committee. Key Personnel & Staff Ring-Fencing Compliance: Monitor SI partner staffing rosters against SOW Key Personnel requirements; verify that resource transitions meet contractual approval terms and enforce operational ring-fencing covenants that protect DaVita’s ongoing legacy Managed Services support from unauthorized resource reallocations. Multi-Tier Governance Operating Model & Cross-Functional Orchestration Multi-Tier Governance Participation: Serve as a standing delivery representative across all program governance bodies Complementary Partnership with Governance Lead: Partner synergistically with the DaVita Governance Lead under a clear division of responsibility: while the Governance Lead ensures decisions are routed correctly and upholds architectural integrity, you own the systematic tracking, logging, cross-functional assignment, and end-to-end execution of those decisions in the plan. 80/20 Delivery Principle Enforcement: Champion and safeguard the program’s core architectural guardrail—80% standard out-of-the-box Oracle leading practice and 20% justified business configuration. Ensure that any request for custom code or process exception is formally logged, vetted by the DAAC, and routed to executive sponsorship only when accompanied by rigorous business justification. Business Process Owner (BPO) & SME Alignment: Interface regularly with business workstream leads across General Accounting, Accounts Payable, Accounts Receivable, EPM, PRISM/Supply Chain, Project Financials, and DaVita Labs to ensure dedicated SME commitments, monitor workload balancing against month-end close cycles, and coordinate GTM backfill resources if needed. Operational Readiness, Change & Cutover Transition: Collaborate with the Change Enablement and Operational Readiness Council (Team Runway, Palmer Leadership Network, TechPE/L&D) to align business readiness, persona-based training, and hypercare support transitions with technical deployment schedules. Financial Stewardship, Pacing Guardrails & Capitalization Compliance Pacing Cap & Budget Stewardship: Work with IT FinTech Leadership and the Financial Analyst to track program actuals and forecasts against the approved program budget, and rigorously uphold the annual cash pacing cap set by Investment Governance. Estimate at Completion (EAC) Accuracy: Maintain rigorous monthly financial forecasting, burn-rate tracking, variance analysis, and contingency drawdown modeling across CapEx, OpEx, and software licensing. Time-Tracking & Capitalization Compliance: Monitor and enforce strict teammate and contractor time-tracking compliance against designated Project Portfolio / Task codes (PPSIDs) in accordance with DaVita corporate software capitalization policies, Sarbanes-Oxley (SOX) controls, and internal audit guidelines. Continuous PMO Improvement: Implement modern PMO methodologies, standardized templates, and AI-assisted project management tools to streamline reporting, elevate delivery predictability, and enhance Village PMO maturity. Enterprise Program Leadership & Execution Accountability End-to-End Program Leadership: Serve as DaVita's primary day-to-day program delivery leader, coordinating execution across business, technology, system integrator, and other delivery partners while maintaining clear workstream ownership. Proactive Execution & Issue Resolution: Drive commitments to closure, anticipate obstacles, challenge delivery assumptions, and establish actionable recovery plans before issues threaten critical milestones. Executive Decision Management: Surface time-sensitive decisions with options, recommendations, impacts, accountable decision makers, and required dates; track resulting actions through completion. Business & Technology Capacity: Coordinate BPO and SME availability, month-end close constraints, technology staffing, backfill needs, and competing priorities with functional leaders. Cross-Program Dependencies: Manage delivery interfaces among Oracle Fusion, legacy Oracle applications, Palantir inventory initiative, integrations, and related enterprise programs; resolve sequencing and ownership conflicts. Vendor Delivery Accountability: Challenge system integrator and other partners on evidence of progress, deliverable quality, staffing continuity, issue resolution, and recovery commitments, in addition to contractual compliance. Testing, Deployment & Transition Readiness: Coordinate accountable owners and measurable entry/exit criteria for SIT, UAT, data conversion, cutover rehearsals, go-live, hypercare, knowledge transfer, and steady-state support handoff. 8-10 years of progressive IT program and project management experience, including at least 5 years leading large-scale, complex enterprise Cloud ERP/EPM implementations. Demonstrated experience leading programs through the full software implementation lifecycle from mobilization, global blueprinting, and multi-track design/build through SIT, UAT, cutover dress rehearsals, go-live, hypercare, and support transition. Proven track record of managing tier-1 global Systems Integrators (e.g., Accenture, Deloitte, PwC, EY, etc..) under multi-million-dollar SOW contracts, including fixed-fee milestones, deliverable acceptance gating, and performance holdback governance. Deep fluency in standard PMO methodologies, Integrated Master Schedule (IMS) architecture, critical-path analysis, stage-gate gating, RAID management, and formal contract change control. Exceptional executive communication, stakeholder management, and diplomatic conflict-resolution skills, with a demonstrated ability to challenge assumptions, frame trade-offs, and align cross-functional business and technical leaders around difficult decisions. Advanced proficiency with enterprise Project Portfolio Management tools (e.g., Targetprocess, Smartsheet, Jira, Microsoft Project Online), core productivity platforms (Excel, PowerPoint, Word, SharePoint) and AI tools (CoPilot, Glean, ChatGPT, Claude). Bachelor’s degree in Business Administration, Information Technology, Computer Science, Finance, or a related field (or equivalent practical experience). Additional Leadership Qualifications Demonstrated ability to independently lead enterprise-wide ERP transformations with multiple business functions, technology teams, and external delivery partners. Proven ability to influence senior stakeholders without direct reporting authority, challenge systems integrator assumptions, and resolve cross-functional delivery conflicts. Working understanding of enterprise accounting, procurement, inventory management, and financial reporting processes. Ability to turn complex risks and dependencies into concise executive recommendations, decision requests, and accountable follow-through. Preferred Qualifications Project Management Professional (PMP), Program Management Professional (PgMP), or PMI-Agile Certified Practitioner (PMI-ACP) certification. Direct program management experience with Oracle Fusion Cloud ERP (Financials, Procurement, PPM, SCM) and Oracle Cloud EPM (FCCS, ARCS), or migrations from on-premise Oracle EBS / Microsoft Dynamics. Experience operating within a formal co-delivery model alongside external systems integration leadership. Familiarity with Prosci, ADKAR, or related organizational change management frameworks. Prior experience within healthcare, clinical operations, life sciences, or heavily regulated compliance environments (SOX, HIPAA). Working knowledge of cloud integration platforms (e.g., Oracle Integration Cloud / OIC) and enterprise data migration/cleansing protocols. Demonstrated financial management experience overseeing multi-million-dollar technology budgets ((USD)25M+), maintaining high EAC forecast accuracy, and applying corporate software capitalization standards. Discover some of the global benefits that empower our people to become the best version of themselves: Finance: Competitive salary package, share plan, company performance bonuses, value-based recognition awards, referral bonus; Career Development: Career coaching, global career opportunities, non-linear career paths, internal development programmes for management and technical leadership; Learning Opportunities: Complex projects, rotations, internal tech communities, training, certifications, coaching, online learning platforms subscriptions, pass-it-on sessions, workshops, conferences; Work-Life Balance: Hybrid work and flexible working hours, employee assistance programme; Health: Global internal wellbeing programme, access to wellbeing apps; Community: Global internal tech communities, hobby clubs and interest groups, inclusion and diversity programmes, events and celebrations. Additional Employee Requirements Participation in both internal meetings and external meetings via video calls, as necessary. Ability to go into corporate or client offices to work onsite, as necessary. Prolonged periods of remaining stationary at a desk and working on a computer, as necessary. Ability to bend, kneel, crouch, and reach overhead, as necessary. Hand-eye coordination necessary to operate computers and various pieces of office equipment, as necessary. Vision abilities including close vision, toleration of fluorescent lighting, and adjusting focus, as necessary. For positions that require business travel and/or event attendance, ability to lift 25 lbs, as necessary. For positions that require business travel and/or event attendance, a valid driver’s license and acceptable driving record are required, as driving is an essential job function. *If requested, reasonable accommodations will be made to enable employees requiring accommodations to perform the essential functions of their jobs, absent undue hardship. USA Benefits (Full time roles only, does not apply to contractor positions) Robust healthcare and benefits including Medical, Dental, vision, Disability coverage, and various other benefit options Flexible Spending Accounts (Medical, Transit, and Dependent Care) Employer Paid Life Insurance and AD&D Coverages Health Savings account paired with our low-cost High Deductible Medical Plan 401(k) Safe Harbor Retirement plan with employer match with immediately vest At Endava, we’re committed to creating an open, inclusive, and respectful environment where everyone feels safe, valued, and empowered to be their best. We welcome applications from people of all backgrounds, experiences, and perspectives—because we know that inclusive teams help us deliver smarter, more innovative solutions for our customers. Hiring decisions are based on merit, skills, qualifications, and potential. If you need adjustments or support during the recruitment process, please let us know.",
+      "linkedin_url": "",
+      "focus_matches": [
+        "Agile",
+        "Operations"
+      ],
+      "focus_evidence": {
+        "Agile": "ional (PMP), Program Management Professional (PgMP), or PMI-Agile Certified Practitioner (PMI-ACP) certification. Direct program management experience with Oracle Fu",
+        "Operations": "s, testing cycles (SIT, UAT), cutover dress rehearsals, and operational readiness. Stage-Gate Governance: in Partnership with the Product Manager, establish and run formal stage-gat"
+      },
+      "work_mode": "Remote available",
+      "work_mode_evidence": "The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.",
+      "match": 70,
+      "matched_skills": [
+        "Agile",
+        "Operations"
+      ]
+    }
+  ]
+}
