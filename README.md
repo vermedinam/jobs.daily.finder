@@ -10,17 +10,17 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-29
+## Dashboard: 2026-12-30
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-29. Verified at: 2026-12-29T23:43:07.111307-08:00 (America/Los_Angeles).
+Publication day: 2026-12-30. Verified at: 2026-12-30T23:45:57.619758-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 57572 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 8 | Outside topic focus: 1
+Reviewed: 57287 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 1
 
-Accessible sources: 270 | LinkedIn candidates: 13
+Accessible sources: 270 | LinkedIn candidates: 0
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
@@ -30,27 +30,26 @@ Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. T
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | Endava | Program Manager | Remote, us (Remote) | Remote available | [Apply](<https://jobs.smartrecruiters.com/Endava/744000169283909-program-manager->) |
+| 55% | AECOM | Senior Program Manager - Water | Boston, MA, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000169451739-senior-program-manager-water>) |
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | Endava / Program Manager | Remote, us (Remote) | Remote available | Not disclosed | 2026-12-29T20:59:59.575Z | [Apply](<https://jobs.smartrecruiters.com/Endava/744000169283909-program-manager->) | Not available |
+| 55% | AECOM / Senior Program Manager - Water | Boston, MA, us | Not specified | Not disclosed | 2026-12-30T22:54:24.336Z | [Apply](<https://jobs.smartrecruiters.com/AECOM2/744000169451739-senior-program-manager-water>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
 
-### Endava: Program Manager
+### AECOM: Senior Program Manager - Water
 
-- Job ID: smartrecruiters:Endava:744000169283909
+- Job ID: smartrecruiters:AECOM2:744000169451739
 - Application status: Not recorded as applied
-- Work arrangement: Remote available. The official location includes remote work; confirm geographic restrictions and other work arrangements with the employer.
-- Publication date: 2026-12-29T20:59:59.575Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/Endava/postings/744000169283909>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
+- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
+- Publication date: 2026-12-30T22:54:24.336Z. Zoned timestamps are evaluated in California time.
+- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000169451739>)
+- Relevant themes: Operations.
 - Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
@@ -77,12 +76,12 @@ New verified employer boards retained for future searches: 0.
 | Women and inclusive career networks | PowerToFly | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women Who Design | 1 | 0 | 0 | 1 |
 | Women and inclusive career networks | Women in Games International | 1 | 1 | 0 | 0 |
-| Women and inclusive career networks | Started by Women | 1 | 2 | 0 | 0 |
+| Women and inclusive career networks | Started by Women | 1 | 1 | 0 | 0 |
 | Regional technology and startups | Wellfound California | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Y Combinator California | 1 | 0 | 0 | 1 |
 | Games and entertainment | Games Jobs Direct | 0 | 0 | 0 | 1 |
 | Games and entertainment | Bloks | 0 | 0 | 0 | 1 |
-| Games and entertainment | Gaming Industry Job Tracker | 1 | 1 | 0 | 0 |
+| Games and entertainment | Gaming Industry Job Tracker | 1 | 0 | 0 | 1 |
 | Games and entertainment | ASGC Games Jobs | 1 | 0 | 0 | 1 |
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
@@ -96,8 +95,6 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - cursor: HTTPError
 - coursera: HTTPError
 - devot: HTTPError
-- dropbox / 8494957: ValueError
-- dropbox / 8494956: ValueError
 - thoughtworks: HTTPError
 - udemy: HTTPError
 - xai: HTTPError
@@ -172,6 +169,7 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Y Combinator California: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
+- Gaming Industry Job Tracker: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
