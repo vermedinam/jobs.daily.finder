@@ -10,48 +10,36 @@ Search area: USA, Canada, Mexico, Spain, LATAM, and eligible remote roles. Resul
 
 <!-- DASHBOARD:START -->
 
-## Dashboard: 2026-12-31
+## Dashboard: 2027-01-01
 
 > Your worth is not measured by an inbox. One thoughtful application at a time is enough for today.
 
-Publication day: 2026-12-31. Verified at: 2026-12-31T23:56:55.512695-08:00 (America/Los_Angeles).
+Publication day: 2027-01-01. Verified at: 2027-01-01T23:36:05.556489-08:00 (America/Los_Angeles).
 
 Up to 30 verified listings from the requested publication day. Coverage is limited to accessible sources.
 
-Reviewed: 57198 | Recommended: 1 | Applied excluded: 0 | Previously seen: 0 | Unverified: 0 | Outside topic focus: 2
+Reviewed: 57102 | Recommended: 0 | Applied excluded: 0 | Previously seen: 0 | Unverified: 10 | Outside topic focus: 0
 
-Accessible sources: 270 | LinkedIn candidates: 0
+Accessible sources: 270 | LinkedIn candidates: 17
 
 LinkedIn: Public access limited (HTTPError); no bypass or login attempted
 
-Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 1.
+Regional coverage: Mexico 0 verified candidates | Spain 0 verified candidates. Target: 30; returned: 0.
 
 ## Top 5
 
 | Estimated match | Company | Role | Location | Work arrangement | Apply |
 |---|---|---|---|---|---|
-| 70% | NielsenIQ | Senior Program Manager | Chicago, IL, us | Not specified | [Apply](<https://jobs.smartrecruiters.com/NielsenIQ/744000169542864-senior-program-manager>) |
+No verified listings met all filters in the accessible sources.
 
 ## Verified jobs
 
 | Estimated match | Company / role | Location | Work arrangement | Published salary | Official publication date | Apply | LinkedIn |
 |---|---|---|---|---|---|---|---|
-| 70% | NielsenIQ / Senior Program Manager | Chicago, IL, us | Not specified | Not disclosed | 2026-12-31T19:21:46.818Z | [Apply](<https://jobs.smartrecruiters.com/NielsenIQ/744000169542864-senior-program-manager>) | Not available |
 
 ## Evidence and fit
 
 Topic match is a heuristic, not a hiring probability or verified assessment of experience. With topic focus enabled: 40 base points plus 15 per matched theme (Agile, OKRs, Operations, ISO 27001), capped at 100. At least one theme is required. Results are ordered by match; California breaks ties.
-
-### NielsenIQ: Senior Program Manager
-
-- Job ID: smartrecruiters:NielsenIQ:744000169542864
-- Application status: Not recorded as applied
-- Work arrangement: Not specified. The reviewed official source does not confirm the work arrangement for this role.
-- Publication date: 2026-12-31T19:21:46.818Z. Zoned timestamps are evaluated in California time.
-- Date evidence: [SmartRecruiters.releasedDate (release; may be a repost)](<https://api.smartrecruiters.com/v1/companies/NielsenIQ/postings/744000169542864>)
-- Relevant themes: Agile, Operations.
-- Theme evidence: the official title or description mentions Agile.
-- Theme evidence: the official title or description mentions Operations.
 
 ## Additional discovery sources
 
@@ -63,8 +51,8 @@ New verified employer boards retained for future searches: 0.
 | Latino and professional associations | HOPE - Hispanas Organized for Political Equality | 1 | 1 | 0 | 0 |
 | Latino and professional associations | Lean In Latinas | 1 | 0 | 0 | 1 |
 | Regional technology and startups | Built In San Francisco | 3 | 22 | 0 | 0 |
-| Games and entertainment | Hitmarker | 3 | 1 | 0 | 0 |
-| Regional technology and startups | Welcome to the Jungle | 4 | 0 | 0 | 1 |
+| Games and entertainment | Hitmarker | 3 | 2 | 0 | 0 |
+| Regional technology and startups | Welcome to the Jungle | 2 | 0 | 0 | 3 |
 | Life sciences | Biocom Career Hub | 0 | 0 | 0 | 1 |
 | Company careers | WelbeHealth official careers | 1 | 0 | 0 | 1 |
 | Company careers | Branch official careers | 0 | 0 | 0 | 1 |
@@ -87,7 +75,7 @@ New verified employer boards retained for future searches: 0.
 | Life sciences | BioSpace California | 0 | 0 | 0 | 1 |
 | Life sciences | BioTalent | 1 | 0 | 0 | 1 |
 | Remote and international | Manfred Spain | 1 | 0 | 0 | 1 |
-| Remote and international | Wellfound Remote | 1 | 31 | 0 | 0 |
+| Remote and international | Wellfound Remote | 1 | 31 | 0 | 2 |
 | Remote and international | Jobgether | 0 | 0 | 0 | 1 |
 | Remote and international | Remotely | 1 | 10 | 0 | 0 |
 ## Coverage and source issues
@@ -155,6 +143,8 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - flywire: HTTPError
 - Prospanica: https://jobs.prospanica.org/home/index.cfm: HTTP Error 403: Forbidden
 - Lean In Latinas: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
+- Welcome to the Jungle: https://www.welcometothejungle.com/en/pages/jobs-remote-california-us: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently
 - Welcome to the Jungle: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Biocom Career Hub: https://careerhub.biocom.org/jobs?titlePrefix=Program%20Manager: Host is not explicitly allowlisted
 - WelbeHealth official careers: No supported role links in public HTML; dynamic or member-only results may be unavailable
@@ -172,9 +162,11 @@ The daily 5 pm run cannot include listings published after it begins. Historical
 - Games Jobs Direct: https://www.gamesjobsdirect.com/search: HTTP Error 406: Not Acceptable
 - Bloks: https://bloks.gg/: Host is not explicitly allowlisted
 - ASGC Games Jobs: No supported role links in public HTML; dynamic or member-only results may be unavailable
-- BioSpace California: https://jobs.biospace.com/california: HTTP Error 429: Too Many Requests
+- BioSpace California: https://jobs.biospace.com/california: HTTP Error 403: Forbidden
 - BioTalent: No supported role links in public HTML; dynamic or member-only results may be unavailable
 - Manfred Spain: No supported role links in public HTML; dynamic or member-only results may be unavailable
+- Wellfound Remote: https://wellfound.com/jobs/5434592-project-manager-clone: HTTP Error 404: Not Found
+- Wellfound Remote: https://wellfound.com/jobs/5388488-technical-program-manager: HTTP Error 404: Not Found
 - Jobgether: https://jobgether.com/remote-jobs/program-manager: HTTP Error 403: Forbidden
 
 <!-- DASHBOARD:END -->
